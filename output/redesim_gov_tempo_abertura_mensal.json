@@ -1,222 +1,6 @@
 [
   {
     "ano": 2025,
-    "mes": 10,
-    "uf": "AC",
-    "dias": 2,
-    "horas": 18,
-    "tempo_total_horas": 66
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "AL",
-    "dias": 0,
-    "horas": 12,
-    "tempo_total_horas": 12
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "AM",
-    "dias": 2,
-    "horas": 6,
-    "tempo_total_horas": 54
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "AP",
-    "dias": 0,
-    "horas": 15,
-    "tempo_total_horas": 15
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "BA",
-    "dias": 0,
-    "horas": 15,
-    "tempo_total_horas": 15
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "CE",
-    "dias": 1,
-    "horas": 4,
-    "tempo_total_horas": 28
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "DF",
-    "dias": 0,
-    "horas": 15,
-    "tempo_total_horas": 15
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "ES",
-    "dias": 0,
-    "horas": 13,
-    "tempo_total_horas": 13
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "GO",
-    "dias": 0,
-    "horas": 14,
-    "tempo_total_horas": 14
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "MA",
-    "dias": 0,
-    "horas": 14,
-    "tempo_total_horas": 14
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "MG",
-    "dias": 1,
-    "horas": 8,
-    "tempo_total_horas": 32
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "MS",
-    "dias": 0,
-    "horas": 13,
-    "tempo_total_horas": 13
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "MT",
-    "dias": 1,
-    "horas": 17,
-    "tempo_total_horas": 41
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "PA",
-    "dias": 2,
-    "horas": 12,
-    "tempo_total_horas": 60
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "PB",
-    "dias": 0,
-    "horas": 12,
-    "tempo_total_horas": 12
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "PE",
-    "dias": 0,
-    "horas": 12,
-    "tempo_total_horas": 12
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "PI",
-    "dias": 0,
-    "horas": 7,
-    "tempo_total_horas": 7
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "PR",
-    "dias": 0,
-    "horas": 8,
-    "tempo_total_horas": 8
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "RJ",
-    "dias": 1,
-    "horas": 0,
-    "tempo_total_horas": 24
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "RN",
-    "dias": 0,
-    "horas": 17,
-    "tempo_total_horas": 17
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "RO",
-    "dias": 0,
-    "horas": 18,
-    "tempo_total_horas": 18
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "RR",
-    "dias": 1,
-    "horas": 5,
-    "tempo_total_horas": 29
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "RS",
-    "dias": 1,
-    "horas": 5,
-    "tempo_total_horas": 29
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "SC",
-    "dias": 0,
-    "horas": 17,
-    "tempo_total_horas": 17
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "SE",
-    "dias": 0,
-    "horas": 4,
-    "tempo_total_horas": 4
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "SP",
-    "dias": 1,
-    "horas": 10,
-    "tempo_total_horas": 34
-  },
-  {
-    "ano": 2025,
-    "mes": 10,
-    "uf": "TO",
-    "dias": 0,
-    "horas": 12,
-    "tempo_total_horas": 12
-  },
-  {
-    "ano": 2025,
     "mes": 11,
     "uf": "AC",
     "dias": 2,
@@ -2590,5 +2374,221 @@
     "dias": 0,
     "horas": 22,
     "tempo_total_horas": 22
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "AC",
+    "dias": 0,
+    "horas": 21,
+    "tempo_total_horas": 21
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "AL",
+    "dias": 0,
+    "horas": 12,
+    "tempo_total_horas": 12
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "AM",
+    "dias": 0,
+    "horas": 22,
+    "tempo_total_horas": 22
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "AP",
+    "dias": 1,
+    "horas": 14,
+    "tempo_total_horas": 38
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "BA",
+    "dias": 1,
+    "horas": 14,
+    "tempo_total_horas": 38
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "CE",
+    "dias": 0,
+    "horas": 20,
+    "tempo_total_horas": 20
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "DF",
+    "dias": 0,
+    "horas": 21,
+    "tempo_total_horas": 21
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "ES",
+    "dias": 0,
+    "horas": 11,
+    "tempo_total_horas": 11
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "GO",
+    "dias": 0,
+    "horas": 21,
+    "tempo_total_horas": 21
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "MA",
+    "dias": 0,
+    "horas": 16,
+    "tempo_total_horas": 16
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "MG",
+    "dias": 1,
+    "horas": 4,
+    "tempo_total_horas": 28
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "MS",
+    "dias": 0,
+    "horas": 18,
+    "tempo_total_horas": 18
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "MT",
+    "dias": 2,
+    "horas": 3,
+    "tempo_total_horas": 51
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "PA",
+    "dias": 2,
+    "horas": 13,
+    "tempo_total_horas": 61
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "PB",
+    "dias": 0,
+    "horas": 20,
+    "tempo_total_horas": 20
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "PE",
+    "dias": 0,
+    "horas": 20,
+    "tempo_total_horas": 20
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "PI",
+    "dias": 0,
+    "horas": 9,
+    "tempo_total_horas": 9
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "PR",
+    "dias": 0,
+    "horas": 11,
+    "tempo_total_horas": 11
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "RJ",
+    "dias": 1,
+    "horas": 5,
+    "tempo_total_horas": 29
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "RN",
+    "dias": 0,
+    "horas": 20,
+    "tempo_total_horas": 20
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "RO",
+    "dias": 0,
+    "horas": 22,
+    "tempo_total_horas": 22
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "RR",
+    "dias": 1,
+    "horas": 7,
+    "tempo_total_horas": 31
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "RS",
+    "dias": 1,
+    "horas": 2,
+    "tempo_total_horas": 26
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "SC",
+    "dias": 0,
+    "horas": 17,
+    "tempo_total_horas": 17
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "SE",
+    "dias": 0,
+    "horas": 6,
+    "tempo_total_horas": 6
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "SP",
+    "dias": 1,
+    "horas": 21,
+    "tempo_total_horas": 45
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "TO",
+    "dias": 1,
+    "horas": 2,
+    "tempo_total_horas": 26
   }
 ]

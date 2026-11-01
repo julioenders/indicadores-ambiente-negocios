@@ -2,8 +2,8 @@
   {
     "uf": "RR",
     "pct_municipios_integrados_redesim": 100.0,
-    "pj_em_municipios_integrados": 50933,
-    "pj_total_uf": 50933,
+    "pj_em_municipios_integrados": 51314,
+    "pj_total_uf": 51314,
     "pct_pj_coberta_redesim": 100.0,
     "score_proxy_lei_geral": 100.0,
     "classificacao": "ALTA"
@@ -20,8 +20,8 @@
   {
     "uf": "AC",
     "pct_municipios_integrados_redesim": 100.0,
-    "pj_em_municipios_integrados": 55305,
-    "pj_total_uf": 55305,
+    "pj_em_municipios_integrados": 55603,
+    "pj_total_uf": 55603,
     "pct_pj_coberta_redesim": 100.0,
     "score_proxy_lei_geral": 100.0,
     "classificacao": "ALTA"
@@ -36,30 +36,21 @@
     "classificacao": "ALTA"
   },
   {
+    "uf": "MT",
+    "pct_municipios_integrados_redesim": 100.0,
+    "pj_em_municipios_integrados": 578466,
+    "pj_total_uf": 578466,
+    "pct_pj_coberta_redesim": 100.0,
+    "score_proxy_lei_geral": 100.0,
+    "classificacao": "ALTA"
+  },
+  {
     "uf": "AM",
     "pct_municipios_integrados_redesim": 100.0,
     "pj_em_municipios_integrados": 225375,
     "pj_total_uf": 225375,
     "pct_pj_coberta_redesim": 100.0,
     "score_proxy_lei_geral": 100.0,
-    "classificacao": "ALTA"
-  },
-  {
-    "uf": "RO",
-    "pct_municipios_integrados_redesim": 100.0,
-    "pj_em_municipios_integrados": 174829,
-    "pj_total_uf": 174829,
-    "pct_pj_coberta_redesim": 100.0,
-    "score_proxy_lei_geral": 100.0,
-    "classificacao": "ALTA"
-  },
-  {
-    "uf": "MT",
-    "pct_municipios_integrados_redesim": 99.3,
-    "pj_em_municipios_integrados": 575791,
-    "pj_total_uf": 576019,
-    "pct_pj_coberta_redesim": 100.0,
-    "score_proxy_lei_geral": 99.7,
     "classificacao": "ALTA"
   },
   {
@@ -81,30 +72,21 @@
     "classificacao": "ALTA"
   },
   {
-    "uf": "SC",
-    "pct_municipios_integrados_redesim": 94.9,
-    "pj_em_municipios_integrados": 1547269,
-    "pj_total_uf": 1556881,
-    "pct_pj_coberta_redesim": 99.4,
-    "score_proxy_lei_geral": 97.2,
-    "classificacao": "ALTA"
-  },
-  {
     "uf": "AP",
     "pct_municipios_integrados_redesim": 93.8,
-    "pj_em_municipios_integrados": 52060,
-    "pj_total_uf": 52170,
+    "pj_em_municipios_integrados": 52395,
+    "pj_total_uf": 52505,
     "pct_pj_coberta_redesim": 99.8,
     "score_proxy_lei_geral": 96.8,
     "classificacao": "ALTA"
   },
   {
-    "uf": "SE",
-    "pct_municipios_integrados_redesim": 89.3,
-    "pj_em_municipios_integrados": 173721,
-    "pj_total_uf": 175926,
-    "pct_pj_coberta_redesim": 98.7,
-    "score_proxy_lei_geral": 94.0,
+    "uf": "SC",
+    "pct_municipios_integrados_redesim": 93.6,
+    "pj_em_municipios_integrados": 1474130,
+    "pj_total_uf": 1563254,
+    "pct_pj_coberta_redesim": 94.3,
+    "score_proxy_lei_geral": 93.9,
     "classificacao": "ALTA"
   },
   {
@@ -117,11 +99,11 @@
     "classificacao": "ALTA"
   },
   {
-    "uf": "PA",
-    "pct_municipios_integrados_redesim": 81.2,
-    "pj_em_municipios_integrados": 506023,
-    "pj_total_uf": 520181,
-    "pct_pj_coberta_redesim": 97.3,
+    "uf": "SE",
+    "pct_municipios_integrados_redesim": 86.7,
+    "pj_em_municipios_integrados": 162020,
+    "pj_total_uf": 176727,
+    "pct_pj_coberta_redesim": 91.7,
     "score_proxy_lei_geral": 89.2,
     "classificacao": "ALTA"
   },
@@ -135,21 +117,21 @@
     "classificacao": "ALTA"
   },
   {
-    "uf": "ES",
-    "pct_municipios_integrados_redesim": 76.9,
-    "pj_em_municipios_integrados": 585512,
-    "pj_total_uf": 620237,
-    "pct_pj_coberta_redesim": 94.4,
-    "score_proxy_lei_geral": 85.7,
+    "uf": "PA",
+    "pct_municipios_integrados_redesim": 80.6,
+    "pj_em_municipios_integrados": 507244,
+    "pj_total_uf": 523792,
+    "pct_pj_coberta_redesim": 96.8,
+    "score_proxy_lei_geral": 88.7,
     "classificacao": "ALTA"
   },
   {
-    "uf": "AL",
-    "pct_municipios_integrados_redesim": 76.5,
-    "pj_em_municipios_integrados": 222905,
-    "pj_total_uf": 237146,
-    "pct_pj_coberta_redesim": 94.0,
-    "score_proxy_lei_geral": 85.2,
+    "uf": "ES",
+    "pct_municipios_integrados_redesim": 80.8,
+    "pj_em_municipios_integrados": 580888,
+    "pj_total_uf": 622594,
+    "pct_pj_coberta_redesim": 93.3,
+    "score_proxy_lei_geral": 87.0,
     "classificacao": "ALTA"
   },
   {
@@ -162,39 +144,48 @@
     "classificacao": "ALTA"
   },
   {
-    "uf": "TO",
-    "pct_municipios_integrados_redesim": 71.2,
-    "pj_em_municipios_integrados": 160884,
-    "pj_total_uf": 182306,
-    "pct_pj_coberta_redesim": 88.2,
-    "score_proxy_lei_geral": 79.7,
+    "uf": "RN",
+    "pct_municipios_integrados_redesim": 68.9,
+    "pj_em_municipios_integrados": 287250,
+    "pj_total_uf": 312788,
+    "pct_pj_coberta_redesim": 91.8,
+    "score_proxy_lei_geral": 80.3,
+    "classificacao": "ALTA"
+  },
+  {
+    "uf": "AL",
+    "pct_municipios_integrados_redesim": 77.5,
+    "pj_em_municipios_integrados": 194216,
+    "pj_total_uf": 238335,
+    "pct_pj_coberta_redesim": 81.5,
+    "score_proxy_lei_geral": 79.5,
     "classificacao": "MEDIA"
   },
   {
-    "uf": "MA",
-    "pct_municipios_integrados_redesim": 67.7,
-    "pj_em_municipios_integrados": 340807,
-    "pj_total_uf": 379663,
-    "pct_pj_coberta_redesim": 89.8,
-    "score_proxy_lei_geral": 78.8,
+    "uf": "TO",
+    "pct_municipios_integrados_redesim": 71.2,
+    "pj_em_municipios_integrados": 160054,
+    "pj_total_uf": 183089,
+    "pct_pj_coberta_redesim": 87.4,
+    "score_proxy_lei_geral": 79.3,
     "classificacao": "MEDIA"
   },
   {
     "uf": "PI",
     "pct_municipios_integrados_redesim": 64.7,
-    "pj_em_municipios_integrados": 219909,
-    "pj_total_uf": 240036,
-    "pct_pj_coberta_redesim": 91.6,
-    "score_proxy_lei_geral": 78.2,
+    "pj_em_municipios_integrados": 224365,
+    "pj_total_uf": 241198,
+    "pct_pj_coberta_redesim": 93.0,
+    "score_proxy_lei_geral": 78.8,
     "classificacao": "MEDIA"
   },
   {
-    "uf": "RN",
-    "pct_municipios_integrados_redesim": 70.1,
-    "pj_em_municipios_integrados": 259966,
-    "pj_total_uf": 311139,
-    "pct_pj_coberta_redesim": 83.6,
-    "score_proxy_lei_geral": 76.8,
+    "uf": "RO",
+    "pct_municipios_integrados_redesim": 92.3,
+    "pj_em_municipios_integrados": 105971,
+    "pj_total_uf": 175629,
+    "pct_pj_coberta_redesim": 60.3,
+    "score_proxy_lei_geral": 76.3,
     "classificacao": "MEDIA"
   },
   {
@@ -216,6 +207,15 @@
     "classificacao": "MEDIA"
   },
   {
+    "uf": "MA",
+    "pct_municipios_integrados_redesim": 68.7,
+    "pj_em_municipios_integrados": 234385,
+    "pj_total_uf": 381863,
+    "pct_pj_coberta_redesim": 61.4,
+    "score_proxy_lei_geral": 65.0,
+    "classificacao": "MEDIA"
+  },
+  {
     "uf": "PE",
     "pct_municipios_integrados_redesim": 57.3,
     "pj_em_municipios_integrados": 457904,
@@ -225,21 +225,21 @@
     "classificacao": "MEDIA"
   },
   {
-    "uf": "PB",
-    "pct_municipios_integrados_redesim": 68.6,
-    "pj_em_municipios_integrados": 147047,
-    "pj_total_uf": 353712,
-    "pct_pj_coberta_redesim": 41.6,
-    "score_proxy_lei_geral": 55.1,
-    "classificacao": "MEDIA"
-  },
-  {
     "uf": "MG",
     "pct_municipios_integrados_redesim": 37.4,
     "pj_em_municipios_integrados": 1591655,
     "pj_total_uf": 2216398,
     "pct_pj_coberta_redesim": 71.8,
     "score_proxy_lei_geral": 54.6,
+    "classificacao": "MEDIA"
+  },
+  {
+    "uf": "PB",
+    "pct_municipios_integrados_redesim": 66.4,
+    "pj_em_municipios_integrados": 150774,
+    "pj_total_uf": 355299,
+    "pct_pj_coberta_redesim": 42.4,
+    "score_proxy_lei_geral": 54.4,
     "classificacao": "MEDIA"
   }
 ]

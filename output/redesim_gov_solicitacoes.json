@@ -1,12 +1,6 @@
 [
   {
     "ano": 2025,
-    "mes": 10,
-    "uf": "BR",
-    "solicitacoes": 68644
-  },
-  {
-    "ano": 2025,
     "mes": 11,
     "uf": "BR",
     "solicitacoes": 70677
@@ -70,5 +64,11 @@
     "mes": 9,
     "uf": "BR",
     "solicitacoes": 94033
+  },
+  {
+    "ano": 2026,
+    "mes": 10,
+    "uf": "BR",
+    "solicitacoes": 85245
   }
 ]
