@@ -1,164 +1,164 @@
 [
   {
     "uf": "PA",
-    "matriz": 1426624,
-    "filial": 64680,
-    "total": 1491304
+    "matriz": 1446057,
+    "filial": 65160,
+    "total": 1511217
   },
   {
     "uf": "ES",
-    "matriz": 1486364,
-    "filial": 70308,
-    "total": 1556672
+    "matriz": 1506213,
+    "filial": 70838,
+    "total": 1577051
   },
   {
     "uf": "RS",
-    "matriz": 4760194,
-    "filial": 246508,
-    "total": 5006702
+    "matriz": 4815023,
+    "filial": 247579,
+    "total": 5062602
   },
   {
     "uf": "AM",
-    "matriz": 763049,
-    "filial": 34947,
-    "total": 797996
+    "matriz": 774765,
+    "filial": 35183,
+    "total": 809948
   },
   {
     "uf": "MT",
-    "matriz": 1357614,
-    "filial": 71501,
-    "total": 1429115
+    "matriz": 1377062,
+    "filial": 72092,
+    "total": 1449154
   },
   {
     "uf": "MG",
-    "matriz": 7646740,
-    "filial": 326220,
-    "total": 7972960
+    "matriz": 7737120,
+    "filial": 328020,
+    "total": 8065140
   },
   {
     "uf": "PR",
-    "matriz": 4800141,
-    "filial": 217860,
-    "total": 5018001
+    "matriz": 4864754,
+    "filial": 219322,
+    "total": 5084076
   },
   {
     "uf": "CE",
-    "matriz": 2004528,
-    "filial": 85968,
-    "total": 2090496
+    "matriz": 2032035,
+    "filial": 86640,
+    "total": 2118675
   },
   {
     "uf": "BA",
-    "matriz": 3469994,
-    "filial": 159004,
-    "total": 3628998
+    "matriz": 3509918,
+    "filial": 159803,
+    "total": 3669721
   },
   {
     "uf": "PI",
-    "matriz": 602922,
-    "filial": 29584,
-    "total": 632506
+    "matriz": 609966,
+    "filial": 29778,
+    "total": 639744
   },
   {
     "uf": "AL",
-    "matriz": 671429,
-    "filial": 27651,
-    "total": 699080
+    "matriz": 679545,
+    "filial": 27854,
+    "total": 707399
   },
   {
     "uf": "SP",
-    "matriz": 20302323,
-    "filial": 1022781,
-    "total": 21325104
+    "matriz": 20573173,
+    "filial": 1029982,
+    "total": 21603155
   },
   {
     "uf": "GO",
-    "matriz": 2566490,
-    "filial": 103343,
-    "total": 2669833
+    "matriz": 2603859,
+    "filial": 104266,
+    "total": 2708125
   },
   {
     "uf": "MS",
-    "matriz": 939490,
-    "filial": 52806,
-    "total": 992296
+    "matriz": 951989,
+    "filial": 53276,
+    "total": 1005265
   },
   {
     "uf": "AC",
-    "matriz": 160005,
-    "filial": 8445,
-    "total": 168450
+    "matriz": 161847,
+    "filial": 8530,
+    "total": 170377
   },
   {
     "uf": "SE",
-    "matriz": 468889,
-    "filial": 23221,
-    "total": 492110
+    "matriz": 475053,
+    "filial": 23382,
+    "total": 498435
   },
   {
     "uf": "PE",
-    "matriz": 2097477,
-    "filial": 101290,
-    "total": 2198767
+    "matriz": 2122773,
+    "filial": 101975,
+    "total": 2224748
   },
   {
     "uf": "RJ",
-    "matriz": 6014387,
-    "filial": 226408,
-    "total": 6240795
+    "matriz": 6089983,
+    "filial": 227552,
+    "total": 6317535
   },
   {
     "uf": "DF",
-    "matriz": 1235115,
-    "filial": 49873,
-    "total": 1284988
+    "matriz": 1253339,
+    "filial": 50166,
+    "total": 1303505
   },
   {
     "uf": "RR",
-    "matriz": 138180,
-    "filial": 6903,
-    "total": 145083
+    "matriz": 140130,
+    "filial": 6970,
+    "total": 147100
   },
   {
     "uf": "AP",
-    "matriz": 153632,
-    "filial": 8624,
-    "total": 162256
+    "matriz": 155574,
+    "filial": 8688,
+    "total": 164262
   },
   {
     "uf": "SC",
-    "matriz": 3419913,
-    "filial": 178548,
-    "total": 3598461
+    "matriz": 3472689,
+    "filial": 180215,
+    "total": 3652904
   },
   {
     "uf": "RO",
-    "matriz": 485604,
-    "filial": 26890,
-    "total": 512494
+    "matriz": 491429,
+    "filial": 27050,
+    "total": 518479
   },
   {
     "uf": "TO",
-    "matriz": 474002,
-    "filial": 21124,
-    "total": 495126
+    "matriz": 479393,
+    "filial": 21294,
+    "total": 500687
   },
   {
     "uf": "PB",
-    "matriz": 904377,
-    "filial": 39541,
-    "total": 943918
+    "matriz": 916053,
+    "filial": 39985,
+    "total": 956038
   },
   {
     "uf": "RN",
-    "matriz": 799104,
-    "filial": 40563,
-    "total": 839667
+    "matriz": 810220,
+    "filial": 40847,
+    "total": 851067
   },
   {
     "uf": "MA",
-    "matriz": 1050551,
-    "filial": 42785,
-    "total": 1093336
+    "matriz": 1063481,
+    "filial": 43074,
+    "total": 1106555
   }
 ]

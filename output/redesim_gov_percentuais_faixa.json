@@ -1,24 +1,6 @@
 [
   {
     "ano": 2025,
-    "mes": 11,
-    "tipo": "viabilidade",
-    "percentual1": 88,
-    "percentual2": 8,
-    "percentual3": 2,
-    "percentual4": 2
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "tipo": "registro_inscricao",
-    "percentual1": 94,
-    "percentual2": 2,
-    "percentual3": 1,
-    "percentual4": 3
-  },
-  {
-    "ano": 2025,
     "mes": 12,
     "tipo": "viabilidade",
     "percentual1": 89,
@@ -214,5 +196,23 @@
     "percentual2": 4,
     "percentual3": 3,
     "percentual4": 5
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "tipo": "viabilidade",
+    "percentual1": 87,
+    "percentual2": 5,
+    "percentual3": 3,
+    "percentual4": 5
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "tipo": "registro_inscricao",
+    "percentual1": 87,
+    "percentual2": 3,
+    "percentual3": 3,
+    "percentual4": 7
   }
 ]

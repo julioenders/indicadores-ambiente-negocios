@@ -3,533 +3,393 @@
     "State ID": 11,
     "State": "Rondônia",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 61.0
+    "Sector": "Não Especificado",
+    "Establishments": 56.0
   },
   {
     "State ID": 11,
     "State": "Rondônia",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 13232.0
-  },
-  {
-    "State ID": 11,
-    "State": "Rondônia",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 400.0
-  },
-  {
-    "State ID": 11,
-    "State": "Rondônia",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 603.0
+    "Sector": "Indústria",
+    "Establishments": 14139.0
   },
   {
     "State ID": 11,
     "State": "Rondônia",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 55213.0
+    "Establishments": 54543.0
   },
   {
     "State ID": 11,
     "State": "Rondônia",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 78551.0
+    "Sector": "Serviços",
+    "Establishments": 78200.0
   },
   {
     "State ID": 11,
     "State": "Rondônia",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 2268.0
+    "Establishments": 2276.0
   },
   {
     "State ID": 11,
     "State": "Rondônia",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 13644.0
+    "Establishments": 13575.0
   },
   {
     "State ID": 12,
     "State": "Acre",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 10.0
+    "Sector": "Não Especificado",
+    "Establishments": 9.0
   },
   {
     "State ID": 12,
     "State": "Acre",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 3304.0
-  },
-  {
-    "State ID": 12,
-    "State": "Acre",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 40.0
-  },
-  {
-    "State ID": 12,
-    "State": "Acre",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 91.0
+    "Sector": "Indústria",
+    "Establishments": 3444.0
   },
   {
     "State ID": 12,
     "State": "Acre",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 20251.0
+    "Establishments": 20134.0
   },
   {
     "State ID": 12,
     "State": "Acre",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 22110.0
+    "Sector": "Serviços",
+    "Establishments": 22292.0
   },
   {
     "State ID": 12,
     "State": "Acre",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 528.0
+    "Establishments": 535.0
   },
   {
     "State ID": 12,
     "State": "Acre",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 2868.0
+    "Establishments": 2879.0
   },
   {
     "State ID": 13,
     "State": "Amazonas",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 44.0
+    "Sector": "Não Especificado",
+    "Establishments": 43.0
   },
   {
     "State ID": 13,
     "State": "Amazonas",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 19073.0
-  },
-  {
-    "State ID": 13,
-    "State": "Amazonas",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 139.0
-  },
-  {
-    "State ID": 13,
-    "State": "Amazonas",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 804.0
+    "Sector": "Indústria",
+    "Establishments": 20301.0
   },
   {
     "State ID": 13,
     "State": "Amazonas",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 91539.0
+    "Establishments": 92262.0
   },
   {
     "State ID": 13,
     "State": "Amazonas",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 143713.0
+    "Sector": "Serviços",
+    "Establishments": 145993.0
   },
   {
     "State ID": 13,
     "State": "Amazonas",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 1462.0
+    "Establishments": 1473.0
   },
   {
     "State ID": 13,
     "State": "Amazonas",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 14228.0
+    "Establishments": 14383.0
   },
   {
     "State ID": 14,
     "State": "Roraima",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 12.0
+    "Sector": "Não Especificado",
+    "Establishments": 9.0
   },
   {
     "State ID": 14,
     "State": "Roraima",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 3223.0
-  },
-  {
-    "State ID": 14,
-    "State": "Roraima",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 72.0
-  },
-  {
-    "State ID": 14,
-    "State": "Roraima",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 86.0
+    "Sector": "Indústria",
+    "Establishments": 3281.0
   },
   {
     "State ID": 14,
     "State": "Roraima",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 17600.0
+    "Establishments": 17103.0
   },
   {
     "State ID": 14,
     "State": "Roraima",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 23965.0
+    "Sector": "Serviços",
+    "Establishments": 23182.0
   },
   {
     "State ID": 14,
     "State": "Roraima",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 585.0
+    "Establishments": 571.0
   },
   {
     "State ID": 14,
     "State": "Roraima",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 3147.0
+    "Establishments": 3033.0
   },
   {
     "State ID": 15,
     "State": "Pará",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 108.0
+    "Sector": "Não Especificado",
+    "Establishments": 106.0
   },
   {
     "State ID": 15,
     "State": "Pará",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 36158.0
-  },
-  {
-    "State ID": 15,
-    "State": "Pará",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 847.0
-  },
-  {
-    "State ID": 15,
-    "State": "Pará",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 1172.0
+    "Sector": "Indústria",
+    "Establishments": 38594.0
   },
   {
     "State ID": 15,
     "State": "Pará",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 190418.0
+    "Establishments": 191335.0
   },
   {
     "State ID": 15,
     "State": "Pará",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 216286.0
+    "Sector": "Serviços",
+    "Establishments": 219167.0
   },
   {
     "State ID": 15,
     "State": "Pará",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 5698.0
+    "Establishments": 5792.0
   },
   {
     "State ID": 15,
     "State": "Pará",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 29228.0
+    "Establishments": 29546.0
   },
   {
     "State ID": 16,
     "State": "Amapá",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 9.0
   },
   {
     "State ID": 16,
     "State": "Amapá",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 3491.0
-  },
-  {
-    "State ID": 16,
-    "State": "Amapá",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 134.0
-  },
-  {
-    "State ID": 16,
-    "State": "Amapá",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 111.0
+    "Sector": "Indústria",
+    "Establishments": 3756.0
   },
   {
     "State ID": 16,
     "State": "Amapá",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 18353.0
+    "Establishments": 18409.0
   },
   {
     "State ID": 16,
     "State": "Amapá",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 21710.0
+    "Sector": "Serviços",
+    "Establishments": 21930.0
   },
   {
     "State ID": 16,
     "State": "Amapá",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 299.0
+    "Establishments": 296.0
   },
   {
     "State ID": 16,
     "State": "Amapá",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 2929.0
+    "Establishments": 2946.0
   },
   {
     "State ID": 17,
     "State": "Tocantins",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 22.0
   },
   {
     "State ID": 17,
     "State": "Tocantins",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 12219.0
-  },
-  {
-    "State ID": 17,
-    "State": "Tocantins",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 359.0
-  },
-  {
-    "State ID": 17,
-    "State": "Tocantins",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 637.0
+    "Sector": "Indústria",
+    "Establishments": 13277.0
   },
   {
     "State ID": 17,
     "State": "Tocantins",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 54763.0
+    "Establishments": 54764.0
   },
   {
     "State ID": 17,
     "State": "Tocantins",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 80065.0
+    "Sector": "Serviços",
+    "Establishments": 80460.0
   },
   {
     "State ID": 17,
     "State": "Tocantins",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 3729.0
+    "Establishments": 3768.0
   },
   {
     "State ID": 17,
     "State": "Tocantins",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 15398.0
+    "Establishments": 15553.0
   },
   {
     "State ID": 21,
     "State": "Maranhão",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 108.0
   },
   {
     "State ID": 21,
     "State": "Maranhão",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 20951.0
-  },
-  {
-    "State ID": 21,
-    "State": "Maranhão",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 323.0
-  },
-  {
-    "State ID": 21,
-    "State": "Maranhão",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 834.0
+    "Sector": "Indústria",
+    "Establishments": 22293.0
   },
   {
     "State ID": 21,
     "State": "Maranhão",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 147559.0
+    "Establishments": 147979.0
   },
   {
     "State ID": 21,
     "State": "Maranhão",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 146161.0
+    "Sector": "Serviços",
+    "Establishments": 147699.0
   },
   {
     "State ID": 21,
     "State": "Maranhão",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 3416.0
+    "Establishments": 3445.0
   },
   {
     "State ID": 21,
     "State": "Maranhão",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 19763.0
+    "Establishments": 19750.0
   },
   {
     "State ID": 22,
     "State": "Piauí",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 78.0
   },
   {
     "State ID": 22,
     "State": "Piauí",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 15240.0
-  },
-  {
-    "State ID": 22,
-    "State": "Piauí",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 278.0
-  },
-  {
-    "State ID": 22,
-    "State": "Piauí",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 923.0
+    "Sector": "Indústria",
+    "Establishments": 16474.0
   },
   {
     "State ID": 22,
     "State": "Piauí",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 87879.0
+    "Establishments": 87834.0
   },
   {
     "State ID": 22,
     "State": "Piauí",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 95938.0
+    "Sector": "Serviços",
+    "Establishments": 96751.0
   },
   {
     "State ID": 22,
     "State": "Piauí",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 1911.0
+    "Establishments": 1919.0
   },
   {
     "State ID": 22,
     "State": "Piauí",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 12703.0
+    "Establishments": 12808.0
   },
   {
     "State ID": 23,
     "State": "Ceará",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 103.0
   },
   {
     "State ID": 23,
     "State": "Ceará",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 59980.0
-  },
-  {
-    "State ID": 23,
-    "State": "Ceará",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 808.0
-  },
-  {
-    "State ID": 23,
-    "State": "Ceará",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 2567.0
+    "Sector": "Indústria",
+    "Establishments": 63587.0
   },
   {
     "State ID": 23,
@@ -542,995 +402,743 @@
     "State ID": 23,
     "State": "Ceará",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 369750.0
+    "Sector": "Serviços",
+    "Establishments": 373047.0
   },
   {
     "State ID": 23,
     "State": "Ceará",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 4138.0
+    "Establishments": 4147.0
   },
   {
     "State ID": 23,
     "State": "Ceará",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 38542.0
+    "Establishments": 38784.0
   },
   {
     "State ID": 24,
     "State": "Rio Grande do Norte",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 46.0
   },
   {
     "State ID": 24,
     "State": "Rio Grande do Norte",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 23234.0
-  },
-  {
-    "State ID": 24,
-    "State": "Rio Grande do Norte",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 674.0
-  },
-  {
-    "State ID": 24,
-    "State": "Rio Grande do Norte",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 1274.0
+    "Sector": "Indústria",
+    "Establishments": 24776.0
   },
   {
     "State ID": 24,
     "State": "Rio Grande do Norte",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 92564.0
+    "Establishments": 90906.0
   },
   {
     "State ID": 24,
     "State": "Rio Grande do Norte",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 152998.0
+    "Sector": "Serviços",
+    "Establishments": 150705.0
   },
   {
     "State ID": 24,
     "State": "Rio Grande do Norte",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 2044.0
+    "Establishments": 2007.0
   },
   {
     "State ID": 24,
     "State": "Rio Grande do Norte",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 21388.0
+    "Establishments": 20869.0
   },
   {
     "State ID": 25,
     "State": "Paraíba",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 38.0
   },
   {
     "State ID": 25,
     "State": "Paraíba",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 23818.0
-  },
-  {
-    "State ID": 25,
-    "State": "Paraíba",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 415.0
-  },
-  {
-    "State ID": 25,
-    "State": "Paraíba",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 774.0
+    "Sector": "Indústria",
+    "Establishments": 25102.0
   },
   {
     "State ID": 25,
     "State": "Paraíba",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 104772.0
+    "Establishments": 104853.0
   },
   {
     "State ID": 25,
     "State": "Paraíba",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 160666.0
+    "Sector": "Serviços",
+    "Establishments": 162068.0
   },
   {
     "State ID": 25,
     "State": "Paraíba",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 1387.0
+    "Establishments": 1398.0
   },
   {
     "State ID": 25,
     "State": "Paraíba",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 26760.0
+    "Establishments": 26869.0
   },
   {
     "State ID": 26,
     "State": "Pernambuco",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 100.0
   },
   {
     "State ID": 26,
     "State": "Pernambuco",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 62410.0
-  },
-  {
-    "State ID": 26,
-    "State": "Pernambuco",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 485.0
-  },
-  {
-    "State ID": 26,
-    "State": "Pernambuco",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 1723.0
+    "Sector": "Indústria",
+    "Establishments": 64936.0
   },
   {
     "State ID": 26,
     "State": "Pernambuco",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 205498.0
+    "Establishments": 205619.0
   },
   {
     "State ID": 26,
     "State": "Pernambuco",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 378630.0
+    "Sector": "Serviços",
+    "Establishments": 381716.0
   },
   {
     "State ID": 26,
     "State": "Pernambuco",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 3671.0
+    "Establishments": 3689.0
   },
   {
     "State ID": 26,
     "State": "Pernambuco",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 41271.0
+    "Establishments": 41483.0
   },
   {
     "State ID": 27,
     "State": "Alagoas",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 24.0
   },
   {
     "State ID": 27,
     "State": "Alagoas",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 15834.0
-  },
-  {
-    "State ID": 27,
-    "State": "Alagoas",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 187.0
-  },
-  {
-    "State ID": 27,
-    "State": "Alagoas",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 1011.0
+    "Sector": "Indústria",
+    "Establishments": 17095.0
   },
   {
     "State ID": 27,
     "State": "Alagoas",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 71735.0
+    "Establishments": 71581.0
   },
   {
     "State ID": 27,
     "State": "Alagoas",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 114421.0
+    "Sector": "Serviços",
+    "Establishments": 115267.0
   },
   {
     "State ID": 27,
     "State": "Alagoas",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 1962.0
+    "Establishments": 1960.0
   },
   {
     "State ID": 27,
     "State": "Alagoas",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 13087.0
+    "Establishments": 13132.0
   },
   {
     "State ID": 28,
     "State": "Sergipe",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 26.0
   },
   {
     "State ID": 28,
     "State": "Sergipe",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 12665.0
-  },
-  {
-    "State ID": 28,
-    "State": "Sergipe",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 281.0
-  },
-  {
-    "State ID": 28,
-    "State": "Sergipe",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 343.0
+    "Sector": "Indústria",
+    "Establishments": 13080.0
   },
   {
     "State ID": 28,
     "State": "Sergipe",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 51099.0
+    "Establishments": 50200.0
   },
   {
     "State ID": 28,
     "State": "Sergipe",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 89595.0
+    "Sector": "Serviços",
+    "Establishments": 87947.0
   },
   {
     "State ID": 28,
     "State": "Sergipe",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 893.0
+    "Establishments": 869.0
   },
   {
     "State ID": 28,
     "State": "Sergipe",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 10612.0
+    "Establishments": 10422.0
   },
   {
     "State ID": 29,
     "State": "Bahia",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 211.0
+    "Sector": "Não Especificado",
+    "Establishments": 165.0
   },
   {
     "State ID": 29,
     "State": "Bahia",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 89011.0
-  },
-  {
-    "State ID": 29,
-    "State": "Bahia",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 2329.0
-  },
-  {
-    "State ID": 29,
-    "State": "Bahia",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 2901.0
+    "Sector": "Indústria",
+    "Establishments": 94463.0
   },
   {
     "State ID": 29,
     "State": "Bahia",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 402674.0
+    "Establishments": 400538.0
   },
   {
     "State ID": 29,
     "State": "Bahia",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 599275.0
+    "Sector": "Serviços",
+    "Establishments": 602469.0
   },
   {
     "State ID": 29,
     "State": "Bahia",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 10373.0
+    "Establishments": 10366.0
   },
   {
     "State ID": 29,
     "State": "Bahia",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 75277.0
+    "Establishments": 75717.0
   },
   {
     "State ID": 31,
     "State": "Minas Gerais",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 457.0
+    "Sector": "Não Especificado",
+    "Establishments": 456.0
   },
   {
     "State ID": 31,
     "State": "Minas Gerais",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 248980.0
-  },
-  {
-    "State ID": 31,
-    "State": "Minas Gerais",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 6719.0
-  },
-  {
-    "State ID": 31,
-    "State": "Minas Gerais",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 7141.0
+    "Sector": "Indústria",
+    "Establishments": 263203.0
   },
   {
     "State ID": 31,
     "State": "Minas Gerais",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 711807.0
+    "Establishments": 710782.0
   },
   {
     "State ID": 31,
     "State": "Minas Gerais",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 1520856.0
+    "Sector": "Serviços",
+    "Establishments": 1529371.0
   },
   {
     "State ID": 31,
     "State": "Minas Gerais",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 30703.0
+    "Establishments": 30775.0
   },
   {
     "State ID": 31,
     "State": "Minas Gerais",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 226043.0
+    "Establishments": 227072.0
   },
   {
     "State ID": 32,
     "State": "Espírito Santo",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 141.0
+    "Sector": "Não Especificado",
+    "Establishments": 140.0
   },
   {
     "State ID": 32,
     "State": "Espírito Santo",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 54577.0
-  },
-  {
-    "State ID": 32,
-    "State": "Espírito Santo",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 1695.0
-  },
-  {
-    "State ID": 32,
-    "State": "Espírito Santo",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 1270.0
+    "Sector": "Indústria",
+    "Establishments": 57663.0
   },
   {
     "State ID": 32,
     "State": "Espírito Santo",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 158456.0
+    "Establishments": 158275.0
   },
   {
     "State ID": 32,
     "State": "Espírito Santo",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 315586.0
+    "Sector": "Serviços",
+    "Establishments": 317141.0
   },
   {
     "State ID": 32,
     "State": "Espírito Santo",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 4511.0
+    "Establishments": 4553.0
   },
   {
     "State ID": 32,
     "State": "Espírito Santo",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 49731.0
+    "Establishments": 50057.0
   },
   {
     "State ID": 33,
     "State": "Rio de Janeiro",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 784.0
+    "Sector": "Não Especificado",
+    "Establishments": 785.0
   },
   {
     "State ID": 33,
     "State": "Rio de Janeiro",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 173038.0
-  },
-  {
-    "State ID": 33,
-    "State": "Rio de Janeiro",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 2121.0
-  },
-  {
-    "State ID": 33,
-    "State": "Rio de Janeiro",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 3960.0
+    "Sector": "Indústria",
+    "Establishments": 177724.0
   },
   {
     "State ID": 33,
     "State": "Rio de Janeiro",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 489388.0
+    "Establishments": 484639.0
   },
   {
     "State ID": 33,
     "State": "Rio de Janeiro",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 1387677.0
+    "Sector": "Serviços",
+    "Establishments": 1377210.0
   },
   {
     "State ID": 33,
     "State": "Rio de Janeiro",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 6125.0
+    "Establishments": 6012.0
   },
   {
     "State ID": 33,
     "State": "Rio de Janeiro",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 150465.0
+    "Establishments": 148143.0
   },
   {
     "State ID": 35,
     "State": "São Paulo",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 2700.0
+    "Sector": "Não Especificado",
+    "Establishments": 2638.0
   },
   {
     "State ID": 35,
     "State": "São Paulo",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 586561.0
-  },
-  {
-    "State ID": 35,
-    "State": "São Paulo",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 2506.0
-  },
-  {
-    "State ID": 35,
-    "State": "São Paulo",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 14190.0
+    "Sector": "Indústria",
+    "Establishments": 598424.0
   },
   {
     "State ID": 35,
     "State": "São Paulo",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 1850516.0
+    "Establishments": 1832700.0
   },
   {
     "State ID": 35,
     "State": "São Paulo",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 4787189.0
+    "Sector": "Serviços",
+    "Establishments": 4753899.0
   },
   {
     "State ID": 35,
     "State": "São Paulo",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 747703.0
+    "Establishments": 737976.0
   },
   {
     "State ID": 35,
     "State": "São Paulo",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 540899.0
+    "Establishments": 533763.0
   },
   {
     "State ID": 41,
     "State": "Paraná",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 858.0
+    "Sector": "Não Especificado",
+    "Establishments": 861.0
   },
   {
     "State ID": 41,
     "State": "Paraná",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 174484.0
-  },
-  {
-    "State ID": 41,
-    "State": "Paraná",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 1225.0
-  },
-  {
-    "State ID": 41,
-    "State": "Paraná",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 3486.0
+    "Sector": "Indústria",
+    "Establishments": 179790.0
   },
   {
     "State ID": 41,
     "State": "Paraná",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 481257.0
+    "Establishments": 481428.0
   },
   {
     "State ID": 41,
     "State": "Paraná",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 1055963.0
+    "Sector": "Serviços",
+    "Establishments": 1063458.0
   },
   {
     "State ID": 41,
     "State": "Paraná",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 19853.0
+    "Establishments": 19929.0
   },
   {
     "State ID": 41,
     "State": "Paraná",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 181503.0
+    "Establishments": 182254.0
   },
   {
     "State ID": 42,
     "State": "Santa Catarina",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 309.0
+    "Sector": "Não Especificado",
+    "Establishments": 304.0
   },
   {
     "State ID": 42,
     "State": "Santa Catarina",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 169347.0
-  },
-  {
-    "State ID": 42,
-    "State": "Santa Catarina",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 995.0
-  },
-  {
-    "State ID": 42,
-    "State": "Santa Catarina",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 3284.0
+    "Sector": "Indústria",
+    "Establishments": 173305.0
   },
   {
     "State ID": 42,
     "State": "Santa Catarina",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 326298.0
+    "Establishments": 324688.0
   },
   {
     "State ID": 42,
     "State": "Santa Catarina",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 813662.0
+    "Sector": "Serviços",
+    "Establishments": 814788.0
   },
   {
     "State ID": 42,
     "State": "Santa Catarina",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 9744.0
+    "Establishments": 9669.0
   },
   {
     "State ID": 42,
     "State": "Santa Catarina",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 152009.0
+    "Establishments": 151509.0
   },
   {
     "State ID": 43,
     "State": "Rio Grande do Sul",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 823.0
+    "Sector": "Não Especificado",
+    "Establishments": 660.0
   },
   {
     "State ID": 43,
     "State": "Rio Grande do Sul",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 161766.0
-  },
-  {
-    "State ID": 43,
-    "State": "Rio Grande do Sul",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 1775.0
-  },
-  {
-    "State ID": 43,
-    "State": "Rio Grande do Sul",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 3739.0
+    "Sector": "Indústria",
+    "Establishments": 165161.0
   },
   {
     "State ID": 43,
     "State": "Rio Grande do Sul",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 429603.0
+    "Establishments": 422030.0
   },
   {
     "State ID": 43,
     "State": "Rio Grande do Sul",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 887987.0
+    "Sector": "Serviços",
+    "Establishments": 877847.0
   },
   {
     "State ID": 43,
     "State": "Rio Grande do Sul",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 15715.0
+    "Establishments": 15523.0
   },
   {
     "State ID": 43,
     "State": "Rio Grande do Sul",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 162492.0
+    "Establishments": 159809.0
   },
   {
     "State ID": 50,
     "State": "Mato Grosso do Sul",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 98.0
   },
   {
     "State ID": 50,
     "State": "Mato Grosso do Sul",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 26421.0
-  },
-  {
-    "State ID": 50,
-    "State": "Mato Grosso do Sul",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 297.0
-  },
-  {
-    "State ID": 50,
-    "State": "Mato Grosso do Sul",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 967.0
+    "Sector": "Indústria",
+    "Establishments": 27803.0
   },
   {
     "State ID": 50,
     "State": "Mato Grosso do Sul",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 101421.0
+    "Establishments": 101409.0
   },
   {
     "State ID": 50,
     "State": "Mato Grosso do Sul",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 187220.0
+    "Sector": "Serviços",
+    "Establishments": 188638.0
   },
   {
     "State ID": 50,
     "State": "Mato Grosso do Sul",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 11723.0
+    "Establishments": 11728.0
   },
   {
     "State ID": 50,
     "State": "Mato Grosso do Sul",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 32976.0
+    "Establishments": 33224.0
   },
   {
     "State ID": 51,
     "State": "Mato Grosso",
     "Sector ID": 0,
-    "Sector": "Não especificado",
-    "Establishments": 96.0
+    "Sector": "Não Especificado",
+    "Establishments": 91.0
   },
   {
     "State ID": 51,
     "State": "Mato Grosso",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 44634.0
-  },
-  {
-    "State ID": 51,
-    "State": "Mato Grosso",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 1137.0
-  },
-  {
-    "State ID": 51,
-    "State": "Mato Grosso",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 1786.0
+    "Sector": "Indústria",
+    "Establishments": 47864.0
   },
   {
     "State ID": 51,
     "State": "Mato Grosso",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 154440.0
+    "Establishments": 154375.0
   },
   {
     "State ID": 51,
     "State": "Mato Grosso",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 275358.0
+    "Sector": "Serviços",
+    "Establishments": 277478.0
   },
   {
     "State ID": 51,
     "State": "Mato Grosso",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 18152.0
+    "Establishments": 18290.0
   },
   {
     "State ID": 51,
     "State": "Mato Grosso",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 51101.0
+    "Establishments": 51499.0
   },
   {
     "State ID": 52,
     "State": "Goiás",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 255.0
   },
   {
     "State ID": 52,
     "State": "Goiás",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 88957.0
-  },
-  {
-    "State ID": 52,
-    "State": "Goiás",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 1256.0
-  },
-  {
-    "State ID": 52,
-    "State": "Goiás",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 2775.0
+    "Sector": "Indústria",
+    "Establishments": 93409.0
   },
   {
     "State ID": 52,
     "State": "Goiás",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 283886.0
+    "Establishments": 284105.0
   },
   {
     "State ID": 52,
     "State": "Goiás",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 524606.0
+    "Sector": "Serviços",
+    "Establishments": 529086.0
   },
   {
     "State ID": 52,
     "State": "Goiás",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 16438.0
+    "Establishments": 16497.0
   },
   {
     "State ID": 52,
     "State": "Goiás",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 87465.0
+    "Establishments": 88101.0
   },
   {
     "State ID": 53,
     "State": "Distrito Federal",
     "Sector ID": 0,
-    "Sector": "Não especificado",
+    "Sector": "Não Especificado",
     "Establishments": 90.0
   },
   {
     "State ID": 53,
     "State": "Distrito Federal",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 25173.0
-  },
-  {
-    "State ID": 53,
-    "State": "Distrito Federal",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 105.0
-  },
-  {
-    "State ID": 53,
-    "State": "Distrito Federal",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 716.0
+    "Sector": "Indústria",
+    "Establishments": 26130.0
   },
   {
     "State ID": 53,
     "State": "Distrito Federal",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 100564.0
+    "Establishments": 100959.0
   },
   {
     "State ID": 53,
     "State": "Distrito Federal",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 293285.0
+    "Sector": "Serviços",
+    "Establishments": 295934.0
   },
   {
     "State ID": 53,
     "State": "Distrito Federal",
     "Sector ID": 41,
     "Sector": "Agropecuária",
-    "Establishments": 1658.0
+    "Establishments": 1667.0
   },
   {
     "State ID": 53,
     "State": "Distrito Federal",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 32517.0
+    "Establishments": 32692.0
   },
   {
     "State ID": 93,
     "State": "Exterior",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 45.0
-  },
-  {
-    "State ID": 93,
-    "State": "Exterior",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 1.0
-  },
-  {
-    "State ID": 93,
-    "State": "Exterior",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 5.0
+    "Sector": "Indústria",
+    "Establishments": 51.0
   },
   {
     "State ID": 93,
@@ -1543,50 +1151,36 @@
     "State ID": 93,
     "State": "Exterior",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 296.0
+    "Sector": "Serviços",
+    "Establishments": 295.0
   },
   {
     "State ID": 93,
     "State": "Exterior",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 94.0
+    "Establishments": 80.0
   },
   {
     "State ID": 99,
     "State": "Não informado",
     "Sector ID": 11,
-    "Sector": "Industria Transformação",
-    "Establishments": 46.0
-  },
-  {
-    "State ID": 99,
-    "State": "Não informado",
-    "Sector ID": 12,
-    "Sector": "Extrativa Mineral",
-    "Establishments": 1.0
-  },
-  {
-    "State ID": 99,
-    "State": "Não informado",
-    "Sector ID": 13,
-    "Sector": "SIUP - Serviços Industrias De Utilidade Pública",
-    "Establishments": 1.0
+    "Sector": "Indústria",
+    "Establishments": 49.0
   },
   {
     "State ID": 99,
     "State": "Não informado",
     "Sector ID": 21,
     "Sector": "Comércio",
-    "Establishments": 163.0
+    "Establishments": 165.0
   },
   {
     "State ID": 99,
     "State": "Não informado",
     "Sector ID": 31,
-    "Sector": "Serviço",
-    "Establishments": 218.0
+    "Sector": "Serviços",
+    "Establishments": 222.0
   },
   {
     "State ID": 99,
@@ -1598,8 +1192,8 @@
   {
     "State ID": 99,
     "State": "Não informado",
-    "Sector ID": 61,
+    "Sector ID": 51,
     "Sector": "Construção",
-    "Establishments": 39.0
+    "Establishments": 37.0
   }
 ]

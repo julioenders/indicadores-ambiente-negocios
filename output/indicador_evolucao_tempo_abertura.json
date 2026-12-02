@@ -1,13 +1,6 @@
 [
   {
     "ano": "2025",
-    "mes": "11",
-    "dias": "1",
-    "horas": "1",
-    "tempo_total_horas": 25.0
-  },
-  {
-    "ano": "2025",
     "mes": "12",
     "dias": "1",
     "horas": "3",
@@ -82,5 +75,12 @@
     "dias": "1",
     "horas": "7",
     "tempo_total_horas": 31.0
+  },
+  {
+    "ano": "2026",
+    "mes": "11",
+    "dias": "1",
+    "horas": "12",
+    "tempo_total_horas": 36.0
   }
 ]

@@ -5,8 +5,8 @@
     "total_municipios": 15,
     "municipios_integrados": 15,
     "pct_integrados": 100.0,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "faixa": 0
   },
   {
@@ -25,8 +25,8 @@
     "total_municipios": 22,
     "municipios_integrados": 22,
     "pct_integrados": 100.0,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "faixa": 0
   },
   {
@@ -45,8 +45,8 @@
     "total_municipios": 142,
     "municipios_integrados": 142,
     "pct_integrados": 100.0,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "faixa": 0
   },
   {
@@ -57,6 +57,16 @@
     "pct_integrados": 100.0,
     "pj_ativas_integrados": 225375,
     "pj_total_uf": 225375,
+    "faixa": 0
+  },
+  {
+    "uf": "AP",
+    "periodo": "2020-12",
+    "total_municipios": 16,
+    "municipios_integrados": 16,
+    "pct_integrados": 100.0,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "faixa": 0
   },
   {
@@ -80,6 +90,16 @@
     "faixa": 2
   },
   {
+    "uf": "RO",
+    "periodo": "2020-12",
+    "total_municipios": 52,
+    "municipios_integrados": 50,
+    "pct_integrados": 96.2,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
+    "faixa": 0
+  },
+  {
     "uf": "PR",
     "periodo": "2020-12",
     "total_municipios": 399,
@@ -90,33 +110,23 @@
     "faixa": 0
   },
   {
-    "uf": "AP",
-    "periodo": "2020-12",
-    "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pct_integrados": 93.8,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
-    "faixa": 0
-  },
-  {
     "uf": "SC",
     "periodo": "2020-12",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pct_integrados": 93.6,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pct_integrados": 92.9,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "faixa": 1
   },
   {
-    "uf": "RO",
+    "uf": "SE",
     "periodo": "2020-12",
-    "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pct_integrados": 92.3,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "total_municipios": 75,
+    "municipios_integrados": 68,
+    "pct_integrados": 90.7,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "faixa": 0
   },
   {
@@ -130,13 +140,13 @@
     "faixa": 0
   },
   {
-    "uf": "SE",
+    "uf": "ES",
     "periodo": "2020-12",
-    "total_municipios": 75,
+    "total_municipios": 78,
     "municipios_integrados": 65,
-    "pct_integrados": 86.7,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "pct_integrados": 83.3,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "faixa": 0
   },
   {
@@ -150,23 +160,13 @@
     "faixa": 0
   },
   {
-    "uf": "ES",
-    "periodo": "2020-12",
-    "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pct_integrados": 80.8,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
-    "faixa": 0
-  },
-  {
     "uf": "PA",
     "periodo": "2020-12",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pct_integrados": 80.6,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pct_integrados": 79.9,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "faixa": 1
   },
   {
@@ -175,8 +175,18 @@
     "total_municipios": 102,
     "municipios_integrados": 79,
     "pct_integrados": 77.5,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
+    "faixa": 0
+  },
+  {
+    "uf": "TO",
+    "periodo": "2020-12",
+    "total_municipios": 139,
+    "municipios_integrados": 104,
+    "pct_integrados": 74.8,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "faixa": 0
   },
   {
@@ -190,53 +200,43 @@
     "faixa": 0
   },
   {
-    "uf": "TO",
-    "periodo": "2020-12",
-    "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pct_integrados": 71.2,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
-    "faixa": 0
-  },
-  {
     "uf": "RN",
     "periodo": "2020-12",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pct_integrados": 68.9,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
-    "faixa": 0
-  },
-  {
-    "uf": "MA",
-    "periodo": "2020-12",
-    "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pct_integrados": 68.7,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 114,
+    "pct_integrados": 68.3,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "faixa": 0
   },
   {
     "uf": "PB",
     "periodo": "2020-12",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pct_integrados": 66.4,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pct_integrados": 66.8,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "faixa": 1
+  },
+  {
+    "uf": "MA",
+    "periodo": "2020-12",
+    "total_municipios": 217,
+    "municipios_integrados": 142,
+    "pct_integrados": 65.4,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
+    "faixa": 0
   },
   {
     "uf": "PI",
     "periodo": "2020-12",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pct_integrados": 64.7,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pct_integrados": 63.4,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "faixa": 0
   },
   {

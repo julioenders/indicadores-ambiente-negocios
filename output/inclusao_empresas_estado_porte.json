@@ -1,192 +1,780 @@
 [
   {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 11,
+    "State": "Rondônia",
+    "Establishments": 73.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 12,
+    "State": "Acre",
+    "Establishments": 45.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 13,
+    "State": "Amazonas",
+    "Establishments": 45.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 14,
+    "State": "Roraima",
+    "Establishments": 14.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 15,
+    "State": "Pará",
+    "Establishments": 127.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 16,
+    "State": "Amapá",
+    "Establishments": 33.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 17,
+    "State": "Tocantins",
+    "Establishments": 47.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 21,
+    "State": "Maranhão",
+    "Establishments": 54.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 22,
+    "State": "Piauí",
+    "Establishments": 59.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 23,
+    "State": "Ceará",
+    "Establishments": 184.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 24,
+    "State": "Rio Grande do Norte",
+    "Establishments": 143.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 25,
+    "State": "Paraíba",
+    "Establishments": 47.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 26,
+    "State": "Pernambuco",
+    "Establishments": 175.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 27,
+    "State": "Alagoas",
+    "Establishments": 44.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 28,
+    "State": "Sergipe",
+    "Establishments": 39.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 29,
+    "State": "Bahia",
+    "Establishments": 190.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 31,
+    "State": "Minas Gerais",
+    "Establishments": 588.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 32,
+    "State": "Espírito Santo",
+    "Establishments": 151.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 33,
+    "State": "Rio de Janeiro",
+    "Establishments": 305.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 35,
+    "State": "São Paulo",
+    "Establishments": 606.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 41,
+    "State": "Paraná",
+    "Establishments": 437.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 42,
+    "State": "Santa Catarina",
+    "Establishments": 406.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 43,
+    "State": "Rio Grande do Sul",
+    "Establishments": 1470.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 50,
+    "State": "Mato Grosso do Sul",
+    "Establishments": 117.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 51,
+    "State": "Mato Grosso",
+    "Establishments": 129.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 52,
+    "State": "Goiás",
+    "Establishments": 448.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "State ID": 53,
+    "State": "Distrito Federal",
+    "Establishments": 81.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 11,
+    "State": "Rondônia",
+    "Establishments": 321.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 12,
+    "State": "Acre",
+    "Establishments": 68.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 13,
+    "State": "Amazonas",
+    "Establishments": 3007.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 14,
+    "State": "Roraima",
+    "Establishments": 65.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 15,
+    "State": "Pará",
+    "Establishments": 494.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 16,
+    "State": "Amapá",
+    "Establishments": 72.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 17,
+    "State": "Tocantins",
+    "Establishments": 181.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 21,
+    "State": "Maranhão",
+    "Establishments": 286.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 22,
+    "State": "Piauí",
+    "Establishments": 266.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 23,
+    "State": "Ceará",
+    "Establishments": 703.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 24,
+    "State": "Rio Grande do Norte",
+    "Establishments": 380.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 25,
+    "State": "Paraíba",
+    "Establishments": 309.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 26,
+    "State": "Pernambuco",
+    "Establishments": 933.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 27,
+    "State": "Alagoas",
+    "Establishments": 206.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 28,
+    "State": "Sergipe",
+    "Establishments": 174.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 29,
+    "State": "Bahia",
+    "Establishments": 1402.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 31,
+    "State": "Minas Gerais",
+    "Establishments": 3441.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 32,
+    "State": "Espírito Santo",
+    "Establishments": 754.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 33,
+    "State": "Rio de Janeiro",
+    "Establishments": 1985.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 35,
+    "State": "São Paulo",
+    "Establishments": 9287.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 41,
+    "State": "Paraná",
+    "Establishments": 863.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 42,
+    "State": "Santa Catarina",
+    "Establishments": 2311.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 43,
+    "State": "Rio Grande do Sul",
+    "Establishments": 7225.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 50,
+    "State": "Mato Grosso do Sul",
+    "Establishments": 713.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 51,
+    "State": "Mato Grosso",
+    "Establishments": 1081.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 52,
+    "State": "Goiás",
+    "Establishments": 924.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 53,
+    "State": "Distrito Federal",
+    "Establishments": 510.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "State ID": 99,
+    "State": "Não informado",
+    "Establishments": 5.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 11,
+    "State": "Rondônia",
+    "Establishments": 567.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 12,
+    "State": "Acre",
+    "Establishments": 183.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 13,
+    "State": "Amazonas",
+    "Establishments": 1200.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 14,
+    "State": "Roraima",
+    "Establishments": 168.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 15,
+    "State": "Pará",
+    "Establishments": 1150.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 16,
+    "State": "Amapá",
+    "Establishments": 206.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 17,
+    "State": "Tocantins",
+    "Establishments": 532.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 21,
+    "State": "Maranhão",
+    "Establishments": 768.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 22,
+    "State": "Piauí",
+    "Establishments": 737.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 23,
+    "State": "Ceará",
+    "Establishments": 2503.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 24,
+    "State": "Rio Grande do Norte",
+    "Establishments": 1042.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 25,
+    "State": "Paraíba",
+    "Establishments": 1106.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 26,
+    "State": "Pernambuco",
+    "Establishments": 2293.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 27,
+    "State": "Alagoas",
+    "Establishments": 616.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 28,
+    "State": "Sergipe",
+    "Establishments": 368.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 29,
+    "State": "Bahia",
+    "Establishments": 3274.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 31,
+    "State": "Minas Gerais",
+    "Establishments": 9092.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 32,
+    "State": "Espírito Santo",
+    "Establishments": 1996.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 33,
+    "State": "Rio de Janeiro",
+    "Establishments": 11684.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 35,
+    "State": "São Paulo",
+    "Establishments": 65559.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 41,
+    "State": "Paraná",
+    "Establishments": 38501.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 42,
+    "State": "Santa Catarina",
+    "Establishments": 6829.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 43,
+    "State": "Rio Grande do Sul",
+    "Establishments": 19579.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 50,
+    "State": "Mato Grosso do Sul",
+    "Establishments": 1592.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 51,
+    "State": "Mato Grosso",
+    "Establishments": 1943.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 52,
+    "State": "Goiás",
+    "Establishments": 2050.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 53,
+    "State": "Distrito Federal",
+    "Establishments": 1544.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 93,
+    "State": "Exterior",
+    "Establishments": 1.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "State ID": 99,
+    "State": "Não informado",
+    "Establishments": 2.0
+  },
+  {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 11,
     "State": "Rondônia",
-    "Establishments": 11689.0
+    "Establishments": 12010.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 12,
     "State": "Acre",
-    "Establishments": 3482.0
+    "Establishments": 3570.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 13,
     "State": "Amazonas",
-    "Establishments": 30351.0
+    "Establishments": 29757.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 14,
     "State": "Roraima",
-    "Establishments": 3831.0
+    "Establishments": 3825.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 15,
     "State": "Pará",
-    "Establishments": 49893.0
+    "Establishments": 48831.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 16,
     "State": "Amapá",
-    "Establishments": 5405.0
+    "Establishments": 5023.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 17,
     "State": "Tocantins",
-    "Establishments": 11834.0
+    "Establishments": 12785.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 21,
     "State": "Maranhão",
-    "Establishments": 25651.0
+    "Establishments": 26287.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 22,
     "State": "Piauí",
-    "Establishments": 14477.0
+    "Establishments": 16119.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 23,
     "State": "Ceará",
-    "Establishments": 31328.0
+    "Establishments": 39886.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 24,
     "State": "Rio Grande do Norte",
-    "Establishments": 15250.0
+    "Establishments": 18010.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 25,
     "State": "Paraíba",
-    "Establishments": 16057.0
+    "Establishments": 19267.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 26,
     "State": "Pernambuco",
-    "Establishments": 42608.0
+    "Establishments": 48435.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 27,
     "State": "Alagoas",
-    "Establishments": 13920.0
+    "Establishments": 15229.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 28,
     "State": "Sergipe",
-    "Establishments": 8782.0
+    "Establishments": 10294.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 29,
     "State": "Bahia",
-    "Establishments": 52440.0
+    "Establishments": 60422.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 31,
     "State": "Minas Gerais",
-    "Establishments": 131385.0
+    "Establishments": 155968.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 32,
     "State": "Espírito Santo",
-    "Establishments": 31565.0
+    "Establishments": 36592.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 33,
     "State": "Rio de Janeiro",
-    "Establishments": 116161.0
+    "Establishments": 135130.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 35,
     "State": "São Paulo",
-    "Establishments": 531856.0
+    "Establishments": 633920.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 41,
     "State": "Paraná",
-    "Establishments": 96270.0
+    "Establishments": 110882.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 42,
     "State": "Santa Catarina",
-    "Establishments": 93540.0
+    "Establishments": 109303.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 43,
     "State": "Rio Grande do Sul",
-    "Establishments": 106227.0
+    "Establishments": 128711.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 50,
     "State": "Mato Grosso do Sul",
-    "Establishments": 26857.0
+    "Establishments": 28707.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 51,
     "State": "Mato Grosso",
-    "Establishments": 52405.0
+    "Establishments": 53479.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 52,
     "State": "Goiás",
-    "Establishments": 49731.0
+    "Establishments": 60057.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 53,
     "State": "Distrito Federal",
-    "Establishments": 33874.0
+    "Establishments": 39150.0
   },
   {
     "Company Size Sebrae ID": 3,
@@ -200,608 +788,608 @@
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "State ID": 99,
     "State": "Não informado",
-    "Establishments": 82.0
+    "Establishments": 78.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 11,
     "State": "Rondônia",
-    "Establishments": 60712.0
+    "Establishments": 56587.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 12,
     "State": "Acre",
-    "Establishments": 21311.0
+    "Establishments": 19461.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 13,
     "State": "Amazonas",
-    "Establishments": 95336.0
+    "Establishments": 94833.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 14,
     "State": "Roraima",
-    "Establishments": 17507.0
+    "Establishments": 16250.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 15,
     "State": "Pará",
-    "Establishments": 176782.0
+    "Establishments": 175536.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 16,
     "State": "Amapá",
-    "Establishments": 20030.0
+    "Establishments": 18934.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 17,
     "State": "Tocantins",
-    "Establishments": 59848.0
+    "Establishments": 54268.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 21,
     "State": "Maranhão",
-    "Establishments": 152395.0
+    "Establishments": 148999.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 22,
     "State": "Piauí",
-    "Establishments": 91780.0
+    "Establishments": 88574.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 23,
     "State": "Ceará",
-    "Establishments": 280371.0
+    "Establishments": 270761.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 24,
     "State": "Rio Grande do Norte",
-    "Establishments": 105714.0
+    "Establishments": 95671.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 25,
     "State": "Paraíba",
-    "Establishments": 112476.0
+    "Establishments": 109065.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 26,
     "State": "Pernambuco",
-    "Establishments": 226970.0
+    "Establishments": 222294.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 27,
     "State": "Alagoas",
-    "Establishments": 73561.0
+    "Establishments": 70918.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 28,
     "State": "Sergipe",
-    "Establishments": 60416.0
+    "Establishments": 56035.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 29,
     "State": "Bahia",
-    "Establishments": 448810.0
+    "Establishments": 449733.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 31,
     "State": "Minas Gerais",
-    "Establishments": 964234.0
+    "Establishments": 1004796.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 32,
     "State": "Espírito Santo",
-    "Establishments": 183663.0
+    "Establishments": 177519.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 33,
     "State": "Rio de Janeiro",
-    "Establishments": 654448.0
+    "Establishments": 625425.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 35,
     "State": "São Paulo",
-    "Establishments": 2827952.0
+    "Establishments": 2760064.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 41,
     "State": "Paraná",
-    "Establishments": 768765.0
+    "Establishments": 745648.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 42,
     "State": "Santa Catarina",
-    "Establishments": 531741.0
+    "Establishments": 518935.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 43,
     "State": "Rio Grande do Sul",
-    "Establishments": 606429.0
+    "Establishments": 602675.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 50,
     "State": "Mato Grosso do Sul",
-    "Establishments": 129605.0
+    "Establishments": 124411.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 51,
     "State": "Mato Grosso",
-    "Establishments": 191549.0
+    "Establishments": 184275.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 52,
     "State": "Goiás",
-    "Establishments": 371687.0
+    "Establishments": 359545.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 53,
     "State": "Distrito Federal",
-    "Establishments": 180848.0
+    "Establishments": 181152.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 93,
     "State": "Exterior",
-    "Establishments": 59.0
+    "Establishments": 60.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "State ID": 99,
     "State": "Não informado",
-    "Establishments": 193.0
+    "Establishments": 196.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 11,
     "State": "Rondônia",
-    "Establishments": 82411.0
+    "Establishments": 87199.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 12,
     "State": "Acre",
-    "Establishments": 21987.0
+    "Establishments": 24587.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 13,
     "State": "Amazonas",
-    "Establishments": 131394.0
+    "Establishments": 136074.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 14,
     "State": "Roraima",
-    "Establishments": 25148.0
+    "Establishments": 25480.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 15,
     "State": "Pará",
-    "Establishments": 231801.0
+    "Establishments": 244398.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 16,
     "State": "Amapá",
-    "Establishments": 19332.0
+    "Establishments": 21580.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 17,
     "State": "Tocantins",
-    "Establishments": 86001.0
+    "Establishments": 93342.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 21,
     "State": "Maranhão",
-    "Establishments": 144906.0
+    "Establishments": 154462.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 22,
     "State": "Piauí",
-    "Establishments": 98476.0
+    "Establishments": 103646.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 23,
     "State": "Ceará",
-    "Establishments": 358915.0
+    "Establishments": 372431.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 24,
     "State": "Rio Grande do Norte",
-    "Establishments": 157095.0
+    "Establishments": 162807.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 25,
     "State": "Paraíba",
-    "Establishments": 175986.0
+    "Establishments": 180916.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 26,
     "State": "Pernambuco",
-    "Establishments": 383500.0
+    "Establishments": 395256.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 27,
     "State": "Alagoas",
-    "Establishments": 119845.0
+    "Establishments": 124278.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 28,
     "State": "Sergipe",
-    "Establishments": 89225.0
+    "Establishments": 90849.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 29,
     "State": "Bahia",
-    "Establishments": 627728.0
+    "Establishments": 634830.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 31,
     "State": "Minas Gerais",
-    "Establishments": 1503005.0
+    "Establishments": 1480001.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 32,
     "State": "Espírito Santo",
-    "Establishments": 336437.0
+    "Establishments": 346801.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 33,
     "State": "Rio de Janeiro",
-    "Establishments": 1306806.0
+    "Establishments": 1312811.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 35,
     "State": "São Paulo",
-    "Establishments": 3922792.0
+    "Establishments": 3954232.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 41,
     "State": "Paraná",
-    "Establishments": 936282.0
+    "Establishments": 972610.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 42,
     "State": "Santa Catarina",
-    "Establishments": 745334.0
+    "Establishments": 766050.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 43,
     "State": "Rio Grande do Sul",
-    "Establishments": 853487.0
+    "Establishments": 830935.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 50,
     "State": "Mato Grosso do Sul",
-    "Establishments": 181374.0
+    "Establishments": 191195.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 51,
     "State": "Mato Grosso",
-    "Establishments": 266099.0
+    "Establishments": 283846.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 52,
     "State": "Goiás",
-    "Establishments": 529824.0
+    "Establishments": 549046.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 53,
     "State": "Distrito Federal",
-    "Establishments": 208901.0
+    "Establishments": 213558.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "State ID": 99,
     "State": "Não informado",
-    "Establishments": 210.0
+    "Establishments": 230.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 11,
     "State": "Rondônia",
-    "Establishments": 9160.0
+    "Establishments": 6032.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 12,
     "State": "Acre",
-    "Establishments": 2422.0
+    "Establishments": 1379.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 13,
     "State": "Amazonas",
-    "Establishments": 13921.0
+    "Establishments": 9539.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 14,
     "State": "Roraima",
-    "Establishments": 2204.0
+    "Establishments": 1377.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 15,
     "State": "Pará",
-    "Establishments": 21439.0
+    "Establishments": 14004.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 16,
     "State": "Amapá",
-    "Establishments": 2269.0
+    "Establishments": 1498.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 17,
     "State": "Tocantins",
-    "Establishments": 9509.0
+    "Establishments": 6689.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 21,
     "State": "Maranhão",
-    "Establishments": 16163.0
+    "Establishments": 10418.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 22,
     "State": "Piauí",
-    "Establishments": 10217.0
+    "Establishments": 6463.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 23,
     "State": "Ceará",
-    "Establishments": 37885.0
+    "Establishments": 25811.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 24,
     "State": "Rio Grande do Norte",
-    "Establishments": 16163.0
+    "Establishments": 11256.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 25,
     "State": "Paraíba",
-    "Establishments": 14111.0
+    "Establishments": 9618.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 26,
     "State": "Pernambuco",
-    "Establishments": 40710.0
+    "Establishments": 28157.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 27,
     "State": "Alagoas",
-    "Establishments": 10935.0
+    "Establishments": 7768.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 28,
     "State": "Sergipe",
-    "Establishments": 7091.0
+    "Establishments": 4785.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 29,
     "State": "Bahia",
-    "Establishments": 53073.0
+    "Establishments": 33867.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 31,
     "State": "Minas Gerais",
-    "Establishments": 154082.0
+    "Establishments": 107773.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 32,
     "State": "Espírito Santo",
-    "Establishments": 34302.0
+    "Establishments": 24016.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 33,
     "State": "Rio de Janeiro",
-    "Establishments": 136143.0
+    "Establishments": 107173.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 35,
     "State": "São Paulo",
-    "Establishments": 1249664.0
+    "Establishments": 1035732.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 41,
     "State": "Paraná",
-    "Establishments": 117312.0
+    "Establishments": 58779.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 42,
     "State": "Santa Catarina",
-    "Establishments": 105033.0
+    "Establishments": 70429.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 43,
     "State": "Rio Grande do Sul",
-    "Establishments": 97757.0
+    "Establishments": 50435.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 50,
     "State": "Mato Grosso do Sul",
-    "Establishments": 23287.0
+    "Establishments": 16165.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 51,
     "State": "Mato Grosso",
-    "Establishments": 36651.0
+    "Establishments": 24844.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 52,
     "State": "Goiás",
-    "Establishments": 54396.0
+    "Establishments": 39383.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 53,
     "State": "Distrito Federal",
-    "Establishments": 30485.0
+    "Establishments": 21477.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 93,
     "State": "Exterior",
-    "Establishments": 423.0
+    "Establishments": 406.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "State ID": 99,
     "State": "Não informado",
-    "Establishments": 76.0
+    "Establishments": 55.0
   }
 ]

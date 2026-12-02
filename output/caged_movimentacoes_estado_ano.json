@@ -15,7 +15,7 @@
     "State ID": 11,
     "State": "Rondônia",
     "Year": 2026,
-    "Admissions": 120226.0
+    "Admissions": 135313.0
   },
   {
     "State ID": 12,
@@ -33,7 +33,7 @@
     "State ID": 12,
     "State": "Acre",
     "Year": 2026,
-    "Admissions": 41601.0
+    "Admissions": 46249.0
   },
   {
     "State ID": 13,
@@ -51,7 +51,7 @@
     "State ID": 13,
     "State": "Amazonas",
     "Year": 2026,
-    "Admissions": 217181.0
+    "Admissions": 246861.0
   },
   {
     "State ID": 14,
@@ -69,7 +69,7 @@
     "State ID": 14,
     "State": "Roraima",
     "Year": 2026,
-    "Admissions": 36759.0
+    "Admissions": 41819.0
   },
   {
     "State ID": 15,
@@ -87,7 +87,7 @@
     "State ID": 15,
     "State": "Pará",
     "Year": 2026,
-    "Admissions": 355140.0
+    "Admissions": 399701.0
   },
   {
     "State ID": 16,
@@ -105,7 +105,7 @@
     "State ID": 16,
     "State": "Amapá",
     "Year": 2026,
-    "Admissions": 40758.0
+    "Admissions": 46606.0
   },
   {
     "State ID": 17,
@@ -123,7 +123,7 @@
     "State ID": 17,
     "State": "Tocantins",
     "Year": 2026,
-    "Admissions": 95052.0
+    "Admissions": 106315.0
   },
   {
     "State ID": 21,
@@ -141,7 +141,7 @@
     "State ID": 21,
     "State": "Maranhão",
     "Year": 2026,
-    "Admissions": 201403.0
+    "Admissions": 224097.0
   },
   {
     "State ID": 22,
@@ -159,7 +159,7 @@
     "State ID": 22,
     "State": "Piauí",
     "Year": 2026,
-    "Admissions": 118804.0
+    "Admissions": 132995.0
   },
   {
     "State ID": 23,
@@ -177,7 +177,7 @@
     "State ID": 23,
     "State": "Ceará",
     "Year": 2026,
-    "Admissions": 475903.0
+    "Admissions": 534575.0
   },
   {
     "State ID": 24,
@@ -195,7 +195,7 @@
     "State ID": 24,
     "State": "Rio Grande do Norte",
     "Year": 2026,
-    "Admissions": 168531.0
+    "Admissions": 188153.0
   },
   {
     "State ID": 25,
@@ -213,7 +213,7 @@
     "State ID": 25,
     "State": "Paraíba",
     "Year": 2026,
-    "Admissions": 190231.0
+    "Admissions": 213826.0
   },
   {
     "State ID": 26,
@@ -231,7 +231,7 @@
     "State ID": 26,
     "State": "Pernambuco",
     "Year": 2026,
-    "Admissions": 485579.0
+    "Admissions": 553639.0
   },
   {
     "State ID": 27,
@@ -249,7 +249,7 @@
     "State ID": 27,
     "State": "Alagoas",
     "Year": 2026,
-    "Admissions": 135896.0
+    "Admissions": 161568.0
   },
   {
     "State ID": 28,
@@ -267,7 +267,7 @@
     "State ID": 28,
     "State": "Sergipe",
     "Year": 2026,
-    "Admissions": 109568.0
+    "Admissions": 125051.0
   },
   {
     "State ID": 29,
@@ -285,7 +285,7 @@
     "State ID": 29,
     "State": "Bahia",
     "Year": 2026,
-    "Admissions": 732932.0
+    "Admissions": 822352.0
   },
   {
     "State ID": 31,
@@ -303,7 +303,7 @@
     "State ID": 31,
     "State": "Minas Gerais",
     "Year": 2026,
-    "Admissions": 1970046.0
+    "Admissions": 2204506.0
   },
   {
     "State ID": 32,
@@ -321,7 +321,7 @@
     "State ID": 32,
     "State": "Espírito Santo",
     "Year": 2026,
-    "Admissions": 416075.0
+    "Admissions": 463379.0
   },
   {
     "State ID": 33,
@@ -339,7 +339,7 @@
     "State ID": 33,
     "State": "Rio de Janeiro",
     "Year": 2026,
-    "Admissions": 1216631.0
+    "Admissions": 1369091.0
   },
   {
     "State ID": 35,
@@ -357,7 +357,7 @@
     "State ID": 35,
     "State": "São Paulo",
     "Year": 2026,
-    "Admissions": 5882915.0
+    "Admissions": 6580022.0
   },
   {
     "State ID": 41,
@@ -375,7 +375,7 @@
     "State ID": 41,
     "State": "Paraná",
     "Year": 2026,
-    "Admissions": 1434283.0
+    "Admissions": 1596073.0
   },
   {
     "State ID": 42,
@@ -393,7 +393,7 @@
     "State ID": 42,
     "State": "Santa Catarina",
     "Year": 2026,
-    "Admissions": 1207403.0
+    "Admissions": 1344595.0
   },
   {
     "State ID": 43,
@@ -411,7 +411,7 @@
     "State ID": 43,
     "State": "Rio Grande do Sul",
     "Year": 2026,
-    "Admissions": 1098450.0
+    "Admissions": 1220204.0
   },
   {
     "State ID": 50,
@@ -429,7 +429,7 @@
     "State ID": 50,
     "State": "Mato Grosso do Sul",
     "Year": 2026,
-    "Admissions": 296322.0
+    "Admissions": 330123.0
   },
   {
     "State ID": 51,
@@ -447,7 +447,7 @@
     "State ID": 51,
     "State": "Mato Grosso",
     "Year": 2026,
-    "Admissions": 475196.0
+    "Admissions": 529123.0
   },
   {
     "State ID": 52,
@@ -465,7 +465,7 @@
     "State ID": 52,
     "State": "Goiás",
     "Year": 2026,
-    "Admissions": 704074.0
+    "Admissions": 783026.0
   },
   {
     "State ID": 53,
@@ -483,7 +483,7 @@
     "State ID": 53,
     "State": "Distrito Federal",
     "Year": 2026,
-    "Admissions": 340524.0
+    "Admissions": 382105.0
   },
   {
     "State ID": 99,
@@ -501,6 +501,6 @@
     "State ID": 99,
     "State": "Não informado",
     "Year": 2026,
-    "Admissions": 5714.0
+    "Admissions": 6267.0
   }
 ]

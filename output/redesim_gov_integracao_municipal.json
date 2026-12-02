@@ -1,18 +1,18 @@
 [
   {
     "ano": 2025,
-    "mes": 11,
+    "mes": 12,
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
   {
     "ano": 2025,
-    "mes": 11,
+    "mes": 12,
     "uf": "RS",
     "total_municipios": 497,
     "municipios_integrados": 490,
@@ -23,7 +23,7 @@
   },
   {
     "ano": 2025,
-    "mes": 11,
+    "mes": 12,
     "uf": "DF",
     "total_municipios": 1,
     "municipios_integrados": 1,
@@ -34,7 +34,7 @@
   },
   {
     "ano": 2025,
-    "mes": 11,
+    "mes": 12,
     "uf": "PR",
     "total_municipios": 399,
     "municipios_integrados": 381,
@@ -45,333 +45,36 @@
   },
   {
     "ano": 2025,
-    "mes": 11,
+    "mes": 12,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2025,
-    "mes": 11,
+    "mes": 12,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2025,
-    "mes": 11,
+    "mes": 12,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
-    "codigo_faixa": 0,
-    "pct_integrados": 68.7
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "MG",
-    "total_municipios": 853,
-    "municipios_integrados": 319,
-    "pj_ativas_integrados": 1591655,
-    "pj_total_uf": 2216398,
-    "codigo_faixa": 0,
-    "pct_integrados": 37.4
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "SP",
-    "total_municipios": 645,
-    "municipios_integrados": 534,
-    "pj_ativas_integrados": 6166949,
-    "pj_total_uf": 7300815,
-    "codigo_faixa": 0,
-    "pct_integrados": 82.8
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "AC",
-    "total_municipios": 22,
-    "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
-    "codigo_faixa": 0,
-    "pct_integrados": 100.0
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "CE",
-    "total_municipios": 184,
-    "municipios_integrados": 184,
-    "pj_ativas_integrados": 636046,
-    "pj_total_uf": 636046,
-    "codigo_faixa": 0,
-    "pct_integrados": 100.0
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "MS",
-    "total_municipios": 79,
-    "municipios_integrados": 70,
-    "pj_ativas_integrados": 358323,
-    "pj_total_uf": 370490,
-    "codigo_faixa": 0,
-    "pct_integrados": 88.6
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "MT",
-    "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 100.0
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "GO",
-    "total_municipios": 246,
-    "municipios_integrados": 178,
-    "pj_ativas_integrados": 570920,
-    "pj_total_uf": 716312,
-    "codigo_faixa": 0,
-    "pct_integrados": 72.4
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "AL",
-    "total_municipios": 102,
-    "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
-    "codigo_faixa": 0,
-    "pct_integrados": 77.5
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "AM",
-    "total_municipios": 62,
-    "municipios_integrados": 62,
-    "pj_ativas_integrados": 225375,
-    "pj_total_uf": 225375,
-    "codigo_faixa": 0,
-    "pct_integrados": 100.0
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "ES",
-    "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
-    "codigo_faixa": 0,
-    "pct_integrados": 80.8
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "AP",
-    "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
-    "codigo_faixa": 0,
-    "pct_integrados": 93.8
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "PA",
-    "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
-    "codigo_faixa": 0,
-    "pct_integrados": 80.6
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "PB",
-    "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
-    "codigo_faixa": 0,
-    "pct_integrados": 66.4
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "PE",
-    "total_municipios": 185,
-    "municipios_integrados": 106,
-    "pj_ativas_integrados": 457904,
-    "pj_total_uf": 683577,
-    "codigo_faixa": 0,
-    "pct_integrados": 57.3
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "RJ",
-    "total_municipios": 92,
-    "municipios_integrados": 91,
-    "pj_ativas_integrados": 1896134,
-    "pj_total_uf": 1897847,
-    "codigo_faixa": 0,
-    "pct_integrados": 98.9
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "PI",
-    "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
-    "codigo_faixa": 0,
-    "pct_integrados": 64.7
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "TO",
-    "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
-    "codigo_faixa": 0,
-    "pct_integrados": 71.2
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "RN",
-    "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
-    "codigo_faixa": 0,
-    "pct_integrados": 68.9
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "RO",
-    "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
-    "codigo_faixa": 0,
-    "pct_integrados": 92.3
-  },
-  {
-    "ano": 2025,
-    "mes": 11,
-    "uf": "BA",
-    "total_municipios": 417,
-    "municipios_integrados": 263,
-    "pj_ativas_integrados": 988910,
-    "pj_total_uf": 1140704,
-    "codigo_faixa": 0,
-    "pct_integrados": 63.1
-  },
-  {
-    "ano": 2025,
-    "mes": 12,
-    "uf": "RR",
-    "total_municipios": 15,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
-    "codigo_faixa": 0,
-    "pct_integrados": 100.0
-  },
-  {
-    "ano": 2025,
-    "mes": 12,
-    "uf": "RS",
-    "total_municipios": 497,
-    "municipios_integrados": 490,
-    "pj_ativas_integrados": 1469466,
-    "pj_total_uf": 1471035,
-    "codigo_faixa": 0,
-    "pct_integrados": 98.6
-  },
-  {
-    "ano": 2025,
-    "mes": 12,
-    "uf": "DF",
-    "total_municipios": 1,
-    "municipios_integrados": 1,
-    "pj_ativas_integrados": 363253,
-    "pj_total_uf": 363253,
-    "codigo_faixa": 0,
-    "pct_integrados": 100.0
-  },
-  {
-    "ano": 2025,
-    "mes": 12,
-    "uf": "PR",
-    "total_municipios": 399,
-    "municipios_integrados": 381,
-    "pj_ativas_integrados": 1212693,
-    "pj_total_uf": 1471123,
-    "codigo_faixa": 0,
-    "pct_integrados": 95.5
-  },
-  {
-    "ano": 2025,
-    "mes": 12,
-    "uf": "SC",
-    "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
-    "codigo_faixa": 0,
-    "pct_integrados": 93.6
-  },
-  {
-    "ano": 2025,
-    "mes": 12,
-    "uf": "SE",
-    "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
-    "codigo_faixa": 0,
-    "pct_integrados": 86.7
-  },
-  {
-    "ano": 2025,
-    "mes": 12,
-    "uf": "MA",
-    "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
-    "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2025,
@@ -401,8 +104,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -434,8 +137,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -456,8 +159,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -477,44 +180,44 @@
     "mes": 12,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2025,
     "mes": 12,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2025,
     "mes": 12,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2025,
     "mes": 12,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2025,
@@ -543,44 +246,44 @@
     "mes": 12,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2025,
     "mes": 12,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2025,
     "mes": 12,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2025,
     "mes": 12,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2025,
@@ -599,8 +302,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -642,33 +345,33 @@
     "mes": 1,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 1,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 1,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -698,8 +401,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -731,8 +434,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -753,8 +456,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -774,44 +477,44 @@
     "mes": 1,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 1,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 1,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 1,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -840,44 +543,44 @@
     "mes": 1,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 1,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 1,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 1,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
@@ -896,8 +599,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -939,33 +642,33 @@
     "mes": 2,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 2,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 2,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -1006,8 +709,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1028,8 +731,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1050,8 +753,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -1071,44 +774,44 @@
     "mes": 2,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 2,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 2,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 2,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -1137,44 +840,44 @@
     "mes": 2,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 2,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 2,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 2,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
@@ -1193,8 +896,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1236,33 +939,33 @@
     "mes": 3,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 3,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 3,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -1303,8 +1006,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1325,8 +1028,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1347,8 +1050,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -1368,44 +1071,44 @@
     "mes": 3,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 3,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 3,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 3,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -1434,44 +1137,44 @@
     "mes": 3,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 3,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 3,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 3,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
@@ -1490,8 +1193,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1533,33 +1236,33 @@
     "mes": 4,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 4,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 4,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -1589,8 +1292,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1622,8 +1325,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1644,8 +1347,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -1665,44 +1368,44 @@
     "mes": 4,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 4,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 4,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 4,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -1731,44 +1434,44 @@
     "mes": 4,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 4,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 4,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 4,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
@@ -1787,8 +1490,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1830,33 +1533,33 @@
     "mes": 5,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 5,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 5,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -1886,8 +1589,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1919,8 +1622,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -1941,8 +1644,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -1962,44 +1665,44 @@
     "mes": 5,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 5,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 5,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 5,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -2028,44 +1731,44 @@
     "mes": 5,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 5,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 5,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 5,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
@@ -2084,8 +1787,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -2127,33 +1830,33 @@
     "mes": 6,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 6,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 6,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -2183,8 +1886,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -2216,8 +1919,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -2238,8 +1941,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -2259,44 +1962,44 @@
     "mes": 6,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 6,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 6,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 6,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -2325,44 +2028,44 @@
     "mes": 6,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 6,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 6,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 6,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
@@ -2381,8 +2084,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -2424,33 +2127,33 @@
     "mes": 7,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 7,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 7,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -2480,8 +2183,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -2513,8 +2216,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -2535,8 +2238,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -2556,44 +2259,44 @@
     "mes": 7,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 7,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 7,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 7,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -2622,44 +2325,44 @@
     "mes": 7,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 7,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 7,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 7,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
@@ -2678,8 +2381,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -2721,33 +2424,33 @@
     "mes": 8,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 8,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 8,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -2788,8 +2491,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -2810,8 +2513,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -2832,8 +2535,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -2853,44 +2556,44 @@
     "mes": 8,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 8,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 8,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 8,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -2919,44 +2622,44 @@
     "mes": 8,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 8,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 8,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 8,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
@@ -2975,8 +2678,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -3018,33 +2721,33 @@
     "mes": 9,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 9,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 9,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -3074,8 +2777,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -3107,8 +2810,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -3129,8 +2832,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -3150,44 +2853,44 @@
     "mes": 9,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 9,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 9,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 9,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -3216,44 +2919,44 @@
     "mes": 9,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 9,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 9,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 9,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
@@ -3272,8 +2975,8 @@
     "uf": "RR",
     "total_municipios": 15,
     "municipios_integrados": 15,
-    "pj_ativas_integrados": 51314,
-    "pj_total_uf": 51314,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -3315,33 +3018,33 @@
     "mes": 10,
     "uf": "SC",
     "total_municipios": 295,
-    "municipios_integrados": 276,
-    "pj_ativas_integrados": 1474130,
-    "pj_total_uf": 1563254,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
     "codigo_faixa": 0,
-    "pct_integrados": 93.6
+    "pct_integrados": 92.9
   },
   {
     "ano": 2026,
     "mes": 10,
     "uf": "SE",
     "total_municipios": 75,
-    "municipios_integrados": 65,
-    "pj_ativas_integrados": 162020,
-    "pj_total_uf": 176727,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
     "codigo_faixa": 0,
-    "pct_integrados": 86.7
+    "pct_integrados": 90.7
   },
   {
     "ano": 2026,
     "mes": 10,
     "uf": "MA",
     "total_municipios": 217,
-    "municipios_integrados": 149,
-    "pj_ativas_integrados": 234385,
-    "pj_total_uf": 381863,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
     "codigo_faixa": 0,
-    "pct_integrados": 68.7
+    "pct_integrados": 65.4
   },
   {
     "ano": 2026,
@@ -3371,8 +3074,8 @@
     "uf": "AC",
     "total_municipios": 22,
     "municipios_integrados": 22,
-    "pj_ativas_integrados": 55603,
-    "pj_total_uf": 55603,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -3404,8 +3107,8 @@
     "uf": "MT",
     "total_municipios": 142,
     "municipios_integrados": 142,
-    "pj_ativas_integrados": 578466,
-    "pj_total_uf": 578466,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
     "codigo_faixa": 0,
     "pct_integrados": 100.0
   },
@@ -3426,8 +3129,8 @@
     "uf": "AL",
     "total_municipios": 102,
     "municipios_integrados": 79,
-    "pj_ativas_integrados": 194216,
-    "pj_total_uf": 238335,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
     "codigo_faixa": 0,
     "pct_integrados": 77.5
   },
@@ -3447,44 +3150,44 @@
     "mes": 10,
     "uf": "ES",
     "total_municipios": 78,
-    "municipios_integrados": 63,
-    "pj_ativas_integrados": 580888,
-    "pj_total_uf": 622594,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
     "codigo_faixa": 0,
-    "pct_integrados": 80.8
+    "pct_integrados": 83.3
   },
   {
     "ano": 2026,
     "mes": 10,
     "uf": "AP",
     "total_municipios": 16,
-    "municipios_integrados": 15,
-    "pj_ativas_integrados": 52395,
-    "pj_total_uf": 52505,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
     "codigo_faixa": 0,
-    "pct_integrados": 93.8
+    "pct_integrados": 100.0
   },
   {
     "ano": 2026,
     "mes": 10,
     "uf": "PA",
     "total_municipios": 144,
-    "municipios_integrados": 116,
-    "pj_ativas_integrados": 507244,
-    "pj_total_uf": 523792,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
     "codigo_faixa": 0,
-    "pct_integrados": 80.6
+    "pct_integrados": 79.9
   },
   {
     "ano": 2026,
     "mes": 10,
     "uf": "PB",
     "total_municipios": 223,
-    "municipios_integrados": 148,
-    "pj_ativas_integrados": 150774,
-    "pj_total_uf": 355299,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
     "codigo_faixa": 0,
-    "pct_integrados": 66.4
+    "pct_integrados": 66.8
   },
   {
     "ano": 2026,
@@ -3513,48 +3216,345 @@
     "mes": 10,
     "uf": "PI",
     "total_municipios": 224,
-    "municipios_integrados": 145,
-    "pj_ativas_integrados": 224365,
-    "pj_total_uf": 241198,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
     "codigo_faixa": 0,
-    "pct_integrados": 64.7
+    "pct_integrados": 63.4
   },
   {
     "ano": 2026,
     "mes": 10,
     "uf": "TO",
     "total_municipios": 139,
-    "municipios_integrados": 99,
-    "pj_ativas_integrados": 160054,
-    "pj_total_uf": 183089,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
     "codigo_faixa": 0,
-    "pct_integrados": 71.2
+    "pct_integrados": 74.8
   },
   {
     "ano": 2026,
     "mes": 10,
     "uf": "RN",
     "total_municipios": 167,
-    "municipios_integrados": 115,
-    "pj_ativas_integrados": 287250,
-    "pj_total_uf": 312788,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
     "codigo_faixa": 0,
-    "pct_integrados": 68.9
+    "pct_integrados": 68.3
   },
   {
     "ano": 2026,
     "mes": 10,
     "uf": "RO",
     "total_municipios": 52,
-    "municipios_integrados": 48,
-    "pj_ativas_integrados": 105971,
-    "pj_total_uf": 175629,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
     "codigo_faixa": 0,
-    "pct_integrados": 92.3
+    "pct_integrados": 96.2
   },
   {
     "ano": 2026,
     "mes": 10,
+    "uf": "BA",
+    "total_municipios": 417,
+    "municipios_integrados": 263,
+    "pj_ativas_integrados": 988910,
+    "pj_total_uf": 1140704,
+    "codigo_faixa": 0,
+    "pct_integrados": 63.1
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "RR",
+    "total_municipios": 15,
+    "municipios_integrados": 15,
+    "pj_ativas_integrados": 52219,
+    "pj_total_uf": 52219,
+    "codigo_faixa": 0,
+    "pct_integrados": 100.0
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "RS",
+    "total_municipios": 497,
+    "municipios_integrados": 490,
+    "pj_ativas_integrados": 1469466,
+    "pj_total_uf": 1471035,
+    "codigo_faixa": 0,
+    "pct_integrados": 98.6
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "PR",
+    "total_municipios": 399,
+    "municipios_integrados": 381,
+    "pj_ativas_integrados": 1212693,
+    "pj_total_uf": 1471123,
+    "codigo_faixa": 0,
+    "pct_integrados": 95.5
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "DF",
+    "total_municipios": 1,
+    "municipios_integrados": 1,
+    "pj_ativas_integrados": 363253,
+    "pj_total_uf": 363253,
+    "codigo_faixa": 0,
+    "pct_integrados": 100.0
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "SC",
+    "total_municipios": 295,
+    "municipios_integrados": 274,
+    "pj_ativas_integrados": 1444107,
+    "pj_total_uf": 1580286,
+    "codigo_faixa": 0,
+    "pct_integrados": 92.9
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "SE",
+    "total_municipios": 75,
+    "municipios_integrados": 68,
+    "pj_ativas_integrados": 175045,
+    "pj_total_uf": 179138,
+    "codigo_faixa": 0,
+    "pct_integrados": 90.7
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "MA",
+    "total_municipios": 217,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 351459,
+    "pj_total_uf": 387898,
+    "codigo_faixa": 0,
+    "pct_integrados": 65.4
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "MG",
+    "total_municipios": 853,
+    "municipios_integrados": 319,
+    "pj_ativas_integrados": 1591655,
+    "pj_total_uf": 2216398,
+    "codigo_faixa": 0,
+    "pct_integrados": 37.4
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "SP",
+    "total_municipios": 645,
+    "municipios_integrados": 534,
+    "pj_ativas_integrados": 6166949,
+    "pj_total_uf": 7300815,
+    "codigo_faixa": 0,
+    "pct_integrados": 82.8
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "AC",
+    "total_municipios": 22,
+    "municipios_integrados": 22,
+    "pj_ativas_integrados": 56499,
+    "pj_total_uf": 56499,
+    "codigo_faixa": 0,
+    "pct_integrados": 100.0
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "CE",
+    "total_municipios": 184,
+    "municipios_integrados": 184,
+    "pj_ativas_integrados": 636046,
+    "pj_total_uf": 636046,
+    "codigo_faixa": 0,
+    "pct_integrados": 100.0
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "MS",
+    "total_municipios": 79,
+    "municipios_integrados": 70,
+    "pj_ativas_integrados": 358323,
+    "pj_total_uf": 370490,
+    "codigo_faixa": 0,
+    "pct_integrados": 88.6
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "MT",
+    "total_municipios": 142,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 581496,
+    "pj_total_uf": 581496,
+    "codigo_faixa": 0,
+    "pct_integrados": 100.0
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "GO",
+    "total_municipios": 246,
+    "municipios_integrados": 178,
+    "pj_ativas_integrados": 570920,
+    "pj_total_uf": 716312,
+    "codigo_faixa": 0,
+    "pct_integrados": 72.4
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "AL",
+    "total_municipios": 102,
+    "municipios_integrados": 79,
+    "pj_ativas_integrados": 222504,
+    "pj_total_uf": 241359,
+    "codigo_faixa": 0,
+    "pct_integrados": 77.5
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "AM",
+    "total_municipios": 62,
+    "municipios_integrados": 62,
+    "pj_ativas_integrados": 225375,
+    "pj_total_uf": 225375,
+    "codigo_faixa": 0,
+    "pct_integrados": 100.0
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "ES",
+    "total_municipios": 78,
+    "municipios_integrados": 65,
+    "pj_ativas_integrados": 589851,
+    "pj_total_uf": 629663,
+    "codigo_faixa": 0,
+    "pct_integrados": 83.3
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "AP",
+    "total_municipios": 16,
+    "municipios_integrados": 16,
+    "pj_ativas_integrados": 53374,
+    "pj_total_uf": 53374,
+    "codigo_faixa": 0,
+    "pct_integrados": 100.0
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "PA",
+    "total_municipios": 144,
+    "municipios_integrados": 115,
+    "pj_ativas_integrados": 516626,
+    "pj_total_uf": 532990,
+    "codigo_faixa": 0,
+    "pct_integrados": 79.9
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "PB",
+    "total_municipios": 223,
+    "municipios_integrados": 149,
+    "pj_ativas_integrados": 150129,
+    "pj_total_uf": 359878,
+    "codigo_faixa": 0,
+    "pct_integrados": 66.8
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "PE",
+    "total_municipios": 185,
+    "municipios_integrados": 106,
+    "pj_ativas_integrados": 457904,
+    "pj_total_uf": 683577,
+    "codigo_faixa": 0,
+    "pct_integrados": 57.3
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "RJ",
+    "total_municipios": 92,
+    "municipios_integrados": 91,
+    "pj_ativas_integrados": 1896134,
+    "pj_total_uf": 1897847,
+    "codigo_faixa": 0,
+    "pct_integrados": 98.9
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "PI",
+    "total_municipios": 224,
+    "municipios_integrados": 142,
+    "pj_ativas_integrados": 227383,
+    "pj_total_uf": 244562,
+    "codigo_faixa": 0,
+    "pct_integrados": 63.4
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "TO",
+    "total_municipios": 139,
+    "municipios_integrados": 104,
+    "pj_ativas_integrados": 174811,
+    "pj_total_uf": 185358,
+    "codigo_faixa": 0,
+    "pct_integrados": 74.8
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "RN",
+    "total_municipios": 167,
+    "municipios_integrados": 114,
+    "pj_ativas_integrados": 253108,
+    "pj_total_uf": 317789,
+    "codigo_faixa": 0,
+    "pct_integrados": 68.3
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
+    "uf": "RO",
+    "total_municipios": 52,
+    "municipios_integrados": 50,
+    "pj_ativas_integrados": 176549,
+    "pj_total_uf": 177692,
+    "codigo_faixa": 0,
+    "pct_integrados": 96.2
+  },
+  {
+    "ano": 2026,
+    "mes": 11,
     "uf": "BA",
     "total_municipios": 417,
     "municipios_integrados": 263,

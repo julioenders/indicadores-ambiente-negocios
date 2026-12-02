@@ -4,2149 +4,3507 @@
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "G47",
     "Division": "Comércio Varejista",
-    "Establishments": 2501083.0
+    "Establishments": 2531208.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "G47",
     "Division": "Comércio Varejista",
-    "Establishments": 2083685.0
+    "Establishments": 2007463.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "S96",
     "Division": "Outras Atividades De Serviços Pessoais",
-    "Establishments": 1241569.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "H49",
-    "Division": "Transporte Terrestre",
-    "Establishments": 1190022.0
+    "Establishments": 1239704.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "I56",
     "Division": "Alimentação",
-    "Establishments": 1175485.0
+    "Establishments": 1192976.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "H49",
+    "Division": "Transporte Terrestre",
+    "Establishments": 1191259.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "F43",
     "Division": "Serviços Especializados Para Construção",
-    "Establishments": 1164303.0
+    "Establishments": 1184074.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "N82",
     "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
-    "Establishments": 772487.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "A01",
-    "Division": "Agricultura, Pecuária E Serviços Relacionados",
-    "Establishments": 729872.0
+    "Establishments": 784633.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "Q86",
     "Division": "Atividades De Atenção À Saúde Humana",
-    "Establishments": 700760.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "P85",
-    "Division": "Educação",
-    "Establishments": 658463.0
+    "Establishments": 698633.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "M73",
     "Division": "Publicidade E Pesquisa De Mercado",
-    "Establishments": 652986.0
+    "Establishments": 662883.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "N82",
-    "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
-    "Establishments": 617807.0
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "P85",
+    "Division": "Educação",
+    "Establishments": 661977.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "A01",
+    "Division": "Agricultura, Pecuária E Serviços Relacionados",
+    "Establishments": 641854.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "H53",
     "Division": "Correio E Outras Atividades De Entrega",
-    "Establishments": 603224.0
+    "Establishments": 611440.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "N82",
+    "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
+    "Establishments": 603983.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "G45",
     "Division": "Comércio E Reparação De Veículos Automotores E Motocicletas",
-    "Establishments": 591666.0
+    "Establishments": 603193.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "I56",
     "Division": "Alimentação",
-    "Establishments": 536519.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "G45",
-    "Division": "Comércio E Reparação De Veículos Automotores E Motocicletas",
-    "Establishments": 443154.0
+    "Establishments": 506104.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "G47",
     "Division": "Comércio Varejista",
-    "Establishments": 393905.0
+    "Establishments": 457147.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "G45",
+    "Division": "Comércio E Reparação De Veículos Automotores E Motocicletas",
+    "Establishments": 425734.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "G46",
     "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
-    "Establishments": 378658.0
+    "Establishments": 380661.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "F43",
     "Division": "Serviços Especializados Para Construção",
-    "Establishments": 367799.0
+    "Establishments": 344271.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "H49",
     "Division": "Transporte Terrestre",
-    "Establishments": 334770.0
+    "Establishments": 330948.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "P85",
     "Division": "Educação",
-    "Establishments": 309808.0
+    "Establishments": 303224.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "M69",
-    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
-    "Establishments": 279948.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "K64",
-    "Division": "Atividades De Serviços Financeiros",
-    "Establishments": 278008.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "M73",
-    "Division": "Publicidade E Pesquisa De Mercado",
-    "Establishments": 277295.0
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C10",
+    "Division": "Fabricação De Produtos Alimentícios",
+    "Establishments": 271477.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "T97",
     "Division": "Serviços Domésticos",
-    "Establishments": 268928.0
+    "Establishments": 268193.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "M73",
+    "Division": "Publicidade E Pesquisa De Mercado",
+    "Establishments": 267397.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "M69",
+    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
+    "Establishments": 260677.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C10",
-    "Division": "Fabricação De Produtos Alimentícios",
-    "Establishments": 268859.0
+    "Division ID": "S95",
+    "Division": "Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos",
+    "Establishments": 253824.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "S96",
     "Division": "Outras Atividades De Serviços Pessoais",
-    "Establishments": 256260.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "S95",
-    "Division": "Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos",
-    "Establishments": 253747.0
+    "Establishments": 249365.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "C14",
     "Division": "Confecção De Artigos Do Vestuário E Acessórios",
-    "Establishments": 239950.0
+    "Establishments": 240839.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "K64",
+    "Division": "Atividades De Serviços Financeiros",
+    "Establishments": 228750.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "J62",
     "Division": "Atividades Dos Serviços De Tecnologia Da Informação",
-    "Establishments": 230543.0
+    "Establishments": 225747.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "M71",
+    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
+    "Establishments": 191154.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "L68",
+    "Division": "Atividades Imobiliárias",
+    "Establishments": 186213.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C25",
+    "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
+    "Establishments": 178452.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "Q87",
+    "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
+    "Establishments": 166114.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C33",
+    "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
+    "Establishments": 161552.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "F41",
+    "Division": "Construção De Edifícios",
+    "Establishments": 148965.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "J58",
+    "Division": "Edição E Edição Integrada À Impressão",
+    "Establishments": 141036.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "M74",
+    "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
+    "Establishments": 138828.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "F41",
+    "Division": "Construção De Edifícios",
+    "Establishments": 130036.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "G46",
+    "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
+    "Establishments": 129764.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "Q86",
+    "Division": "Atividades De Atenção À Saúde Humana",
+    "Establishments": 125048.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "M70",
+    "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
+    "Establishments": 120237.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "A01",
+    "Division": "Agricultura, Pecuária E Serviços Relacionados",
+    "Establishments": 117259.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "J59",
+    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
+    "Establishments": 116107.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "R90",
+    "Division": "Atividades Artísticas, Criativas E De Espetáculos",
+    "Establishments": 115210.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "M74",
+    "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
+    "Establishments": 114094.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "Division ID": "G47",
     "Division": "Comércio Varejista",
-    "Establishments": 201492.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "M71",
-    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
-    "Establishments": 192572.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "L68",
-    "Division": "Atividades Imobiliárias",
-    "Establishments": 184355.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C25",
-    "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
-    "Establishments": 174090.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "F41",
-    "Division": "Construção De Edifícios",
-    "Establishments": 167271.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "Q87",
-    "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
-    "Establishments": 167075.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C33",
-    "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
-    "Establishments": 156770.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "F41",
-    "Division": "Construção De Edifícios",
-    "Establishments": 143158.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "J58",
-    "Division": "Edição E Edição Integrada À Impressão",
-    "Establishments": 142069.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "M74",
-    "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
-    "Establishments": 141003.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "L68",
-    "Division": "Atividades Imobiliárias",
-    "Establishments": 121152.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "M70",
-    "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
-    "Establishments": 120470.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "G46",
-    "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
-    "Establishments": 116303.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "G46",
-    "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
-    "Establishments": 116098.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "J59",
-    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
-    "Establishments": 113753.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "Q86",
-    "Division": "Atividades De Atenção À Saúde Humana",
-    "Establishments": 113657.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "R90",
-    "Division": "Atividades Artísticas, Criativas E De Espetáculos",
-    "Establishments": 113457.0
+    "Establishments": 113983.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "C32",
     "Division": "Fabricação De Produtos Diversos",
-    "Establishments": 112306.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "M74",
-    "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
-    "Establishments": 110889.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "R93",
-    "Division": "Atividades Esportivas E De Recreação E Lazer",
-    "Establishments": 101130.0
+    "Establishments": 112806.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "C10",
     "Division": "Fabricação De Produtos Alimentícios",
-    "Establishments": 100649.0
+    "Establishments": 99082.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "N81",
+    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
+    "Establishments": 98765.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "R93",
+    "Division": "Atividades Esportivas E De Recreação E Lazer",
+    "Establishments": 97406.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "N82",
+    "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
+    "Establishments": 95438.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "N77",
+    "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
+    "Establishments": 94182.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "C33",
     "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
-    "Establishments": 98774.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "N81",
-    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
-    "Establishments": 96688.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "N77",
-    "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
-    "Establishments": 95160.0
+    "Establishments": 94024.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "S95",
     "Division": "Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos",
-    "Establishments": 92920.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "Q86",
-    "Division": "Atividades De Atenção À Saúde Humana",
-    "Establishments": 92385.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "N82",
-    "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
-    "Establishments": 88938.0
+    "Establishments": 90431.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "C31",
     "Division": "Fabricação De Móveis",
-    "Establishments": 87388.0
+    "Establishments": 89452.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "L68",
+    "Division": "Atividades Imobiliárias",
+    "Establishments": 89210.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "C14",
     "Division": "Confecção De Artigos Do Vestuário E Acessórios",
-    "Establishments": 85103.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C25",
-    "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
-    "Establishments": 83406.0
+    "Establishments": 81904.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "K66",
     "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
-    "Establishments": 82953.0
+    "Establishments": 81636.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "H52",
     "Division": "Armazenamento E Atividades Auxiliares Dos Transportes",
-    "Establishments": 76464.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "H52",
-    "Division": "Armazenamento E Atividades Auxiliares Dos Transportes",
-    "Establishments": 75421.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "N77",
-    "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
-    "Establishments": 74438.0
+    "Establishments": 81234.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "A01",
     "Division": "Agricultura, Pecuária E Serviços Relacionados",
-    "Establishments": 73371.0
+    "Establishments": 80029.0
   },
   {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "N79",
-    "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
-    "Establishments": 72187.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C13",
-    "Division": "Fabricação De Produtos Têxteis",
-    "Establishments": 68916.0
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C25",
+    "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
+    "Establishments": 78879.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "G45",
     "Division": "Comércio E Reparação De Veículos Automotores E Motocicletas",
-    "Establishments": 68133.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "I56",
-    "Division": "Alimentação",
-    "Establishments": 65366.0
+    "Establishments": 78481.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "F41",
     "Division": "Construção De Edifícios",
-    "Establishments": 64566.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "H53",
-    "Division": "Correio E Outras Atividades De Entrega",
-    "Establishments": 63879.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "N81",
-    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
-    "Establishments": 57031.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "A01",
-    "Division": "Agricultura, Pecuária E Serviços Relacionados",
-    "Establishments": 56264.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "H49",
-    "Division": "Transporte Terrestre",
-    "Establishments": 55758.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "J59",
-    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
-    "Establishments": 54950.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "J63",
-    "Division": "Atividades De Prestação De Serviços De Informação",
-    "Establishments": 53455.0
+    "Establishments": 78251.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C18",
-    "Division": "Impressão E Reprodução De Gravações",
-    "Establishments": 50615.0
+    "Division ID": "N77",
+    "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
+    "Establishments": 76837.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "I56",
+    "Division": "Alimentação",
+    "Establishments": 74569.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "N79",
+    "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
+    "Establishments": 73371.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "H52",
+    "Division": "Armazenamento E Atividades Auxiliares Dos Transportes",
+    "Establishments": 70723.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "G46",
+    "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
+    "Establishments": 70029.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C13",
+    "Division": "Fabricação De Produtos Têxteis",
+    "Establishments": 68689.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "Q86",
+    "Division": "Atividades De Atenção À Saúde Humana",
+    "Establishments": 67893.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "L68",
     "Division": "Atividades Imobiliárias",
-    "Establishments": 50479.0
+    "Establishments": 67030.0
   },
   {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "H49",
     "Division": "Transporte Terrestre",
-    "Establishments": 48946.0
+    "Establishments": 60826.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "H53",
+    "Division": "Correio E Outras Atividades De Entrega",
+    "Establishments": 59902.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "N81",
+    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
+    "Establishments": 54970.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "J59",
+    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
+    "Establishments": 52897.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "J63",
+    "Division": "Atividades De Prestação De Serviços De Informação",
+    "Establishments": 52162.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C18",
+    "Division": "Impressão E Reprodução De Gravações",
+    "Establishments": 51627.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "K64",
+    "Division": "Atividades De Serviços Financeiros",
+    "Establishments": 49020.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "H55",
     "Division": "Alojamento",
-    "Establishments": 47887.0
+    "Establishments": 46889.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "K64",
+    "Division": "Atividades De Serviços Financeiros",
+    "Establishments": 46075.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "R90",
     "Division": "Atividades Artísticas, Criativas E De Espetáculos",
-    "Establishments": 46647.0
+    "Establishments": 44671.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "N79",
     "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
-    "Establishments": 45363.0
+    "Establishments": 44116.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "C31",
     "Division": "Fabricação De Móveis",
-    "Establishments": 44374.0
+    "Establishments": 41883.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "M75",
     "Division": "Atividades Veterinárias",
-    "Establishments": 41822.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "N82",
-    "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
-    "Establishments": 39448.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "F43",
-    "Division": "Serviços Especializados Para Construção",
-    "Establishments": 39245.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C16",
-    "Division": "Fabricação De Produtos De Madeira",
-    "Establishments": 38554.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "G45",
-    "Division": "Comércio E Reparação De Veículos Automotores E Motocicletas",
-    "Establishments": 38021.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "J58",
-    "Division": "Edição E Edição Integrada À Impressão",
-    "Establishments": 37265.0
+    "Establishments": 40629.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "P85",
     "Division": "Educação",
-    "Establishments": 37142.0
+    "Establishments": 40559.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "M69",
+    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
+    "Establishments": 39736.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "F43",
+    "Division": "Serviços Especializados Para Construção",
+    "Establishments": 39528.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C16",
+    "Division": "Fabricação De Produtos De Madeira",
+    "Establishments": 38749.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "J58",
+    "Division": "Edição E Edição Integrada À Impressão",
+    "Establishments": 37242.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "C23",
     "Division": "Fabricação De Produtos De Minerais Não Metálicos",
-    "Establishments": 36851.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "K64",
-    "Division": "Atividades De Serviços Financeiros",
-    "Establishments": 36488.0
+    "Establishments": 35435.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "C32",
     "Division": "Fabricação De Produtos Diversos",
-    "Establishments": 35920.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C23",
-    "Division": "Fabricação De Produtos De Minerais Não Metálicos",
-    "Establishments": 33493.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "M71",
-    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
-    "Establishments": 32903.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C18",
-    "Division": "Impressão E Reprodução De Gravações",
-    "Establishments": 32459.0
+    "Establishments": 35339.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "J62",
     "Division": "Atividades Dos Serviços De Tecnologia Da Informação",
-    "Establishments": 31501.0
+    "Establishments": 34694.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "J61",
-    "Division": "Telecomunicações",
-    "Establishments": 31379.0
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C23",
+    "Division": "Fabricação De Produtos De Minerais Não Metálicos",
+    "Establishments": 34469.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "M71",
+    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
+    "Establishments": 34294.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "H49",
+    "Division": "Transporte Terrestre",
+    "Establishments": 32364.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "E38",
     "Division": "Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",
-    "Establishments": 30877.0
+    "Establishments": 31590.0
   },
   {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "I56",
-    "Division": "Alimentação",
-    "Establishments": 30147.0
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "J61",
+    "Division": "Telecomunicações",
+    "Establishments": 31492.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C18",
+    "Division": "Impressão E Reprodução De Gravações",
+    "Establishments": 31179.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "G47",
+    "Division": "Comércio Varejista",
+    "Establishments": 30300.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "H55",
     "Division": "Alojamento",
-    "Establishments": 29746.0
+    "Establishments": 30275.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "M73",
     "Division": "Publicidade E Pesquisa De Mercado",
-    "Establishments": 28810.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "M69",
-    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
-    "Establishments": 28557.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "Q87",
-    "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
-    "Establishments": 27005.0
+    "Establishments": 29572.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "M70",
     "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
-    "Establishments": 26017.0
+    "Establishments": 29334.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "M70",
-    "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
-    "Establishments": 25804.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C15",
-    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
-    "Establishments": 25682.0
+    "Division ID": "N82",
+    "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
+    "Establishments": 26950.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "J61",
     "Division": "Telecomunicações",
-    "Establishments": 25495.0
+    "Establishments": 26395.0
   },
   {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C15",
+    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
+    "Establishments": 26244.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "A01",
+    "Division": "Agricultura, Pecuária E Serviços Relacionados",
+    "Establishments": 26239.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "Q87",
+    "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
+    "Establishments": 26038.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "N77",
     "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
-    "Establishments": 25147.0
+    "Establishments": 25847.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "F42",
     "Division": "Obras De Infraestrutura",
-    "Establishments": 25073.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "K64",
-    "Division": "Atividades De Serviços Financeiros",
-    "Establishments": 23855.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "N77",
-    "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
-    "Establishments": 23277.0
+    "Establishments": 25513.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "M74",
     "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
-    "Establishments": 23084.0
+    "Establishments": 24743.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "M71",
-    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
-    "Establishments": 22013.0
+    "Division ID": "G45",
+    "Division": "Comércio E Reparação De Veículos Automotores E Motocicletas",
+    "Establishments": 21979.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C17",
+    "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
+    "Establishments": 21416.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "I56",
+    "Division": "Alimentação",
+    "Establishments": 20883.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "C10",
+    "Division": "Fabricação De Produtos Alimentícios",
+    "Establishments": 20253.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "R93",
+    "Division": "Atividades Esportivas E De Recreação E Lazer",
+    "Establishments": 20000.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C16",
+    "Division": "Fabricação De Produtos De Madeira",
+    "Establishments": 19194.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "N77",
+    "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
+    "Establishments": 18813.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "S96",
+    "Division": "Outras Atividades De Serviços Pessoais",
+    "Establishments": 18723.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "K66",
+    "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 18614.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C13",
+    "Division": "Fabricação De Produtos Têxteis",
+    "Establishments": 18611.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "M70",
+    "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
+    "Establishments": 18405.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "N80",
+    "Division": "Atividades De Vigilância, Segurança E Investigação",
+    "Establishments": 18220.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "M69",
+    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
+    "Establishments": 17800.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "A02",
+    "Division": "Produção Florestal",
+    "Establishments": 17379.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "Division ID": "D35",
     "Division": "Eletricidade, Gás E Outras Utilidades",
-    "Establishments": 21402.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "J62",
-    "Division": "Atividades Dos Serviços De Tecnologia Da Informação",
-    "Establishments": 21331.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "A02",
-    "Division": "Produção Florestal",
-    "Establishments": 21300.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C17",
-    "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
-    "Establishments": 21231.0
+    "Establishments": 16743.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "M69",
-    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
-    "Establishments": 21131.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
     "Division ID": "H52",
     "Division": "Armazenamento E Atividades Auxiliares Dos Transportes",
-    "Establishments": 20258.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C16",
-    "Division": "Fabricação De Produtos De Madeira",
-    "Establishments": 19723.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "N80",
-    "Division": "Atividades De Vigilância, Segurança E Investigação",
-    "Establishments": 18837.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C13",
-    "Division": "Fabricação De Produtos Têxteis",
-    "Establishments": 18458.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "A01",
-    "Division": "Agricultura, Pecuária E Serviços Relacionados",
-    "Establishments": 18203.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "R93",
-    "Division": "Atividades Esportivas E De Recreação E Lazer",
-    "Establishments": 17247.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "C10",
-    "Division": "Fabricação De Produtos Alimentícios",
-    "Establishments": 17178.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "F42",
-    "Division": "Obras De Infraestrutura",
-    "Establishments": 16846.0
+    "Establishments": 16701.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "E38",
     "Division": "Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",
-    "Establishments": 16657.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "S96",
-    "Division": "Outras Atividades De Serviços Pessoais",
-    "Establishments": 16381.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "K66",
-    "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
-    "Establishments": 16279.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C10",
-    "Division": "Fabricação De Produtos Alimentícios",
-    "Establishments": 16228.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "M74",
-    "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
-    "Establishments": 16050.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "K66",
-    "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
-    "Establishments": 15501.0
+    "Establishments": 16543.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C25",
     "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
-    "Establishments": 15384.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "C33",
-    "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
-    "Establishments": 14725.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "H52",
-    "Division": "Armazenamento E Atividades Auxiliares Dos Transportes",
-    "Establishments": 14631.0
+    "Establishments": 16497.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C14",
     "Division": "Confecção De Artigos Do Vestuário E Acessórios",
-    "Establishments": 14426.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C15",
-    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
-    "Establishments": 14041.0
+    "Establishments": 15709.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "P85",
-    "Division": "Educação",
-    "Establishments": 13811.0
+    "Division ID": "H52",
+    "Division": "Armazenamento E Atividades Auxiliares Dos Transportes",
+    "Establishments": 15244.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C22",
-    "Division": "Fabricação De Produtos De Borracha E De Material Plástico",
-    "Establishments": 13221.0
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "C33",
+    "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
+    "Establishments": 14799.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "M71",
+    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
+    "Establishments": 14602.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "G46",
+    "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
+    "Establishments": 13959.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "T97",
     "Division": "Serviços Domésticos",
-    "Establishments": 13070.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "F43",
-    "Division": "Serviços Especializados Para Construção",
-    "Establishments": 11844.0
+    "Establishments": 13542.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "B08",
-    "Division": "Extração De Minerais Não Metálicos",
-    "Establishments": 11708.0
+    "Division ID": "C15",
+    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
+    "Establishments": 13525.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C22",
+    "Division": "Fabricação De Produtos De Borracha E De Material Plástico",
+    "Establishments": 13211.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "C22",
     "Division": "Fabricação De Produtos De Borracha E De Material Plástico",
-    "Establishments": 11367.0
+    "Establishments": 12973.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C28",
-    "Division": "Fabricação De Máquinas E Equipamentos",
-    "Establishments": 11090.0
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "J62",
+    "Division": "Atividades Dos Serviços De Tecnologia Da Informação",
+    "Establishments": 12899.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "F42",
+    "Division": "Obras De Infraestrutura",
+    "Establishments": 12475.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "R93",
     "Division": "Atividades Esportivas E De Recreação E Lazer",
-    "Establishments": 10983.0
+    "Establishments": 12466.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "B08",
+    "Division": "Extração De Minerais Não Metálicos",
+    "Establishments": 11835.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "A03",
-    "Division": "Pesca E Aqüicultura",
-    "Establishments": 10874.0
+    "Division ID": "M74",
+    "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
+    "Establishments": 11572.0
   },
   {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "N81",
-    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
-    "Establishments": 9796.0
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C28",
+    "Division": "Fabricação De Máquinas E Equipamentos",
+    "Establishments": 11404.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "Q86",
+    "Division": "Atividades De Atenção À Saúde Humana",
+    "Establishments": 11025.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "A02",
     "Division": "Produção Florestal",
-    "Establishments": 9303.0
+    "Establishments": 10687.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "J61",
-    "Division": "Telecomunicações",
-    "Establishments": 9246.0
+    "Division ID": "K66",
+    "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 10666.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C23",
     "Division": "Fabricação De Produtos De Minerais Não Metálicos",
-    "Establishments": 9221.0
+    "Establishments": 10642.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "G47",
+    "Division": "Comércio Varejista",
+    "Establishments": 10381.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "J63",
     "Division": "Atividades De Prestação De Serviços De Informação",
-    "Establishments": 9027.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "H50",
-    "Division": "Transporte Aquaviário",
-    "Establishments": 8849.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "N78",
-    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
-    "Establishments": 8686.0
+    "Establishments": 10332.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "H55",
     "Division": "Alojamento",
-    "Establishments": 8381.0
+    "Establishments": 10176.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "N82",
+    "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
+    "Establishments": 10101.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "J63",
-    "Division": "Atividades De Prestação De Serviços De Informação",
-    "Establishments": 8134.0
+    "Division ID": "N81",
+    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
+    "Establishments": 9939.0
   },
   {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "N80",
-    "Division": "Atividades De Vigilância, Segurança E Investigação",
-    "Establishments": 8025.0
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "A03",
+    "Division": "Pesca E Aqüicultura",
+    "Establishments": 9780.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "K64",
+    "Division": "Atividades De Serviços Financeiros",
+    "Establishments": 9302.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "F41",
+    "Division": "Construção De Edifícios",
+    "Establishments": 9180.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "F42",
     "Division": "Obras De Infraestrutura",
-    "Establishments": 8000.0
+    "Establishments": 9001.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "H50",
+    "Division": "Transporte Aquaviário",
+    "Establishments": 8934.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "N78",
+    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
+    "Establishments": 8906.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "J63",
+    "Division": "Atividades De Prestação De Serviços De Informação",
+    "Establishments": 8711.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "N80",
+    "Division": "Atividades De Vigilância, Segurança E Investigação",
+    "Establishments": 8633.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "P85",
+    "Division": "Educação",
+    "Establishments": 8466.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "C20",
     "Division": "Fabricação De Produtos Químicos",
-    "Establishments": 7957.0
+    "Establishments": 8415.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "J62",
+    "Division": "Atividades Dos Serviços De Tecnologia Da Informação",
+    "Establishments": 8305.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "G46",
+    "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
+    "Establishments": 8070.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "M73",
-    "Division": "Publicidade E Pesquisa De Mercado",
-    "Establishments": 7942.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C29",
-    "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
-    "Establishments": 7658.0
+    "Division ID": "C10",
+    "Division": "Fabricação De Produtos Alimentícios",
+    "Establishments": 7761.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C22",
     "Division": "Fabricação De Produtos De Borracha E De Material Plástico",
-    "Establishments": 6783.0
+    "Establishments": 7713.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C28",
     "Division": "Fabricação De Máquinas E Equipamentos",
-    "Establishments": 6576.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "J63",
-    "Division": "Atividades De Prestação De Serviços De Informação",
-    "Establishments": 6531.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "N79",
-    "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
-    "Establishments": 6385.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "C31",
-    "Division": "Fabricação De Móveis",
-    "Establishments": 6241.0
+    "Establishments": 7652.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "X99",
-    "Division": "Atividade não Informada",
-    "Establishments": 6161.0
+    "Division ID": "C29",
+    "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
+    "Establishments": 7552.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C11",
-    "Division": "Fabricação De Bebidas",
-    "Establishments": 6128.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C25",
-    "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
-    "Establishments": 6098.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "J59",
-    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
-    "Establishments": 6089.0
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "L68",
+    "Division": "Atividades Imobiliárias",
+    "Establishments": 7241.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "C20",
-    "Division": "Fabricação De Produtos Químicos",
-    "Establishments": 6027.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "R93",
-    "Division": "Atividades Esportivas E De Recreação E Lazer",
-    "Establishments": 6017.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C17",
-    "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
-    "Establishments": 5940.0
+    "Division ID": "F43",
+    "Division": "Serviços Especializados Para Construção",
+    "Establishments": 7177.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "S95",
     "Division": "Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos",
-    "Establishments": 5921.0
+    "Establishments": 6774.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "N79",
+    "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
+    "Establishments": 6751.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "C31",
+    "Division": "Fabricação De Móveis",
+    "Establishments": 6673.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "J61",
     "Division": "Telecomunicações",
-    "Establishments": 5848.0
+    "Establishments": 6655.0
   },
   {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C28",
-    "Division": "Fabricação De Máquinas E Equipamentos",
-    "Establishments": 5701.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C22",
-    "Division": "Fabricação De Produtos De Borracha E De Material Plástico",
-    "Establishments": 5689.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "B08",
-    "Division": "Extração De Minerais Não Metálicos",
-    "Establishments": 5405.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "H55",
-    "Division": "Alojamento",
-    "Establishments": 5330.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "S96",
-    "Division": "Outras Atividades De Serviços Pessoais",
-    "Establishments": 5326.0
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "Q86",
+    "Division": "Atividades De Atenção À Saúde Humana",
+    "Establishments": 6414.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "C32",
-    "Division": "Fabricação De Produtos Diversos",
-    "Establishments": 5275.0
+    "Division ID": "J59",
+    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
+    "Establishments": 6410.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C11",
+    "Division": "Fabricação De Bebidas",
+    "Establishments": 6301.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C17",
+    "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
+    "Establishments": 6221.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "J61",
+    "Division": "Telecomunicações",
+    "Establishments": 6149.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "X99",
+    "Division": "Atividade não Informada",
+    "Establishments": 5927.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C16",
     "Division": "Fabricação De Produtos De Madeira",
-    "Establishments": 5260.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C23",
-    "Division": "Fabricação De Produtos De Minerais Não Metálicos",
-    "Establishments": 5243.0
+    "Establishments": 5640.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "R90",
-    "Division": "Atividades Artísticas, Criativas E De Espetáculos",
-    "Establishments": 5120.0
+    "Division ID": "C32",
+    "Division": "Fabricação De Produtos Diversos",
+    "Establishments": 5629.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "H49",
+    "Division": "Transporte Terrestre",
+    "Establishments": 5617.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "M69",
+    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
+    "Establishments": 5588.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C18",
     "Division": "Impressão E Reprodução De Gravações",
-    "Establishments": 5062.0
+    "Establishments": 5395.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "G46",
+    "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
+    "Establishments": 5287.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "R90",
+    "Division": "Atividades Artísticas, Criativas E De Espetáculos",
+    "Establishments": 5217.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "M69",
+    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
+    "Establishments": 5212.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "M73",
+    "Division": "Publicidade E Pesquisa De Mercado",
+    "Establishments": 5187.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "G45",
+    "Division": "Comércio E Reparação De Veículos Automotores E Motocicletas",
+    "Establishments": 5090.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "L68",
+    "Division": "Atividades Imobiliárias",
+    "Establishments": 4990.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "F41",
+    "Division": "Construção De Edifícios",
+    "Establishments": 4943.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "J60",
     "Division": "Atividades De Rádio E De Televisão",
-    "Establishments": 4988.0
+    "Establishments": 4914.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "M72",
     "Division": "Pesquisa E Desenvolvimento Científico",
-    "Establishments": 4850.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "E38",
-    "Division": "Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",
-    "Establishments": 4412.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "E36",
-    "Division": "Captação, Tratamento E Distribuição De Água",
-    "Establishments": 4288.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C33",
-    "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
-    "Establishments": 3993.0
+    "Establishments": 4898.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C20",
     "Division": "Fabricação De Produtos Químicos",
-    "Establishments": 3961.0
+    "Establishments": 4718.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "C14",
-    "Division": "Confecção De Artigos Do Vestuário E Acessórios",
-    "Establishments": 3955.0
+    "Division ID": "J63",
+    "Division": "Atividades De Prestação De Serviços De Informação",
+    "Establishments": 4634.0
   },
   {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "N80",
-    "Division": "Atividades De Vigilância, Segurança E Investigação",
-    "Establishments": 3798.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C29",
-    "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
-    "Establishments": 3685.0
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "R93",
+    "Division": "Atividades Esportivas E De Recreação E Lazer",
+    "Establishments": 4573.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "B08",
     "Division": "Extração De Minerais Não Metálicos",
-    "Establishments": 3651.0
+    "Establishments": 4344.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C27",
-    "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
-    "Establishments": 3618.0
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "I56",
+    "Division": "Alimentação",
+    "Establishments": 4235.0
   },
   {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "N81",
-    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
-    "Establishments": 3565.0
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "J62",
+    "Division": "Atividades Dos Serviços De Tecnologia Da Informação",
+    "Establishments": 4111.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "N80",
+    "Division": "Atividades De Vigilância, Segurança E Investigação",
+    "Establishments": 4049.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "K64",
+    "Division": "Atividades De Serviços Financeiros",
+    "Establishments": 4008.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C13",
     "Division": "Fabricação De Produtos Têxteis",
-    "Establishments": 3551.0
+    "Establishments": 3972.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "M75",
     "Division": "Atividades Veterinárias",
-    "Establishments": 3521.0
+    "Establishments": 3935.0
   },
   {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "N78",
-    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
-    "Establishments": 3491.0
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C29",
+    "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
+    "Establishments": 3893.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "H50",
-    "Division": "Transporte Aquaviário",
-    "Establishments": 3477.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "J58",
-    "Division": "Edição E Edição Integrada À Impressão",
-    "Establishments": 3459.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "K65",
-    "Division": "Seguros, Resseguros, Previdência Complementar E Planos De Saúde",
-    "Establishments": 3448.0
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "M71",
+    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
+    "Establishments": 3833.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "E38",
     "Division": "Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",
-    "Establishments": 3412.0
+    "Establishments": 3803.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "A03",
-    "Division": "Pesca E Aqüicultura",
-    "Establishments": 2949.0
+    "Division ID": "C27",
+    "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
+    "Establishments": 3800.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "N78",
-    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
-    "Establishments": 2840.0
+    "Division ID": "J58",
+    "Division": "Edição E Edição Integrada À Impressão",
+    "Establishments": 3788.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "C13",
-    "Division": "Fabricação De Produtos Têxteis",
-    "Establishments": 2830.0
+    "Division ID": "S96",
+    "Division": "Outras Atividades De Serviços Pessoais",
+    "Establishments": 3752.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "N80",
-    "Division": "Atividades De Vigilância, Segurança E Investigação",
-    "Establishments": 2821.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "H53",
-    "Division": "Correio E Outras Atividades De Entrega",
-    "Establishments": 2767.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "C15",
-    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
-    "Establishments": 2701.0
+    "Division ID": "B08",
+    "Division": "Extração De Minerais Não Metálicos",
+    "Establishments": 3708.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "N79",
-    "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
-    "Establishments": 2699.0
+    "Division ID": "E36",
+    "Division": "Captação, Tratamento E Distribuição De Água",
+    "Establishments": 3702.0
   },
   {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "C29",
-    "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
-    "Establishments": 2619.0
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "P85",
+    "Division": "Educação",
+    "Establishments": 3698.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "M71",
+    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
+    "Establishments": 3609.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "A02",
     "Division": "Produção Florestal",
-    "Establishments": 2610.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C27",
-    "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
-    "Establishments": 2582.0
+    "Establishments": 3582.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "E37",
-    "Division": "Esgoto E Atividades Relacionadas",
-    "Establishments": 2519.0
+    "Division ID": "A03",
+    "Division": "Pesca E Aqüicultura",
+    "Establishments": 3526.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "H50",
+    "Division": "Transporte Aquaviário",
+    "Establishments": 3512.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "M73",
+    "Division": "Publicidade E Pesquisa De Mercado",
+    "Establishments": 3259.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "N78",
+    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
+    "Establishments": 3137.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "C15",
+    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
+    "Establishments": 3093.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "H53",
+    "Division": "Correio E Outras Atividades De Entrega",
+    "Establishments": 3081.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
+    "Division ID": "C20",
+    "Division": "Fabricação De Produtos Químicos",
+    "Establishments": 3041.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C29",
     "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
-    "Establishments": 2479.0
+    "Establishments": 3004.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C26",
-    "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
-    "Establishments": 2379.0
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C25",
+    "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
+    "Establishments": 2790.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C23",
+    "Division": "Fabricação De Produtos De Minerais Não Metálicos",
+    "Establishments": 2760.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "M70",
+    "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
+    "Establishments": 2746.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C22",
+    "Division": "Fabricação De Produtos De Borracha E De Material Plástico",
+    "Establishments": 2702.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "D35",
+    "Division": "Eletricidade, Gás E Outras Utilidades",
+    "Establishments": 2700.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "A01",
+    "Division": "Agricultura, Pecuária E Serviços Relacionados",
+    "Establishments": 2675.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C27",
     "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
-    "Establishments": 2342.0
+    "Establishments": 2664.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C10",
+    "Division": "Fabricação De Produtos Alimentícios",
+    "Establishments": 2656.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "J59",
-    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
-    "Establishments": 2320.0
+    "Division ID": "H55",
+    "Division": "Alojamento",
+    "Establishments": 2647.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "K64",
+    "Division": "Atividades De Serviços Financeiros",
+    "Establishments": 2629.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "F43",
+    "Division": "Serviços Especializados Para Construção",
+    "Establishments": 2548.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "M70",
+    "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
+    "Establishments": 2539.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C26",
+    "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
+    "Establishments": 2537.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "J58",
-    "Division": "Edição E Edição Integrada À Impressão",
-    "Establishments": 2296.0
+    "Division ID": "E38",
+    "Division": "Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",
+    "Establishments": 2507.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "E37",
+    "Division": "Esgoto E Atividades Relacionadas",
+    "Establishments": 2411.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "C16",
-    "Division": "Fabricação De Produtos De Madeira",
-    "Establishments": 2282.0
+    "Division ID": "C33",
+    "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
+    "Establishments": 2378.0
   },
   {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "B07",
-    "Division": "Extração De Minerais Metálicos",
-    "Establishments": 2169.0
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "G45",
+    "Division": "Comércio E Reparação De Veículos Automotores E Motocicletas",
+    "Establishments": 2323.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "Q87",
     "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
-    "Establishments": 2145.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "E37",
-    "Division": "Esgoto E Atividades Relacionadas",
-    "Establishments": 2116.0
+    "Establishments": 2312.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C17",
     "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
-    "Establishments": 2040.0
+    "Establishments": 2286.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "E37",
+    "Division": "Esgoto E Atividades Relacionadas",
+    "Establishments": 2267.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "M74",
+    "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
+    "Establishments": 2226.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "C32",
-    "Division": "Fabricação De Produtos Diversos",
-    "Establishments": 2017.0
+    "Division ID": "N81",
+    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
+    "Establishments": 2172.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "C31",
-    "Division": "Fabricação De Móveis",
-    "Establishments": 2009.0
+    "Division ID": "K65",
+    "Division": "Seguros, Resseguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 2171.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "N78",
+    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
+    "Establishments": 2097.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "K66",
+    "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 2096.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "E36",
     "Division": "Captação, Tratamento E Distribuição De Água",
-    "Establishments": 1987.0
+    "Establishments": 2095.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "R90",
-    "Division": "Atividades Artísticas, Criativas E De Espetáculos",
-    "Establishments": 1858.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C24",
-    "Division": "Metalurgia",
-    "Establishments": 1840.0
+    "Division ID": "C28",
+    "Division": "Fabricação De Máquinas E Equipamentos",
+    "Establishments": 2065.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "E36",
     "Division": "Captação, Tratamento E Distribuição De Água",
-    "Establishments": 1834.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C17",
-    "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
-    "Establishments": 1821.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C26",
-    "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
-    "Establishments": 1797.0
+    "Establishments": 1949.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "C24",
     "Division": "Metalurgia",
-    "Establishments": 1786.0
+    "Establishments": 1908.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "C11",
+    "Division": "Fabricação De Bebidas",
+    "Establishments": 1841.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "D35",
+    "Division": "Eletricidade, Gás E Outras Utilidades",
+    "Establishments": 1807.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C14",
+    "Division": "Confecção De Artigos Do Vestuário E Acessórios",
+    "Establishments": 1783.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "S96",
+    "Division": "Outras Atividades De Serviços Pessoais",
+    "Establishments": 1778.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "Q88",
     "Division": "Serviços De Assistência Social Sem Alojamento",
-    "Establishments": 1786.0
+    "Establishments": 1763.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "C11",
-    "Division": "Fabricação De Bebidas",
-    "Establishments": 1723.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C15",
-    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
-    "Establishments": 1641.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
     "Division ID": "J60",
     "Division": "Atividades De Rádio E De Televisão",
-    "Establishments": 1597.0
+    "Establishments": 1753.0
   },
   {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C11",
-    "Division": "Fabricação De Bebidas",
-    "Establishments": 1585.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C30",
-    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
-    "Establishments": 1494.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "A03",
-    "Division": "Pesca E Aqüicultura",
-    "Establishments": 1494.0
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "N77",
+    "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
+    "Establishments": 1750.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C26",
     "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
-    "Establishments": 1481.0
+    "Establishments": 1719.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "H51",
-    "Division": "Transporte Aéreo",
-    "Establishments": 1466.0
+    "Division ID": "N79",
+    "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
+    "Establishments": 1688.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "H52",
+    "Division": "Armazenamento E Atividades Auxiliares Dos Transportes",
+    "Establishments": 1662.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "K66",
+    "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 1610.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "S95",
-    "Division": "Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos",
-    "Establishments": 1454.0
+    "Division ID": "B07",
+    "Division": "Extração De Minerais Metálicos",
+    "Establishments": 1600.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "A03",
+    "Division": "Pesca E Aqüicultura",
+    "Establishments": 1578.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "X99",
-    "Division": "Atividade não Informada",
-    "Establishments": 1386.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "J60",
-    "Division": "Atividades De Rádio E De Televisão",
-    "Establishments": 1347.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C18",
-    "Division": "Impressão E Reprodução De Gravações",
-    "Establishments": 1325.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "M72",
-    "Division": "Pesquisa E Desenvolvimento Científico",
-    "Establishments": 1301.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "H50",
-    "Division": "Transporte Aquaviário",
-    "Establishments": 1280.0
+    "Division ID": "N80",
+    "Division": "Atividades De Vigilância, Segurança E Investigação",
+    "Establishments": 1577.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "B09",
-    "Division": "Atividades De Apoio À Extração De Minerais",
-    "Establishments": 1045.0
+    "Division ID": "C30",
+    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
+    "Establishments": 1514.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C13",
+    "Division": "Fabricação De Produtos Têxteis",
+    "Establishments": 1505.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "H49",
+    "Division": "Transporte Terrestre",
+    "Establishments": 1434.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "J59",
+    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
+    "Establishments": 1416.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "J58",
+    "Division": "Edição E Edição Integrada À Impressão",
+    "Establishments": 1374.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C25",
+    "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
+    "Establishments": 1347.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C28",
+    "Division": "Fabricação De Máquinas E Equipamentos",
+    "Establishments": 1332.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "J63",
+    "Division": "Atividades De Prestação De Serviços De Informação",
+    "Establishments": 1287.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C24",
     "Division": "Metalurgia",
-    "Establishments": 1043.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "D35",
-    "Division": "Eletricidade, Gás E Outras Utilidades",
-    "Establishments": 1006.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "H50",
-    "Division": "Transporte Aquaviário",
-    "Establishments": 951.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "B07",
-    "Division": "Extração De Minerais Metálicos",
-    "Establishments": 935.0
+    "Establishments": 1280.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "C19",
-    "Division": "Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",
-    "Establishments": 934.0
+    "Division ID": "R90",
+    "Division": "Atividades Artísticas, Criativas E De Espetáculos",
+    "Establishments": 1278.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C10",
+    "Division": "Fabricação De Produtos Alimentícios",
+    "Establishments": 1276.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "B09",
-    "Division": "Atividades De Apoio À Extração De Minerais",
-    "Establishments": 920.0
+    "Division ID": "X99",
+    "Division": "Atividade não Informada",
+    "Establishments": 1260.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C16",
+    "Division": "Fabricação De Produtos De Madeira",
+    "Establishments": 1235.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C27",
+    "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
+    "Establishments": 1227.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "K65",
     "Division": "Seguros, Resseguros, Previdência Complementar E Planos De Saúde",
-    "Establishments": 906.0
+    "Establishments": 1180.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "Q87",
-    "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
-    "Establishments": 889.0
+    "Division ID": "H51",
+    "Division": "Transporte Aéreo",
+    "Establishments": 1158.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C29",
+    "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
+    "Establishments": 1130.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "B07",
+    "Division": "Extração De Minerais Metálicos",
+    "Establishments": 1126.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "B09",
+    "Division": "Atividades De Apoio À Extração De Minerais",
+    "Establishments": 1099.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "F42",
+    "Division": "Obras De Infraestrutura",
+    "Establishments": 1065.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C22",
+    "Division": "Fabricação De Produtos De Borracha E De Material Plástico",
+    "Establishments": 1063.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "M72",
+    "Division": "Pesquisa E Desenvolvimento Científico",
+    "Establishments": 1042.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "H50",
+    "Division": "Transporte Aquaviário",
+    "Establishments": 1038.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "R93",
+    "Division": "Atividades Esportivas E De Recreação E Lazer",
+    "Establishments": 1018.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C24",
+    "Division": "Metalurgia",
+    "Establishments": 979.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C14",
+    "Division": "Confecção De Artigos Do Vestuário E Acessórios",
+    "Establishments": 950.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "N82",
+    "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
+    "Establishments": 928.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C20",
+    "Division": "Fabricação De Produtos Químicos",
+    "Establishments": 883.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "H55",
+    "Division": "Alojamento",
+    "Establishments": 876.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C33",
+    "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
+    "Establishments": 870.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "S95",
+    "Division": "Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos",
+    "Establishments": 870.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C23",
+    "Division": "Fabricação De Produtos De Minerais Não Metálicos",
+    "Establishments": 857.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C32",
+    "Division": "Fabricação De Produtos Diversos",
+    "Establishments": 854.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C17",
+    "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
+    "Establishments": 851.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "H50",
+    "Division": "Transporte Aquaviário",
+    "Establishments": 846.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "M72",
+    "Division": "Pesquisa E Desenvolvimento Científico",
+    "Establishments": 810.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C31",
+    "Division": "Fabricação De Móveis",
+    "Establishments": 782.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "M75",
+    "Division": "Atividades Veterinárias",
+    "Establishments": 780.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C26",
+    "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
+    "Establishments": 778.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C27",
+    "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
+    "Establishments": 776.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "C30",
+    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
+    "Establishments": 775.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "R91",
+    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
+    "Establishments": 767.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "J60",
+    "Division": "Atividades De Rádio E De Televisão",
+    "Establishments": 750.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "M69",
+    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
+    "Establishments": 742.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "D35",
+    "Division": "Eletricidade, Gás E Outras Utilidades",
+    "Establishments": 730.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
     "Division ID": "B06",
     "Division": "Extração De Petróleo E Gás Natural",
-    "Establishments": 855.0
+    "Establishments": 730.0
   },
   {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "M72",
-    "Division": "Pesquisa E Desenvolvimento Científico",
-    "Establishments": 854.0
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "G47",
+    "Division": "Comércio Varejista",
+    "Establishments": 704.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "R91",
-    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
-    "Establishments": 771.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "C30",
-    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
-    "Establishments": 698.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "C30",
-    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
-    "Establishments": 691.0
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "N81",
+    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
+    "Establishments": 699.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "C21",
-    "Division": "Fabricação De Produtos Farmoquímicos E Farmacêuticos",
-    "Establishments": 678.0
+    "Division ID": "C15",
+    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
+    "Establishments": 697.0
   },
   {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "M75",
-    "Division": "Atividades Veterinárias",
-    "Establishments": 671.0
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "I56",
+    "Division": "Alimentação",
+    "Establishments": 696.0
   },
   {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C27",
-    "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
-    "Establishments": 656.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "D35",
-    "Division": "Eletricidade, Gás E Outras Utilidades",
-    "Establishments": 582.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "A03",
-    "Division": "Pesca E Aqüicultura",
-    "Establishments": 538.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "E37",
-    "Division": "Esgoto E Atividades Relacionadas",
-    "Establishments": 536.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "H53",
-    "Division": "Correio E Outras Atividades De Entrega",
-    "Establishments": 535.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "R92",
-    "Division": "Atividades De Exploração De Jogos De Azar E Apostas",
-    "Establishments": 440.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "E37",
-    "Division": "Esgoto E Atividades Relacionadas",
-    "Establishments": 438.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "H51",
-    "Division": "Transporte Aéreo",
-    "Establishments": 430.0
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "J59",
+    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
+    "Establishments": 694.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "E36",
     "Division": "Captação, Tratamento E Distribuição De Água",
-    "Establishments": 412.0
+    "Establishments": 678.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "F42",
+    "Division": "Obras De Infraestrutura",
+    "Establishments": 669.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C11",
+    "Division": "Fabricação De Bebidas",
+    "Establishments": 649.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "A03",
+    "Division": "Pesca E Aqüicultura",
+    "Establishments": 637.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "B07",
     "Division": "Extração De Minerais Metálicos",
-    "Establishments": 405.0
+    "Establishments": 637.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C12",
-    "Division": "Fabricação De Produtos Do Fumo",
-    "Establishments": 329.0
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "B09",
+    "Division": "Atividades De Apoio À Extração De Minerais",
+    "Establishments": 636.0
   },
   {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C12",
-    "Division": "Fabricação De Produtos Do Fumo",
-    "Establishments": 329.0
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "Q86",
+    "Division": "Atividades De Atenção À Saúde Humana",
+    "Establishments": 621.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "F41",
+    "Division": "Construção De Edifícios",
+    "Establishments": 615.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "A02",
+    "Division": "Produção Florestal",
+    "Establishments": 613.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C18",
+    "Division": "Impressão E Reprodução De Gravações",
+    "Establishments": 612.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "K65",
     "Division": "Seguros, Resseguros, Previdência Complementar E Planos De Saúde",
-    "Establishments": 322.0
+    "Establishments": 611.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "J61",
+    "Division": "Telecomunicações",
+    "Establishments": 586.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C31",
+    "Division": "Fabricação De Móveis",
+    "Establishments": 558.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C32",
+    "Division": "Fabricação De Produtos Diversos",
+    "Establishments": 550.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "A01",
+    "Division": "Agricultura, Pecuária E Serviços Relacionados",
+    "Establishments": 549.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "N79",
+    "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
+    "Establishments": 549.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "R92",
-    "Division": "Atividades De Exploração De Jogos De Azar E Apostas",
-    "Establishments": 311.0
+    "Division ID": "Q87",
+    "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
+    "Establishments": 542.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C19",
+    "Division": "Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",
+    "Establishments": 535.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "M75",
+    "Division": "Atividades Veterinárias",
+    "Establishments": 534.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "B08",
+    "Division": "Extração De Minerais Não Metálicos",
+    "Establishments": 526.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "S95",
+    "Division": "Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos",
+    "Establishments": 526.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C13",
+    "Division": "Fabricação De Produtos Têxteis",
+    "Establishments": 520.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "F42",
+    "Division": "Obras De Infraestrutura",
+    "Establishments": 512.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "J58",
+    "Division": "Edição E Edição Integrada À Impressão",
+    "Establishments": 505.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "C21",
-    "Division": "Fabricação De Produtos Farmoquímicos E Farmacêuticos",
-    "Establishments": 310.0
+    "Division ID": "H51",
+    "Division": "Transporte Aéreo",
+    "Establishments": 496.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "A02",
+    "Division": "Produção Florestal",
+    "Establishments": 486.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C20",
+    "Division": "Fabricação De Produtos Químicos",
+    "Establishments": 479.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C16",
+    "Division": "Fabricação De Produtos De Madeira",
+    "Establishments": 471.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "E38",
+    "Division": "Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",
+    "Establishments": 470.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "H52",
+    "Division": "Armazenamento E Atividades Auxiliares Dos Transportes",
+    "Establishments": 459.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C29",
+    "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
+    "Establishments": 458.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "E37",
+    "Division": "Esgoto E Atividades Relacionadas",
+    "Establishments": 453.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "D35",
+    "Division": "Eletricidade, Gás E Outras Utilidades",
+    "Establishments": 448.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C27",
+    "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
+    "Establishments": 448.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "N80",
+    "Division": "Atividades De Vigilância, Segurança E Investigação",
+    "Establishments": 433.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "R92",
+    "Division": "Atividades De Exploração De Jogos De Azar E Apostas",
+    "Establishments": 433.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "N78",
+    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
+    "Establishments": 429.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "L68",
+    "Division": "Atividades Imobiliárias",
+    "Establishments": 424.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C22",
+    "Division": "Fabricação De Produtos De Borracha E De Material Plástico",
+    "Establishments": 412.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "R90",
+    "Division": "Atividades Artísticas, Criativas E De Espetáculos",
+    "Establishments": 410.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "E37",
+    "Division": "Esgoto E Atividades Relacionadas",
+    "Establishments": 410.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "M75",
+    "Division": "Atividades Veterinárias",
+    "Establishments": 405.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "B09",
     "Division": "Atividades De Apoio À Extração De Minerais",
-    "Establishments": 300.0
+    "Establishments": 404.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C21",
+    "Division": "Fabricação De Produtos Farmoquímicos E Farmacêuticos",
+    "Establishments": 391.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "G46",
+    "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
+    "Establishments": 389.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "K64",
+    "Division": "Atividades De Serviços Financeiros",
+    "Establishments": 386.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "F42",
+    "Division": "Obras De Infraestrutura",
+    "Establishments": 381.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C15",
+    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
+    "Establishments": 381.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "H53",
+    "Division": "Correio E Outras Atividades De Entrega",
+    "Establishments": 380.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C30",
+    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
+    "Establishments": 371.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "M71",
+    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
+    "Establishments": 368.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C18",
+    "Division": "Impressão E Reprodução De Gravações",
+    "Establishments": 367.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "K65",
+    "Division": "Seguros, Resseguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 365.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C28",
+    "Division": "Fabricação De Máquinas E Equipamentos",
+    "Establishments": 360.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "C11",
     "Division": "Fabricação De Bebidas",
-    "Establishments": 246.0
+    "Establishments": 359.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C26",
+    "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
+    "Establishments": 353.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C25",
+    "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
+    "Establishments": 340.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C12",
+    "Division": "Fabricação De Produtos Do Fumo",
+    "Establishments": 340.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C17",
+    "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
+    "Establishments": 339.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "J62",
+    "Division": "Atividades Dos Serviços De Tecnologia Da Informação",
+    "Establishments": 334.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "P85",
+    "Division": "Educação",
+    "Establishments": 334.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "C12",
+    "Division": "Fabricação De Produtos Do Fumo",
+    "Establishments": 329.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C21",
+    "Division": "Fabricação De Produtos Farmoquímicos E Farmacêuticos",
+    "Establishments": 320.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "N77",
+    "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
+    "Establishments": 316.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "F43",
+    "Division": "Serviços Especializados Para Construção",
+    "Establishments": 309.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "H51",
     "Division": "Transporte Aéreo",
-    "Establishments": 217.0
+    "Establishments": 309.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "G46",
-    "Division": "Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",
-    "Establishments": 187.0
+    "Division ID": "C28",
+    "Division": "Fabricação De Máquinas E Equipamentos",
+    "Establishments": 302.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C23",
+    "Division": "Fabricação De Produtos De Minerais Não Metálicos",
+    "Establishments": 297.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "M71",
+    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
+    "Establishments": 290.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "J60",
+    "Division": "Atividades De Rádio E De Televisão",
+    "Establishments": 280.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C29",
+    "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
+    "Establishments": 274.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C11",
+    "Division": "Fabricação De Bebidas",
+    "Establishments": 267.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "F41",
+    "Division": "Construção De Edifícios",
+    "Establishments": 263.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "K65",
+    "Division": "Seguros, Resseguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 260.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "Q86",
-    "Division": "Atividades De Atenção À Saúde Humana",
-    "Establishments": 183.0
+    "Division ID": "C20",
+    "Division": "Fabricação De Produtos Químicos",
+    "Establishments": 260.0
   },
   {
     "Company Size Sebrae ID": 4,
     "Company Size Sebrae": "Microempresa (ME)",
     "Division ID": "C19",
     "Division": "Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",
-    "Establishments": 182.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "R91",
-    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
-    "Establishments": 156.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "J62",
-    "Division": "Atividades Dos Serviços De Tecnologia Da Informação",
-    "Establishments": 151.0
+    "Establishments": 259.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C19",
     "Division": "Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",
-    "Establishments": 149.0
+    "Establishments": 252.0
   },
   {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "M71",
-    "Division": "Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",
-    "Establishments": 144.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "R91",
-    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
-    "Establishments": 142.0
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "Q87",
+    "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
+    "Establishments": 245.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "C12",
-    "Division": "Fabricação De Produtos Do Fumo",
-    "Establishments": 140.0
+    "Division ID": "R92",
+    "Division": "Atividades De Exploração De Jogos De Azar E Apostas",
+    "Establishments": 240.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "J61",
+    "Division": "Telecomunicações",
+    "Establishments": 237.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "N78",
+    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
+    "Establishments": 229.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C24",
+    "Division": "Metalurgia",
+    "Establishments": 225.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "D35",
+    "Division": "Eletricidade, Gás E Outras Utilidades",
+    "Establishments": 225.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "F43",
+    "Division": "Serviços Especializados Para Construção",
+    "Establishments": 213.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "H55",
+    "Division": "Alojamento",
+    "Establishments": 212.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "H49",
+    "Division": "Transporte Terrestre",
+    "Establishments": 206.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C13",
+    "Division": "Fabricação De Produtos Têxteis",
+    "Establishments": 206.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "H53",
+    "Division": "Correio E Outras Atividades De Entrega",
+    "Establishments": 197.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C24",
+    "Division": "Metalurgia",
+    "Establishments": 193.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "C21",
     "Division": "Fabricação De Produtos Farmoquímicos E Farmacêuticos",
-    "Establishments": 137.0
+    "Establishments": 188.0
   },
   {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "E39",
-    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
-    "Establishments": 108.0
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "K66",
+    "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 178.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "M70",
+    "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
+    "Establishments": 178.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C17",
+    "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
+    "Establishments": 175.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C27",
+    "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
+    "Establishments": 175.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "N80",
+    "Division": "Atividades De Vigilância, Segurança E Investigação",
+    "Establishments": 175.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "M72",
+    "Division": "Pesquisa E Desenvolvimento Científico",
+    "Establishments": 171.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "N82",
+    "Division": "Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",
+    "Establishments": 170.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "I56",
+    "Division": "Alimentação",
+    "Establishments": 169.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "A01",
+    "Division": "Agricultura, Pecuária E Serviços Relacionados",
+    "Establishments": 163.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "M74",
+    "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
+    "Establishments": 153.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "R91",
+    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
+    "Establishments": 150.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C14",
+    "Division": "Confecção De Artigos Do Vestuário E Acessórios",
+    "Establishments": 146.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "D35",
+    "Division": "Eletricidade, Gás E Outras Utilidades",
+    "Establishments": 143.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "P85",
+    "Division": "Educação",
+    "Establishments": 140.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "G45",
+    "Division": "Comércio E Reparação De Veículos Automotores E Motocicletas",
+    "Establishments": 139.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "M69",
+    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
+    "Establishments": 133.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C15",
+    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
+    "Establishments": 129.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C26",
+    "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
+    "Establishments": 129.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C21",
+    "Division": "Fabricação De Produtos Farmoquímicos E Farmacêuticos",
+    "Establishments": 128.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C11",
+    "Division": "Fabricação De Bebidas",
+    "Establishments": 123.0
   },
   {
     "Company Size Sebrae ID": 3,
     "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
     "Division ID": "R92",
     "Division": "Atividades De Exploração De Jogos De Azar E Apostas",
-    "Establishments": 99.0
+    "Establishments": 122.0
   },
   {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "M70",
-    "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
-    "Establishments": 99.0
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C33",
+    "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
+    "Establishments": 118.0
   },
   {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "C12",
-    "Division": "Fabricação De Produtos Do Fumo",
-    "Establishments": 93.0
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "E38",
+    "Division": "Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",
+    "Establishments": 118.0
   },
   {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "Q88",
-    "Division": "Serviços De Assistência Social Sem Alojamento",
-    "Establishments": 91.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "L68",
-    "Division": "Atividades Imobiliárias",
-    "Establishments": 84.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "B05",
-    "Division": "Extração De Carvão Mineral",
-    "Establishments": 82.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "E39",
-    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
-    "Establishments": 70.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "F41",
-    "Division": "Construção De Edifícios",
-    "Establishments": 64.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "X99",
-    "Division": "Atividade não Informada",
-    "Establishments": 63.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "E39",
-    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
-    "Establishments": 55.0
-  },
-  {
-    "Company Size Sebrae ID": 9,
-    "Company Size Sebrae": "Outros",
-    "Division ID": "Q88",
-    "Division": "Serviços De Assistência Social Sem Alojamento",
-    "Establishments": 46.0
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "J62",
+    "Division": "Atividades Dos Serviços De Tecnologia Da Informação",
+    "Establishments": 117.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "B08",
     "Division": "Extração De Minerais Não Metálicos",
-    "Establishments": 42.0
+    "Establishments": 116.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C31",
+    "Division": "Fabricação De Móveis",
+    "Establishments": 113.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "N81",
+    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
+    "Establishments": 112.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "E39",
+    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
+    "Establishments": 112.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C19",
+    "Division": "Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",
+    "Establishments": 109.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "J63",
+    "Division": "Atividades De Prestação De Serviços De Informação",
+    "Establishments": 109.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "C12",
+    "Division": "Fabricação De Produtos Do Fumo",
+    "Establishments": 108.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "R91",
+    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
+    "Establishments": 108.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "S96",
+    "Division": "Outras Atividades De Serviços Pessoais",
+    "Establishments": 106.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "L68",
+    "Division": "Atividades Imobiliárias",
+    "Establishments": 104.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "Q88",
+    "Division": "Serviços De Assistência Social Sem Alojamento",
+    "Establishments": 104.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "H50",
+    "Division": "Transporte Aquaviário",
+    "Establishments": 103.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "N77",
+    "Division": "Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros",
+    "Establishments": 102.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "B08",
+    "Division": "Extração De Minerais Não Metálicos",
+    "Establishments": 102.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C10",
+    "Division": "Fabricação De Produtos Alimentícios",
+    "Establishments": 101.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "K66",
-    "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
-    "Establishments": 42.0
+    "Division ID": "M72",
+    "Division": "Pesquisa E Desenvolvimento Científico",
+    "Establishments": 100.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "X99",
+    "Division": "Atividade não Informada",
+    "Establishments": 99.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "Q86",
+    "Division": "Atividades De Atenção À Saúde Humana",
+    "Establishments": 97.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "M73",
+    "Division": "Publicidade E Pesquisa De Mercado",
+    "Establishments": 95.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "A02",
+    "Division": "Produção Florestal",
+    "Establishments": 93.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "N78",
+    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
+    "Establishments": 93.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C32",
+    "Division": "Fabricação De Produtos Diversos",
+    "Establishments": 91.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "H50",
+    "Division": "Transporte Aquaviário",
+    "Establishments": 90.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C19",
+    "Division": "Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",
+    "Establishments": 84.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C30",
+    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
+    "Establishments": 84.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C30",
+    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
+    "Establishments": 83.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "H51",
+    "Division": "Transporte Aéreo",
+    "Establishments": 80.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "J60",
+    "Division": "Atividades De Rádio E De Televisão",
+    "Establishments": 77.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C25",
+    "Division": "Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",
+    "Establishments": 76.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "M73",
+    "Division": "Publicidade E Pesquisa De Mercado",
+    "Establishments": 76.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "J59",
+    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
+    "Establishments": 75.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "R93",
+    "Division": "Atividades Esportivas E De Recreação E Lazer",
+    "Establishments": 74.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C21",
+    "Division": "Fabricação De Produtos Farmoquímicos E Farmacêuticos",
+    "Establishments": 73.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "B07",
+    "Division": "Extração De Minerais Metálicos",
+    "Establishments": 72.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "H52",
+    "Division": "Armazenamento E Atividades Auxiliares Dos Transportes",
+    "Establishments": 70.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "M70",
+    "Division": "Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial",
+    "Establishments": 70.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "C12",
+    "Division": "Fabricação De Produtos Do Fumo",
+    "Establishments": 68.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "J58",
+    "Division": "Edição E Edição Integrada À Impressão",
+    "Establishments": 67.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "N79",
+    "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
+    "Establishments": 67.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "E39",
+    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
+    "Establishments": 67.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C28",
+    "Division": "Fabricação De Máquinas E Equipamentos",
+    "Establishments": 66.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "T97",
+    "Division": "Serviços Domésticos",
+    "Establishments": 64.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C16",
+    "Division": "Fabricação De Produtos De Madeira",
+    "Establishments": 63.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C26",
+    "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
+    "Establishments": 63.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "E38",
+    "Division": "Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",
+    "Establishments": 62.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "S95",
+    "Division": "Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos",
+    "Establishments": 62.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "S96",
+    "Division": "Outras Atividades De Serviços Pessoais",
+    "Establishments": 61.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "M74",
+    "Division": "Outras Atividades Profissionais, Científicas E Técnicas",
+    "Establishments": 60.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "K65",
+    "Division": "Seguros, Resseguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 60.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "B09",
+    "Division": "Atividades De Apoio À Extração De Minerais",
+    "Establishments": 58.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "J60",
+    "Division": "Atividades De Rádio E De Televisão",
+    "Establishments": 58.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "B09",
+    "Division": "Atividades De Apoio À Extração De Minerais",
+    "Establishments": 56.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "B06",
+    "Division": "Extração De Petróleo E Gás Natural",
+    "Establishments": 55.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "A03",
+    "Division": "Pesca E Aqüicultura",
+    "Establishments": 54.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "B07",
+    "Division": "Extração De Minerais Metálicos",
+    "Establishments": 53.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "H51",
+    "Division": "Transporte Aéreo",
+    "Establishments": 51.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "E36",
+    "Division": "Captação, Tratamento E Distribuição De Água",
+    "Establishments": 51.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C18",
+    "Division": "Impressão E Reprodução De Gravações",
+    "Establishments": 49.0
+  },
+  {
+    "Company Size Sebrae ID": 4,
+    "Company Size Sebrae": "Microempresa (ME)",
+    "Division ID": "B06",
+    "Division": "Extração De Petróleo E Gás Natural",
+    "Establishments": 49.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "B05",
+    "Division": "Extração De Carvão Mineral",
+    "Establishments": 47.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C31",
+    "Division": "Fabricação De Móveis",
+    "Establishments": 46.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "E37",
+    "Division": "Esgoto E Atividades Relacionadas",
+    "Establishments": 43.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C33",
+    "Division": "Manutenção, Reparação E Instalação De Máquinas E Equipamentos",
+    "Establishments": 41.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C14",
+    "Division": "Confecção De Artigos Do Vestuário E Acessórios",
+    "Establishments": 40.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "R91",
+    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
+    "Establishments": 40.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C24",
+    "Division": "Metalurgia",
+    "Establishments": 39.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C30",
+    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
+    "Establishments": 39.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "E36",
+    "Division": "Captação, Tratamento E Distribuição De Água",
+    "Establishments": 38.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "T97",
+    "Division": "Serviços Domésticos",
+    "Establishments": 38.0
   },
   {
     "Company Size Sebrae ID": 4,
@@ -2156,129 +3514,619 @@
     "Establishments": 38.0
   },
   {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "M69",
-    "Division": "Atividades Jurídicas, De Contabilidade E De Auditoria",
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C27",
+    "Division": "Fabricação De Máquinas, Aparelhos E Materiais Elétricos",
     "Establishments": 37.0
   },
   {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "T97",
-    "Division": "Serviços Domésticos",
-    "Establishments": 29.0
-  },
-  {
-    "Company Size Sebrae ID": 4,
-    "Company Size Sebrae": "Microempresa (ME)",
-    "Division ID": "B06",
-    "Division": "Extração De Petróleo E Gás Natural",
-    "Establishments": 29.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "M75",
-    "Division": "Atividades Veterinárias",
-    "Establishments": 23.0
-  },
-  {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "B05",
-    "Division": "Extração De Carvão Mineral",
-    "Establishments": 15.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "N78",
-    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
-    "Establishments": 11.0
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "K66",
+    "Division": "Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 37.0
   },
   {
     "Company Size Sebrae ID": 9,
     "Company Size Sebrae": "Outros",
-    "Division ID": "T97",
-    "Division": "Serviços Domésticos",
-    "Establishments": 11.0
+    "Division ID": "E39",
+    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
+    "Establishments": 36.0
   },
   {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "F42",
-    "Division": "Obras De Infraestrutura",
-    "Establishments": 10.0
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "Q88",
+    "Division": "Serviços De Assistência Social Sem Alojamento",
+    "Establishments": 36.0
   },
   {
-    "Company Size Sebrae ID": 3,
-    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
-    "Division ID": "B06",
-    "Division": "Extração De Petróleo E Gás Natural",
-    "Establishments": 5.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "K64",
-    "Division": "Atividades De Serviços Financeiros",
-    "Establishments": 5.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "A02",
-    "Division": "Produção Florestal",
-    "Establishments": 4.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C20",
-    "Division": "Fabricação De Produtos Químicos",
-    "Establishments": 3.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "M72",
-    "Division": "Pesquisa E Desenvolvimento Científico",
-    "Establishments": 3.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C26",
-    "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
-    "Establishments": 2.0
-  },
-  {
-    "Company Size Sebrae ID": 5,
-    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "C28",
-    "Division": "Fabricação De Máquinas E Equipamentos",
-    "Establishments": 2.0
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "J61",
+    "Division": "Telecomunicações",
+    "Establishments": 32.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "Q88",
     "Division": "Serviços De Assistência Social Sem Alojamento",
-    "Establishments": 2.0
+    "Establishments": 32.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "X99",
+    "Division": "Atividade não Informada",
+    "Establishments": 30.0
+  },
+  {
+    "Company Size Sebrae ID": 3,
+    "Company Size Sebrae": "Empresa de Pequeno Porte (EPP)",
+    "Division ID": "B05",
+    "Division": "Extração De Carvão Mineral",
+    "Establishments": 30.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "N81",
+    "Division": "Serviços Para Edifícios E Atividades Paisagísticas",
+    "Establishments": 29.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "B06",
+    "Division": "Extração De Petróleo E Gás Natural",
+    "Establishments": 28.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C20",
+    "Division": "Fabricação De Produtos Químicos",
+    "Establishments": 27.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C32",
+    "Division": "Fabricação De Produtos Diversos",
+    "Establishments": 27.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "H53",
+    "Division": "Correio E Outras Atividades De Entrega",
+    "Establishments": 27.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C29",
+    "Division": "Fabricação De Veículos Automotores, Reboques E Carrocerias",
+    "Establishments": 26.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "H55",
+    "Division": "Alojamento",
+    "Establishments": 25.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C22",
+    "Division": "Fabricação De Produtos De Borracha E De Material Plástico",
+    "Establishments": 24.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "N80",
+    "Division": "Atividades De Vigilância, Segurança E Investigação",
+    "Establishments": 24.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "M72",
+    "Division": "Pesquisa E Desenvolvimento Científico",
+    "Establishments": 23.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "A02",
+    "Division": "Produção Florestal",
+    "Establishments": 22.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "T97",
+    "Division": "Serviços Domésticos",
+    "Establishments": 22.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C13",
+    "Division": "Fabricação De Produtos Têxteis",
+    "Establishments": 21.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "J63",
+    "Division": "Atividades De Prestação De Serviços De Informação",
+    "Establishments": 20.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
-    "Division ID": "J60",
-    "Division": "Atividades De Rádio E De Televisão",
-    "Establishments": 1.0
+    "Division ID": "H51",
+    "Division": "Transporte Aéreo",
+    "Establishments": 20.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "E36",
+    "Division": "Captação, Tratamento E Distribuição De Água",
+    "Establishments": 19.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "C12",
+    "Division": "Fabricação De Produtos Do Fumo",
+    "Establishments": 19.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "C12",
+    "Division": "Fabricação De Produtos Do Fumo",
+    "Establishments": 18.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C19",
+    "Division": "Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",
+    "Establishments": 18.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "S95",
+    "Division": "Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos",
+    "Establishments": 17.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "B06",
+    "Division": "Extração De Petróleo E Gás Natural",
+    "Establishments": 17.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C26",
+    "Division": "Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",
+    "Establishments": 16.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "R93",
+    "Division": "Atividades Esportivas E De Recreação E Lazer",
+    "Establishments": 16.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "R90",
+    "Division": "Atividades Artísticas, Criativas E De Espetáculos",
+    "Establishments": 16.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "Q88",
+    "Division": "Serviços De Assistência Social Sem Alojamento",
+    "Establishments": 15.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C18",
+    "Division": "Impressão E Reprodução De Gravações",
+    "Establishments": 14.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C23",
+    "Division": "Fabricação De Produtos De Minerais Não Metálicos",
+    "Establishments": 14.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "B05",
+    "Division": "Extração De Carvão Mineral",
+    "Establishments": 14.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "Q87",
+    "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
+    "Establishments": 14.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "R91",
+    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
+    "Establishments": 14.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C11",
+    "Division": "Fabricação De Bebidas",
+    "Establishments": 13.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C15",
+    "Division": "Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",
+    "Establishments": 13.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "J58",
+    "Division": "Edição E Edição Integrada À Impressão",
+    "Establishments": 13.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "J59",
+    "Division": "Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",
+    "Establishments": 13.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "K65",
+    "Division": "Seguros, Resseguros, Previdência Complementar E Planos De Saúde",
+    "Establishments": 13.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "Q87",
+    "Division": "Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",
+    "Establishments": 13.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "R90",
+    "Division": "Atividades Artísticas, Criativas E De Espetáculos",
+    "Establishments": 13.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "R92",
+    "Division": "Atividades De Exploração De Jogos De Azar E Apostas",
+    "Establishments": 13.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "B06",
+    "Division": "Extração De Petróleo E Gás Natural",
+    "Establishments": 12.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "N78",
+    "Division": "Seleção, Agenciamento E Locação De Mão De Obra",
+    "Establishments": 12.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "A03",
+    "Division": "Pesca E Aqüicultura",
+    "Establishments": 11.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "H53",
+    "Division": "Correio E Outras Atividades De Entrega",
+    "Establishments": 11.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "B07",
+    "Division": "Extração De Minerais Metálicos",
+    "Establishments": 11.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "B09",
+    "Division": "Atividades De Apoio À Extração De Minerais",
+    "Establishments": 11.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "B07",
+    "Division": "Extração De Minerais Metálicos",
+    "Establishments": 10.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C16",
+    "Division": "Fabricação De Produtos De Madeira",
+    "Establishments": 10.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C17",
+    "Division": "Fabricação De Celulose, Papel E Produtos De Papel",
+    "Establishments": 10.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C24",
+    "Division": "Metalurgia",
+    "Establishments": 10.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "N79",
+    "Division": "Agências De Viagens, Operadores Turísticos E Serviços De Reservas",
+    "Establishments": 9.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "E39",
+    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
+    "Establishments": 9.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "C21",
+    "Division": "Fabricação De Produtos Farmoquímicos E Farmacêuticos",
+    "Establishments": 9.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C19",
+    "Division": "Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",
+    "Establishments": 8.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "A03",
+    "Division": "Pesca E Aqüicultura",
+    "Establishments": 7.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "E37",
+    "Division": "Esgoto E Atividades Relacionadas",
+    "Establishments": 7.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "M72",
+    "Division": "Pesquisa E Desenvolvimento Científico",
+    "Establishments": 7.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "E37",
+    "Division": "Esgoto E Atividades Relacionadas",
+    "Establishments": 7.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "M75",
+    "Division": "Atividades Veterinárias",
+    "Establishments": 7.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "R92",
+    "Division": "Atividades De Exploração De Jogos De Azar E Apostas",
+    "Establishments": 7.0
+  },
+  {
+    "Company Size Sebrae ID": 9,
+    "Company Size Sebrae": "Outros",
+    "Division ID": "T97",
+    "Division": "Serviços Domésticos",
+    "Establishments": 7.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C30",
+    "Division": "Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",
+    "Establishments": 6.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "B08",
+    "Division": "Extração De Minerais Não Metálicos",
+    "Establishments": 5.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "H50",
+    "Division": "Transporte Aquaviário",
+    "Establishments": 5.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "M75",
+    "Division": "Atividades Veterinárias",
+    "Establishments": 4.0
   },
   {
     "Company Size Sebrae ID": 5,
     "Company Size Sebrae": "Micro Empresário Individual (MEI)",
     "Division ID": "X99",
     "Division": "Atividade não Informada",
+    "Establishments": 4.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C21",
+    "Division": "Fabricação De Produtos Farmoquímicos E Farmacêuticos",
+    "Establishments": 3.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "J60",
+    "Division": "Atividades De Rádio E De Televisão",
+    "Establishments": 3.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "R91",
+    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
+    "Establishments": 3.0
+  },
+  {
+    "Company Size Sebrae ID": 2,
+    "Company Size Sebrae": "Média Empresa",
+    "Division ID": "B05",
+    "Division": "Extração De Carvão Mineral",
+    "Establishments": 3.0
+  },
+  {
+    "Company Size Sebrae ID": 5,
+    "Company Size Sebrae": "Micro Empresário Individual (MEI)",
+    "Division ID": "E39",
+    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
+    "Establishments": 3.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "B09",
+    "Division": "Atividades De Apoio À Extração De Minerais",
+    "Establishments": 2.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "H51",
+    "Division": "Transporte Aéreo",
+    "Establishments": 2.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "E39",
+    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
+    "Establishments": 2.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "B05",
+    "Division": "Extração De Carvão Mineral",
+    "Establishments": 1.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "C12",
+    "Division": "Fabricação De Produtos Do Fumo",
+    "Establishments": 1.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "E39",
+    "Division": "Descontaminação E Outros Serviços De Gestão De Resíduos",
+    "Establishments": 1.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "Q88",
+    "Division": "Serviços De Assistência Social Sem Alojamento",
+    "Establishments": 1.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "R91",
+    "Division": "Atividades Ligadas Ao Patrimônio Cultural E Ambiental",
+    "Establishments": 1.0
+  },
+  {
+    "Company Size Sebrae ID": 0,
+    "Company Size Sebrae": "Não Aplicável",
+    "Division ID": "R92",
+    "Division": "Atividades De Exploração De Jogos De Azar E Apostas",
+    "Establishments": 1.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "Q88",
+    "Division": "Serviços De Assistência Social Sem Alojamento",
+    "Establishments": 1.0
+  },
+  {
+    "Company Size Sebrae ID": 1,
+    "Company Size Sebrae": "Grande Empresa",
+    "Division ID": "R92",
+    "Division": "Atividades De Exploração De Jogos De Azar E Apostas",
     "Establishments": 1.0
   }
 ]

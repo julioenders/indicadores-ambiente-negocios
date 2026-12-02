@@ -1,327 +1,591 @@
 Company Size Sebrae ID,Company Size Sebrae,Division ID,Division,Establishments
-5,Micro Empresário Individual (MEI),G47,Comércio Varejista,2501083.0
-4,Microempresa (ME),G47,Comércio Varejista,2083685.0
-5,Micro Empresário Individual (MEI),S96,Outras Atividades De Serviços Pessoais,1241569.0
-5,Micro Empresário Individual (MEI),H49,Transporte Terrestre,1190022.0
-5,Micro Empresário Individual (MEI),I56,Alimentação,1175485.0
-5,Micro Empresário Individual (MEI),F43,Serviços Especializados Para Construção,1164303.0
-5,Micro Empresário Individual (MEI),N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",772487.0
-9,Outros,A01,"Agricultura, Pecuária E Serviços Relacionados",729872.0
-4,Microempresa (ME),Q86,Atividades De Atenção À Saúde Humana,700760.0
-5,Micro Empresário Individual (MEI),P85,Educação,658463.0
-5,Micro Empresário Individual (MEI),M73,Publicidade E Pesquisa De Mercado,652986.0
-4,Microempresa (ME),N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",617807.0
-5,Micro Empresário Individual (MEI),H53,Correio E Outras Atividades De Entrega,603224.0
-5,Micro Empresário Individual (MEI),G45,Comércio E Reparação De Veículos Automotores E Motocicletas,591666.0
-4,Microempresa (ME),I56,Alimentação,536519.0
-4,Microempresa (ME),G45,Comércio E Reparação De Veículos Automotores E Motocicletas,443154.0
-3,Empresa de Pequeno Porte (EPP),G47,Comércio Varejista,393905.0
-4,Microempresa (ME),G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",378658.0
-4,Microempresa (ME),F43,Serviços Especializados Para Construção,367799.0
-4,Microempresa (ME),H49,Transporte Terrestre,334770.0
-4,Microempresa (ME),P85,Educação,309808.0
-4,Microempresa (ME),M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",279948.0
-9,Outros,K64,Atividades De Serviços Financeiros,278008.0
-4,Microempresa (ME),M73,Publicidade E Pesquisa De Mercado,277295.0
-5,Micro Empresário Individual (MEI),T97,Serviços Domésticos,268928.0
-5,Micro Empresário Individual (MEI),C10,Fabricação De Produtos Alimentícios,268859.0
-4,Microempresa (ME),S96,Outras Atividades De Serviços Pessoais,256260.0
-5,Micro Empresário Individual (MEI),S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,253747.0
-5,Micro Empresário Individual (MEI),C14,Confecção De Artigos Do Vestuário E Acessórios,239950.0
-4,Microempresa (ME),J62,Atividades Dos Serviços De Tecnologia Da Informação,230543.0
-9,Outros,G47,Comércio Varejista,201492.0
-4,Microempresa (ME),M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",192572.0
-4,Microempresa (ME),L68,Atividades Imobiliárias,184355.0
-5,Micro Empresário Individual (MEI),C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",174090.0
-9,Outros,F41,Construção De Edifícios,167271.0
-5,Micro Empresário Individual (MEI),Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",167075.0
-5,Micro Empresário Individual (MEI),C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",156770.0
-4,Microempresa (ME),F41,Construção De Edifícios,143158.0
-5,Micro Empresário Individual (MEI),J58,Edição E Edição Integrada À Impressão,142069.0
-4,Microempresa (ME),M74,"Outras Atividades Profissionais, Científicas E Técnicas",141003.0
-9,Outros,L68,Atividades Imobiliárias,121152.0
-4,Microempresa (ME),M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,120470.0
-9,Outros,G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",116303.0
-3,Empresa de Pequeno Porte (EPP),G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",116098.0
-5,Micro Empresário Individual (MEI),J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",113753.0
-3,Empresa de Pequeno Porte (EPP),Q86,Atividades De Atenção À Saúde Humana,113657.0
-5,Micro Empresário Individual (MEI),R90,"Atividades Artísticas, Criativas E De Espetáculos",113457.0
-5,Micro Empresário Individual (MEI),C32,Fabricação De Produtos Diversos,112306.0
-5,Micro Empresário Individual (MEI),M74,"Outras Atividades Profissionais, Científicas E Técnicas",110889.0
-4,Microempresa (ME),R93,Atividades Esportivas E De Recreação E Lazer,101130.0
-4,Microempresa (ME),C10,Fabricação De Produtos Alimentícios,100649.0
-4,Microempresa (ME),C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",98774.0
-5,Micro Empresário Individual (MEI),N81,Serviços Para Edifícios E Atividades Paisagísticas,96688.0
-4,Microempresa (ME),N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,95160.0
-4,Microempresa (ME),S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,92920.0
-9,Outros,Q86,Atividades De Atenção À Saúde Humana,92385.0
-3,Empresa de Pequeno Porte (EPP),N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",88938.0
-5,Micro Empresário Individual (MEI),C31,Fabricação De Móveis,87388.0
-4,Microempresa (ME),C14,Confecção De Artigos Do Vestuário E Acessórios,85103.0
-4,Microempresa (ME),C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",83406.0
-4,Microempresa (ME),K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",82953.0
-5,Micro Empresário Individual (MEI),H52,Armazenamento E Atividades Auxiliares Dos Transportes,76464.0
-4,Microempresa (ME),H52,Armazenamento E Atividades Auxiliares Dos Transportes,75421.0
-5,Micro Empresário Individual (MEI),N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,74438.0
-5,Micro Empresário Individual (MEI),A01,"Agricultura, Pecuária E Serviços Relacionados",73371.0
-5,Micro Empresário Individual (MEI),N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",72187.0
-5,Micro Empresário Individual (MEI),C13,Fabricação De Produtos Têxteis,68916.0
-3,Empresa de Pequeno Porte (EPP),G45,Comércio E Reparação De Veículos Automotores E Motocicletas,68133.0
-3,Empresa de Pequeno Porte (EPP),I56,Alimentação,65366.0
-3,Empresa de Pequeno Porte (EPP),F41,Construção De Edifícios,64566.0
-4,Microempresa (ME),H53,Correio E Outras Atividades De Entrega,63879.0
-4,Microempresa (ME),N81,Serviços Para Edifícios E Atividades Paisagísticas,57031.0
-4,Microempresa (ME),A01,"Agricultura, Pecuária E Serviços Relacionados",56264.0
-3,Empresa de Pequeno Porte (EPP),H49,Transporte Terrestre,55758.0
-4,Microempresa (ME),J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",54950.0
-4,Microempresa (ME),J63,Atividades De Prestação De Serviços De Informação,53455.0
-5,Micro Empresário Individual (MEI),C18,Impressão E Reprodução De Gravações,50615.0
-3,Empresa de Pequeno Porte (EPP),L68,Atividades Imobiliárias,50479.0
-9,Outros,H49,Transporte Terrestre,48946.0
-4,Microempresa (ME),H55,Alojamento,47887.0
-4,Microempresa (ME),R90,"Atividades Artísticas, Criativas E De Espetáculos",46647.0
-4,Microempresa (ME),N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",45363.0
-4,Microempresa (ME),C31,Fabricação De Móveis,44374.0
-4,Microempresa (ME),M75,Atividades Veterinárias,41822.0
-9,Outros,N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",39448.0
-3,Empresa de Pequeno Porte (EPP),F43,Serviços Especializados Para Construção,39245.0
-5,Micro Empresário Individual (MEI),C16,Fabricação De Produtos De Madeira,38554.0
-9,Outros,G45,Comércio E Reparação De Veículos Automotores E Motocicletas,38021.0
-4,Microempresa (ME),J58,Edição E Edição Integrada À Impressão,37265.0
-3,Empresa de Pequeno Porte (EPP),P85,Educação,37142.0
-4,Microempresa (ME),C23,Fabricação De Produtos De Minerais Não Metálicos,36851.0
-4,Microempresa (ME),K64,Atividades De Serviços Financeiros,36488.0
-4,Microempresa (ME),C32,Fabricação De Produtos Diversos,35920.0
-5,Micro Empresário Individual (MEI),C23,Fabricação De Produtos De Minerais Não Metálicos,33493.0
-3,Empresa de Pequeno Porte (EPP),M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",32903.0
-4,Microempresa (ME),C18,Impressão E Reprodução De Gravações,32459.0
-3,Empresa de Pequeno Porte (EPP),J62,Atividades Dos Serviços De Tecnologia Da Informação,31501.0
-4,Microempresa (ME),J61,Telecomunicações,31379.0
-5,Micro Empresário Individual (MEI),E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",30877.0
-9,Outros,I56,Alimentação,30147.0
-5,Micro Empresário Individual (MEI),H55,Alojamento,29746.0
-3,Empresa de Pequeno Porte (EPP),M73,Publicidade E Pesquisa De Mercado,28810.0
-9,Outros,M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",28557.0
-4,Microempresa (ME),Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",27005.0
-3,Empresa de Pequeno Porte (EPP),M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,26017.0
-9,Outros,M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,25804.0
-5,Micro Empresário Individual (MEI),C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",25682.0
-5,Micro Empresário Individual (MEI),J61,Telecomunicações,25495.0
-9,Outros,N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,25147.0
-4,Microempresa (ME),F42,Obras De Infraestrutura,25073.0
-3,Empresa de Pequeno Porte (EPP),K64,Atividades De Serviços Financeiros,23855.0
-3,Empresa de Pequeno Porte (EPP),N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,23277.0
-3,Empresa de Pequeno Porte (EPP),M74,"Outras Atividades Profissionais, Científicas E Técnicas",23084.0
-9,Outros,M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",22013.0
-9,Outros,D35,"Eletricidade, Gás E Outras Utilidades",21402.0
-9,Outros,J62,Atividades Dos Serviços De Tecnologia Da Informação,21331.0
-9,Outros,A02,Produção Florestal,21300.0
-5,Micro Empresário Individual (MEI),C17,"Fabricação De Celulose, Papel E Produtos De Papel",21231.0
-3,Empresa de Pequeno Porte (EPP),M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",21131.0
-9,Outros,H52,Armazenamento E Atividades Auxiliares Dos Transportes,20258.0
-4,Microempresa (ME),C16,Fabricação De Produtos De Madeira,19723.0
-4,Microempresa (ME),N80,"Atividades De Vigilância, Segurança E Investigação",18837.0
-4,Microempresa (ME),C13,Fabricação De Produtos Têxteis,18458.0
-3,Empresa de Pequeno Porte (EPP),A01,"Agricultura, Pecuária E Serviços Relacionados",18203.0
-5,Micro Empresário Individual (MEI),R93,Atividades Esportivas E De Recreação E Lazer,17247.0
-3,Empresa de Pequeno Porte (EPP),C10,Fabricação De Produtos Alimentícios,17178.0
-9,Outros,F42,Obras De Infraestrutura,16846.0
-4,Microempresa (ME),E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",16657.0
-3,Empresa de Pequeno Porte (EPP),S96,Outras Atividades De Serviços Pessoais,16381.0
-9,Outros,K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",16279.0
-9,Outros,C10,Fabricação De Produtos Alimentícios,16228.0
-9,Outros,M74,"Outras Atividades Profissionais, Científicas E Técnicas",16050.0
-3,Empresa de Pequeno Porte (EPP),K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",15501.0
-3,Empresa de Pequeno Porte (EPP),C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",15384.0
-3,Empresa de Pequeno Porte (EPP),C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",14725.0
-3,Empresa de Pequeno Porte (EPP),H52,Armazenamento E Atividades Auxiliares Dos Transportes,14631.0
-3,Empresa de Pequeno Porte (EPP),C14,Confecção De Artigos Do Vestuário E Acessórios,14426.0
-4,Microempresa (ME),C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",14041.0
-9,Outros,P85,Educação,13811.0
-4,Microempresa (ME),C22,Fabricação De Produtos De Borracha E De Material Plástico,13221.0
-4,Microempresa (ME),T97,Serviços Domésticos,13070.0
-9,Outros,F43,Serviços Especializados Para Construção,11844.0
-4,Microempresa (ME),B08,Extração De Minerais Não Metálicos,11708.0
-5,Micro Empresário Individual (MEI),C22,Fabricação De Produtos De Borracha E De Material Plástico,11367.0
-4,Microempresa (ME),C28,Fabricação De Máquinas E Equipamentos,11090.0
-3,Empresa de Pequeno Porte (EPP),R93,Atividades Esportivas E De Recreação E Lazer,10983.0
-9,Outros,A03,Pesca E Aqüicultura,10874.0
-3,Empresa de Pequeno Porte (EPP),N81,Serviços Para Edifícios E Atividades Paisagísticas,9796.0
-4,Microempresa (ME),A02,Produção Florestal,9303.0
-9,Outros,J61,Telecomunicações,9246.0
-3,Empresa de Pequeno Porte (EPP),C23,Fabricação De Produtos De Minerais Não Metálicos,9221.0
-5,Micro Empresário Individual (MEI),J63,Atividades De Prestação De Serviços De Informação,9027.0
-5,Micro Empresário Individual (MEI),H50,Transporte Aquaviário,8849.0
-4,Microempresa (ME),N78,"Seleção, Agenciamento E Locação De Mão De Obra",8686.0
-3,Empresa de Pequeno Porte (EPP),H55,Alojamento,8381.0
-3,Empresa de Pequeno Porte (EPP),J63,Atividades De Prestação De Serviços De Informação,8134.0
-5,Micro Empresário Individual (MEI),N80,"Atividades De Vigilância, Segurança E Investigação",8025.0
-3,Empresa de Pequeno Porte (EPP),F42,Obras De Infraestrutura,8000.0
-4,Microempresa (ME),C20,Fabricação De Produtos Químicos,7957.0
-9,Outros,M73,Publicidade E Pesquisa De Mercado,7942.0
-4,Microempresa (ME),C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",7658.0
-3,Empresa de Pequeno Porte (EPP),C22,Fabricação De Produtos De Borracha E De Material Plástico,6783.0
-3,Empresa de Pequeno Porte (EPP),C28,Fabricação De Máquinas E Equipamentos,6576.0
-9,Outros,J63,Atividades De Prestação De Serviços De Informação,6531.0
-3,Empresa de Pequeno Porte (EPP),N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",6385.0
-3,Empresa de Pequeno Porte (EPP),C31,Fabricação De Móveis,6241.0
-4,Microempresa (ME),X99,Atividade não Informada,6161.0
-4,Microempresa (ME),C11,Fabricação De Bebidas,6128.0
-9,Outros,C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",6098.0
-3,Empresa de Pequeno Porte (EPP),J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",6089.0
-9,Outros,C20,Fabricação De Produtos Químicos,6027.0
-9,Outros,R93,Atividades Esportivas E De Recreação E Lazer,6017.0
-4,Microempresa (ME),C17,"Fabricação De Celulose, Papel E Produtos De Papel",5940.0
-3,Empresa de Pequeno Porte (EPP),S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,5921.0
-3,Empresa de Pequeno Porte (EPP),J61,Telecomunicações,5848.0
-9,Outros,C28,Fabricação De Máquinas E Equipamentos,5701.0
-9,Outros,C22,Fabricação De Produtos De Borracha E De Material Plástico,5689.0
-9,Outros,B08,Extração De Minerais Não Metálicos,5405.0
-9,Outros,H55,Alojamento,5330.0
-9,Outros,S96,Outras Atividades De Serviços Pessoais,5326.0
-3,Empresa de Pequeno Porte (EPP),C32,Fabricação De Produtos Diversos,5275.0
-3,Empresa de Pequeno Porte (EPP),C16,Fabricação De Produtos De Madeira,5260.0
-9,Outros,C23,Fabricação De Produtos De Minerais Não Metálicos,5243.0
-3,Empresa de Pequeno Porte (EPP),R90,"Atividades Artísticas, Criativas E De Espetáculos",5120.0
-3,Empresa de Pequeno Porte (EPP),C18,Impressão E Reprodução De Gravações,5062.0
-4,Microempresa (ME),J60,Atividades De Rádio E De Televisão,4988.0
-4,Microempresa (ME),M72,Pesquisa E Desenvolvimento Científico,4850.0
-9,Outros,E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",4412.0
-9,Outros,E36,"Captação, Tratamento E Distribuição De Água",4288.0
-9,Outros,C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",3993.0
-3,Empresa de Pequeno Porte (EPP),C20,Fabricação De Produtos Químicos,3961.0
-9,Outros,C14,Confecção De Artigos Do Vestuário E Acessórios,3955.0
-3,Empresa de Pequeno Porte (EPP),N80,"Atividades De Vigilância, Segurança E Investigação",3798.0
-5,Micro Empresário Individual (MEI),C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",3685.0
-3,Empresa de Pequeno Porte (EPP),B08,Extração De Minerais Não Metálicos,3651.0
-4,Microempresa (ME),C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",3618.0
-9,Outros,N81,Serviços Para Edifícios E Atividades Paisagísticas,3565.0
-3,Empresa de Pequeno Porte (EPP),C13,Fabricação De Produtos Têxteis,3551.0
-3,Empresa de Pequeno Porte (EPP),M75,Atividades Veterinárias,3521.0
-9,Outros,N78,"Seleção, Agenciamento E Locação De Mão De Obra",3491.0
-4,Microempresa (ME),H50,Transporte Aquaviário,3477.0
-3,Empresa de Pequeno Porte (EPP),J58,Edição E Edição Integrada À Impressão,3459.0
-9,Outros,K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",3448.0
-3,Empresa de Pequeno Porte (EPP),E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",3412.0
-4,Microempresa (ME),A03,Pesca E Aqüicultura,2949.0
-3,Empresa de Pequeno Porte (EPP),N78,"Seleção, Agenciamento E Locação De Mão De Obra",2840.0
-9,Outros,C13,Fabricação De Produtos Têxteis,2830.0
-9,Outros,N80,"Atividades De Vigilância, Segurança E Investigação",2821.0
-3,Empresa de Pequeno Porte (EPP),H53,Correio E Outras Atividades De Entrega,2767.0
-3,Empresa de Pequeno Porte (EPP),C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",2701.0
-9,Outros,N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",2699.0
-3,Empresa de Pequeno Porte (EPP),C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",2619.0
-3,Empresa de Pequeno Porte (EPP),A02,Produção Florestal,2610.0
-9,Outros,C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",2582.0
-4,Microempresa (ME),E37,Esgoto E Atividades Relacionadas,2519.0
-9,Outros,C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",2479.0
-4,Microempresa (ME),C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",2379.0
-3,Empresa de Pequeno Porte (EPP),C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",2342.0
-9,Outros,J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",2320.0
-9,Outros,J58,Edição E Edição Integrada À Impressão,2296.0
-9,Outros,C16,Fabricação De Produtos De Madeira,2282.0
-9,Outros,B07,Extração De Minerais Metálicos,2169.0
-3,Empresa de Pequeno Porte (EPP),Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",2145.0
-5,Micro Empresário Individual (MEI),E37,Esgoto E Atividades Relacionadas,2116.0
-3,Empresa de Pequeno Porte (EPP),C17,"Fabricação De Celulose, Papel E Produtos De Papel",2040.0
-9,Outros,C32,Fabricação De Produtos Diversos,2017.0
-9,Outros,C31,Fabricação De Móveis,2009.0
-4,Microempresa (ME),E36,"Captação, Tratamento E Distribuição De Água",1987.0
-9,Outros,R90,"Atividades Artísticas, Criativas E De Espetáculos",1858.0
-9,Outros,C24,Metalurgia,1840.0
-5,Micro Empresário Individual (MEI),E36,"Captação, Tratamento E Distribuição De Água",1834.0
-9,Outros,C17,"Fabricação De Celulose, Papel E Produtos De Papel",1821.0
-9,Outros,C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",1797.0
-4,Microempresa (ME),C24,Metalurgia,1786.0
-4,Microempresa (ME),Q88,Serviços De Assistência Social Sem Alojamento,1786.0
-3,Empresa de Pequeno Porte (EPP),C11,Fabricação De Bebidas,1723.0
-9,Outros,C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",1641.0
-9,Outros,J60,Atividades De Rádio E De Televisão,1597.0
-9,Outros,C11,Fabricação De Bebidas,1585.0
-4,Microempresa (ME),C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",1494.0
-5,Micro Empresário Individual (MEI),A03,Pesca E Aqüicultura,1494.0
-3,Empresa de Pequeno Porte (EPP),C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",1481.0
-9,Outros,H51,Transporte Aéreo,1466.0
-9,Outros,S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,1454.0
-9,Outros,X99,Atividade não Informada,1386.0
-3,Empresa de Pequeno Porte (EPP),J60,Atividades De Rádio E De Televisão,1347.0
-9,Outros,C18,Impressão E Reprodução De Gravações,1325.0
-9,Outros,M72,Pesquisa E Desenvolvimento Científico,1301.0
-9,Outros,H50,Transporte Aquaviário,1280.0
-4,Microempresa (ME),B09,Atividades De Apoio À Extração De Minerais,1045.0
-3,Empresa de Pequeno Porte (EPP),C24,Metalurgia,1043.0
-4,Microempresa (ME),D35,"Eletricidade, Gás E Outras Utilidades",1006.0
-3,Empresa de Pequeno Porte (EPP),H50,Transporte Aquaviário,951.0
-4,Microempresa (ME),B07,Extração De Minerais Metálicos,935.0
-9,Outros,C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",934.0
-9,Outros,B09,Atividades De Apoio À Extração De Minerais,920.0
-4,Microempresa (ME),K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",906.0
-9,Outros,Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",889.0
-9,Outros,B06,Extração De Petróleo E Gás Natural,855.0
-3,Empresa de Pequeno Porte (EPP),M72,Pesquisa E Desenvolvimento Científico,854.0
-4,Microempresa (ME),R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,771.0
-9,Outros,C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",698.0
-3,Empresa de Pequeno Porte (EPP),C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",691.0
-9,Outros,C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,678.0
-9,Outros,M75,Atividades Veterinárias,671.0
-5,Micro Empresário Individual (MEI),C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",656.0
-3,Empresa de Pequeno Porte (EPP),D35,"Eletricidade, Gás E Outras Utilidades",582.0
-3,Empresa de Pequeno Porte (EPP),A03,Pesca E Aqüicultura,538.0
-9,Outros,E37,Esgoto E Atividades Relacionadas,536.0
-9,Outros,H53,Correio E Outras Atividades De Entrega,535.0
-4,Microempresa (ME),R92,Atividades De Exploração De Jogos De Azar E Apostas,440.0
-3,Empresa de Pequeno Porte (EPP),E37,Esgoto E Atividades Relacionadas,438.0
-4,Microempresa (ME),H51,Transporte Aéreo,430.0
-3,Empresa de Pequeno Porte (EPP),E36,"Captação, Tratamento E Distribuição De Água",412.0
-3,Empresa de Pequeno Porte (EPP),B07,Extração De Minerais Metálicos,405.0
+5,Micro Empresário Individual (MEI),G47,Comércio Varejista,2531208.0
+4,Microempresa (ME),G47,Comércio Varejista,2007463.0
+5,Micro Empresário Individual (MEI),S96,Outras Atividades De Serviços Pessoais,1239704.0
+5,Micro Empresário Individual (MEI),I56,Alimentação,1192976.0
+5,Micro Empresário Individual (MEI),H49,Transporte Terrestre,1191259.0
+5,Micro Empresário Individual (MEI),F43,Serviços Especializados Para Construção,1184074.0
+5,Micro Empresário Individual (MEI),N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",784633.0
+4,Microempresa (ME),Q86,Atividades De Atenção À Saúde Humana,698633.0
+5,Micro Empresário Individual (MEI),M73,Publicidade E Pesquisa De Mercado,662883.0
+5,Micro Empresário Individual (MEI),P85,Educação,661977.0
+9,Outros,A01,"Agricultura, Pecuária E Serviços Relacionados",641854.0
+5,Micro Empresário Individual (MEI),H53,Correio E Outras Atividades De Entrega,611440.0
+4,Microempresa (ME),N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",603983.0
+5,Micro Empresário Individual (MEI),G45,Comércio E Reparação De Veículos Automotores E Motocicletas,603193.0
+4,Microempresa (ME),I56,Alimentação,506104.0
+3,Empresa de Pequeno Porte (EPP),G47,Comércio Varejista,457147.0
+4,Microempresa (ME),G45,Comércio E Reparação De Veículos Automotores E Motocicletas,425734.0
+4,Microempresa (ME),G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",380661.0
+4,Microempresa (ME),F43,Serviços Especializados Para Construção,344271.0
+4,Microempresa (ME),H49,Transporte Terrestre,330948.0
+4,Microempresa (ME),P85,Educação,303224.0
+5,Micro Empresário Individual (MEI),C10,Fabricação De Produtos Alimentícios,271477.0
+5,Micro Empresário Individual (MEI),T97,Serviços Domésticos,268193.0
+4,Microempresa (ME),M73,Publicidade E Pesquisa De Mercado,267397.0
+4,Microempresa (ME),M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",260677.0
+5,Micro Empresário Individual (MEI),S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,253824.0
+4,Microempresa (ME),S96,Outras Atividades De Serviços Pessoais,249365.0
+5,Micro Empresário Individual (MEI),C14,Confecção De Artigos Do Vestuário E Acessórios,240839.0
+9,Outros,K64,Atividades De Serviços Financeiros,228750.0
+4,Microempresa (ME),J62,Atividades Dos Serviços De Tecnologia Da Informação,225747.0
+4,Microempresa (ME),M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",191154.0
+4,Microempresa (ME),L68,Atividades Imobiliárias,186213.0
+5,Micro Empresário Individual (MEI),C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",178452.0
+5,Micro Empresário Individual (MEI),Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",166114.0
+5,Micro Empresário Individual (MEI),C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",161552.0
+4,Microempresa (ME),F41,Construção De Edifícios,148965.0
+5,Micro Empresário Individual (MEI),J58,Edição E Edição Integrada À Impressão,141036.0
+4,Microempresa (ME),M74,"Outras Atividades Profissionais, Científicas E Técnicas",138828.0
+9,Outros,F41,Construção De Edifícios,130036.0
+3,Empresa de Pequeno Porte (EPP),G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",129764.0
+3,Empresa de Pequeno Porte (EPP),Q86,Atividades De Atenção À Saúde Humana,125048.0
+4,Microempresa (ME),M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,120237.0
+4,Microempresa (ME),A01,"Agricultura, Pecuária E Serviços Relacionados",117259.0
+5,Micro Empresário Individual (MEI),J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",116107.0
+5,Micro Empresário Individual (MEI),R90,"Atividades Artísticas, Criativas E De Espetáculos",115210.0
+5,Micro Empresário Individual (MEI),M74,"Outras Atividades Profissionais, Científicas E Técnicas",114094.0
+9,Outros,G47,Comércio Varejista,113983.0
+5,Micro Empresário Individual (MEI),C32,Fabricação De Produtos Diversos,112806.0
+4,Microempresa (ME),C10,Fabricação De Produtos Alimentícios,99082.0
+5,Micro Empresário Individual (MEI),N81,Serviços Para Edifícios E Atividades Paisagísticas,98765.0
+4,Microempresa (ME),R93,Atividades Esportivas E De Recreação E Lazer,97406.0
+3,Empresa de Pequeno Porte (EPP),N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",95438.0
+4,Microempresa (ME),N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,94182.0
+4,Microempresa (ME),C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",94024.0
+4,Microempresa (ME),S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,90431.0
+5,Micro Empresário Individual (MEI),C31,Fabricação De Móveis,89452.0
+9,Outros,L68,Atividades Imobiliárias,89210.0
+4,Microempresa (ME),C14,Confecção De Artigos Do Vestuário E Acessórios,81904.0
+4,Microempresa (ME),K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",81636.0
+5,Micro Empresário Individual (MEI),H52,Armazenamento E Atividades Auxiliares Dos Transportes,81234.0
+5,Micro Empresário Individual (MEI),A01,"Agricultura, Pecuária E Serviços Relacionados",80029.0
+4,Microempresa (ME),C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",78879.0
+3,Empresa de Pequeno Porte (EPP),G45,Comércio E Reparação De Veículos Automotores E Motocicletas,78481.0
+3,Empresa de Pequeno Porte (EPP),F41,Construção De Edifícios,78251.0
+5,Micro Empresário Individual (MEI),N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,76837.0
+3,Empresa de Pequeno Porte (EPP),I56,Alimentação,74569.0
+5,Micro Empresário Individual (MEI),N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",73371.0
+4,Microempresa (ME),H52,Armazenamento E Atividades Auxiliares Dos Transportes,70723.0
+9,Outros,G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",70029.0
+5,Micro Empresário Individual (MEI),C13,Fabricação De Produtos Têxteis,68689.0
+9,Outros,Q86,Atividades De Atenção À Saúde Humana,67893.0
+3,Empresa de Pequeno Porte (EPP),L68,Atividades Imobiliárias,67030.0
+3,Empresa de Pequeno Porte (EPP),H49,Transporte Terrestre,60826.0
+4,Microempresa (ME),H53,Correio E Outras Atividades De Entrega,59902.0
+4,Microempresa (ME),N81,Serviços Para Edifícios E Atividades Paisagísticas,54970.0
+4,Microempresa (ME),J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",52897.0
+4,Microempresa (ME),J63,Atividades De Prestação De Serviços De Informação,52162.0
+5,Micro Empresário Individual (MEI),C18,Impressão E Reprodução De Gravações,51627.0
+3,Empresa de Pequeno Porte (EPP),K64,Atividades De Serviços Financeiros,49020.0
+4,Microempresa (ME),H55,Alojamento,46889.0
+4,Microempresa (ME),K64,Atividades De Serviços Financeiros,46075.0
+4,Microempresa (ME),R90,"Atividades Artísticas, Criativas E De Espetáculos",44671.0
+4,Microempresa (ME),N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",44116.0
+4,Microempresa (ME),C31,Fabricação De Móveis,41883.0
+4,Microempresa (ME),M75,Atividades Veterinárias,40629.0
+3,Empresa de Pequeno Porte (EPP),P85,Educação,40559.0
+3,Empresa de Pequeno Porte (EPP),M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",39736.0
+3,Empresa de Pequeno Porte (EPP),F43,Serviços Especializados Para Construção,39528.0
+5,Micro Empresário Individual (MEI),C16,Fabricação De Produtos De Madeira,38749.0
+4,Microempresa (ME),J58,Edição E Edição Integrada À Impressão,37242.0
+4,Microempresa (ME),C23,Fabricação De Produtos De Minerais Não Metálicos,35435.0
+4,Microempresa (ME),C32,Fabricação De Produtos Diversos,35339.0
+3,Empresa de Pequeno Porte (EPP),J62,Atividades Dos Serviços De Tecnologia Da Informação,34694.0
+5,Micro Empresário Individual (MEI),C23,Fabricação De Produtos De Minerais Não Metálicos,34469.0
+3,Empresa de Pequeno Porte (EPP),M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",34294.0
+9,Outros,H49,Transporte Terrestre,32364.0
+5,Micro Empresário Individual (MEI),E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",31590.0
+4,Microempresa (ME),J61,Telecomunicações,31492.0
+4,Microempresa (ME),C18,Impressão E Reprodução De Gravações,31179.0
+2,Média Empresa,G47,Comércio Varejista,30300.0
+5,Micro Empresário Individual (MEI),H55,Alojamento,30275.0
+3,Empresa de Pequeno Porte (EPP),M73,Publicidade E Pesquisa De Mercado,29572.0
+3,Empresa de Pequeno Porte (EPP),M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,29334.0
+9,Outros,N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",26950.0
+5,Micro Empresário Individual (MEI),J61,Telecomunicações,26395.0
+5,Micro Empresário Individual (MEI),C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",26244.0
+3,Empresa de Pequeno Porte (EPP),A01,"Agricultura, Pecuária E Serviços Relacionados",26239.0
+4,Microempresa (ME),Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",26038.0
+3,Empresa de Pequeno Porte (EPP),N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,25847.0
+4,Microempresa (ME),F42,Obras De Infraestrutura,25513.0
+3,Empresa de Pequeno Porte (EPP),M74,"Outras Atividades Profissionais, Científicas E Técnicas",24743.0
+9,Outros,G45,Comércio E Reparação De Veículos Automotores E Motocicletas,21979.0
+5,Micro Empresário Individual (MEI),C17,"Fabricação De Celulose, Papel E Produtos De Papel",21416.0
+9,Outros,I56,Alimentação,20883.0
+3,Empresa de Pequeno Porte (EPP),C10,Fabricação De Produtos Alimentícios,20253.0
+5,Micro Empresário Individual (MEI),R93,Atividades Esportivas E De Recreação E Lazer,20000.0
+4,Microempresa (ME),C16,Fabricação De Produtos De Madeira,19194.0
+9,Outros,N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,18813.0
+3,Empresa de Pequeno Porte (EPP),S96,Outras Atividades De Serviços Pessoais,18723.0
+3,Empresa de Pequeno Porte (EPP),K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",18614.0
+4,Microempresa (ME),C13,Fabricação De Produtos Têxteis,18611.0
+9,Outros,M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,18405.0
+4,Microempresa (ME),N80,"Atividades De Vigilância, Segurança E Investigação",18220.0
+9,Outros,M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",17800.0
+9,Outros,A02,Produção Florestal,17379.0
+9,Outros,D35,"Eletricidade, Gás E Outras Utilidades",16743.0
+3,Empresa de Pequeno Porte (EPP),H52,Armazenamento E Atividades Auxiliares Dos Transportes,16701.0
+4,Microempresa (ME),E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",16543.0
+3,Empresa de Pequeno Porte (EPP),C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",16497.0
+3,Empresa de Pequeno Porte (EPP),C14,Confecção De Artigos Do Vestuário E Acessórios,15709.0
+9,Outros,H52,Armazenamento E Atividades Auxiliares Dos Transportes,15244.0
+3,Empresa de Pequeno Porte (EPP),C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",14799.0
+9,Outros,M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",14602.0
+2,Média Empresa,G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",13959.0
+4,Microempresa (ME),T97,Serviços Domésticos,13542.0
+4,Microempresa (ME),C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",13525.0
+4,Microempresa (ME),C22,Fabricação De Produtos De Borracha E De Material Plástico,13211.0
+5,Micro Empresário Individual (MEI),C22,Fabricação De Produtos De Borracha E De Material Plástico,12973.0
+9,Outros,J62,Atividades Dos Serviços De Tecnologia Da Informação,12899.0
+9,Outros,F42,Obras De Infraestrutura,12475.0
+3,Empresa de Pequeno Porte (EPP),R93,Atividades Esportivas E De Recreação E Lazer,12466.0
+4,Microempresa (ME),B08,Extração De Minerais Não Metálicos,11835.0
+9,Outros,M74,"Outras Atividades Profissionais, Científicas E Técnicas",11572.0
+4,Microempresa (ME),C28,Fabricação De Máquinas E Equipamentos,11404.0
+2,Média Empresa,Q86,Atividades De Atenção À Saúde Humana,11025.0
+4,Microempresa (ME),A02,Produção Florestal,10687.0
+9,Outros,K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",10666.0
+3,Empresa de Pequeno Porte (EPP),C23,Fabricação De Produtos De Minerais Não Metálicos,10642.0
+1,Grande Empresa,G47,Comércio Varejista,10381.0
+5,Micro Empresário Individual (MEI),J63,Atividades De Prestação De Serviços De Informação,10332.0
+3,Empresa de Pequeno Porte (EPP),H55,Alojamento,10176.0
+2,Média Empresa,N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",10101.0
+3,Empresa de Pequeno Porte (EPP),N81,Serviços Para Edifícios E Atividades Paisagísticas,9939.0
+9,Outros,A03,Pesca E Aqüicultura,9780.0
+2,Média Empresa,K64,Atividades De Serviços Financeiros,9302.0
+2,Média Empresa,F41,Construção De Edifícios,9180.0
+3,Empresa de Pequeno Porte (EPP),F42,Obras De Infraestrutura,9001.0
+5,Micro Empresário Individual (MEI),H50,Transporte Aquaviário,8934.0
+4,Microempresa (ME),N78,"Seleção, Agenciamento E Locação De Mão De Obra",8906.0
+3,Empresa de Pequeno Porte (EPP),J63,Atividades De Prestação De Serviços De Informação,8711.0
+5,Micro Empresário Individual (MEI),N80,"Atividades De Vigilância, Segurança E Investigação",8633.0
+9,Outros,P85,Educação,8466.0
+4,Microempresa (ME),C20,Fabricação De Produtos Químicos,8415.0
+2,Média Empresa,J62,Atividades Dos Serviços De Tecnologia Da Informação,8305.0
+5,Micro Empresário Individual (MEI),G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",8070.0
+9,Outros,C10,Fabricação De Produtos Alimentícios,7761.0
+3,Empresa de Pequeno Porte (EPP),C22,Fabricação De Produtos De Borracha E De Material Plástico,7713.0
+3,Empresa de Pequeno Porte (EPP),C28,Fabricação De Máquinas E Equipamentos,7652.0
+4,Microempresa (ME),C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",7552.0
+2,Média Empresa,L68,Atividades Imobiliárias,7241.0
+9,Outros,F43,Serviços Especializados Para Construção,7177.0
+3,Empresa de Pequeno Porte (EPP),S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,6774.0
+3,Empresa de Pequeno Porte (EPP),N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",6751.0
+3,Empresa de Pequeno Porte (EPP),C31,Fabricação De Móveis,6673.0
+3,Empresa de Pequeno Porte (EPP),J61,Telecomunicações,6655.0
+5,Micro Empresário Individual (MEI),Q86,Atividades De Atenção À Saúde Humana,6414.0
+3,Empresa de Pequeno Porte (EPP),J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",6410.0
+4,Microempresa (ME),C11,Fabricação De Bebidas,6301.0
+4,Microempresa (ME),C17,"Fabricação De Celulose, Papel E Produtos De Papel",6221.0
+9,Outros,J61,Telecomunicações,6149.0
+4,Microempresa (ME),X99,Atividade não Informada,5927.0
+3,Empresa de Pequeno Porte (EPP),C16,Fabricação De Produtos De Madeira,5640.0
+3,Empresa de Pequeno Porte (EPP),C32,Fabricação De Produtos Diversos,5629.0
+2,Média Empresa,H49,Transporte Terrestre,5617.0
+5,Micro Empresário Individual (MEI),M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",5588.0
+3,Empresa de Pequeno Porte (EPP),C18,Impressão E Reprodução De Gravações,5395.0
+1,Grande Empresa,G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",5287.0
+3,Empresa de Pequeno Porte (EPP),R90,"Atividades Artísticas, Criativas E De Espetáculos",5217.0
+2,Média Empresa,M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",5212.0
+9,Outros,M73,Publicidade E Pesquisa De Mercado,5187.0
+2,Média Empresa,G45,Comércio E Reparação De Veículos Automotores E Motocicletas,5090.0
+5,Micro Empresário Individual (MEI),L68,Atividades Imobiliárias,4990.0
+5,Micro Empresário Individual (MEI),F41,Construção De Edifícios,4943.0
+4,Microempresa (ME),J60,Atividades De Rádio E De Televisão,4914.0
+4,Microempresa (ME),M72,Pesquisa E Desenvolvimento Científico,4898.0
+3,Empresa de Pequeno Porte (EPP),C20,Fabricação De Produtos Químicos,4718.0
+9,Outros,J63,Atividades De Prestação De Serviços De Informação,4634.0
+9,Outros,R93,Atividades Esportivas E De Recreação E Lazer,4573.0
+3,Empresa de Pequeno Porte (EPP),B08,Extração De Minerais Não Metálicos,4344.0
+2,Média Empresa,I56,Alimentação,4235.0
+5,Micro Empresário Individual (MEI),J62,Atividades Dos Serviços De Tecnologia Da Informação,4111.0
+3,Empresa de Pequeno Porte (EPP),N80,"Atividades De Vigilância, Segurança E Investigação",4049.0
+5,Micro Empresário Individual (MEI),K64,Atividades De Serviços Financeiros,4008.0
+3,Empresa de Pequeno Porte (EPP),C13,Fabricação De Produtos Têxteis,3972.0
+3,Empresa de Pequeno Porte (EPP),M75,Atividades Veterinárias,3935.0
+5,Micro Empresário Individual (MEI),C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",3893.0
+2,Média Empresa,M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",3833.0
+3,Empresa de Pequeno Porte (EPP),E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",3803.0
+4,Microempresa (ME),C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",3800.0
+3,Empresa de Pequeno Porte (EPP),J58,Edição E Edição Integrada À Impressão,3788.0
+9,Outros,S96,Outras Atividades De Serviços Pessoais,3752.0
+9,Outros,B08,Extração De Minerais Não Metálicos,3708.0
+9,Outros,E36,"Captação, Tratamento E Distribuição De Água",3702.0
+2,Média Empresa,P85,Educação,3698.0
+5,Micro Empresário Individual (MEI),M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",3609.0
+3,Empresa de Pequeno Porte (EPP),A02,Produção Florestal,3582.0
+4,Microempresa (ME),A03,Pesca E Aqüicultura,3526.0
+4,Microempresa (ME),H50,Transporte Aquaviário,3512.0
+2,Média Empresa,M73,Publicidade E Pesquisa De Mercado,3259.0
+3,Empresa de Pequeno Porte (EPP),N78,"Seleção, Agenciamento E Locação De Mão De Obra",3137.0
+3,Empresa de Pequeno Porte (EPP),C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",3093.0
+3,Empresa de Pequeno Porte (EPP),H53,Correio E Outras Atividades De Entrega,3081.0
+9,Outros,C20,Fabricação De Produtos Químicos,3041.0
+3,Empresa de Pequeno Porte (EPP),C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",3004.0
+9,Outros,C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",2790.0
+9,Outros,C23,Fabricação De Produtos De Minerais Não Metálicos,2760.0
+2,Média Empresa,M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,2746.0
+9,Outros,C22,Fabricação De Produtos De Borracha E De Material Plástico,2702.0
+3,Empresa de Pequeno Porte (EPP),D35,"Eletricidade, Gás E Outras Utilidades",2700.0
+2,Média Empresa,A01,"Agricultura, Pecuária E Serviços Relacionados",2675.0
+3,Empresa de Pequeno Porte (EPP),C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",2664.0
+2,Média Empresa,C10,Fabricação De Produtos Alimentícios,2656.0
+9,Outros,H55,Alojamento,2647.0
+1,Grande Empresa,K64,Atividades De Serviços Financeiros,2629.0
+2,Média Empresa,F43,Serviços Especializados Para Construção,2548.0
+5,Micro Empresário Individual (MEI),M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,2539.0
+4,Microempresa (ME),C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",2537.0
+9,Outros,E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",2507.0
+4,Microempresa (ME),E37,Esgoto E Atividades Relacionadas,2411.0
+9,Outros,C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",2378.0
+1,Grande Empresa,G45,Comércio E Reparação De Veículos Automotores E Motocicletas,2323.0
+3,Empresa de Pequeno Porte (EPP),Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",2312.0
+3,Empresa de Pequeno Porte (EPP),C17,"Fabricação De Celulose, Papel E Produtos De Papel",2286.0
+5,Micro Empresário Individual (MEI),E37,Esgoto E Atividades Relacionadas,2267.0
+2,Média Empresa,M74,"Outras Atividades Profissionais, Científicas E Técnicas",2226.0
+9,Outros,N81,Serviços Para Edifícios E Atividades Paisagísticas,2172.0
+9,Outros,K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",2171.0
+9,Outros,N78,"Seleção, Agenciamento E Locação De Mão De Obra",2097.0
+2,Média Empresa,K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",2096.0
+4,Microempresa (ME),E36,"Captação, Tratamento E Distribuição De Água",2095.0
+9,Outros,C28,Fabricação De Máquinas E Equipamentos,2065.0
+5,Micro Empresário Individual (MEI),E36,"Captação, Tratamento E Distribuição De Água",1949.0
+4,Microempresa (ME),C24,Metalurgia,1908.0
+3,Empresa de Pequeno Porte (EPP),C11,Fabricação De Bebidas,1841.0
+4,Microempresa (ME),D35,"Eletricidade, Gás E Outras Utilidades",1807.0
+9,Outros,C14,Confecção De Artigos Do Vestuário E Acessórios,1783.0
+2,Média Empresa,S96,Outras Atividades De Serviços Pessoais,1778.0
+4,Microempresa (ME),Q88,Serviços De Assistência Social Sem Alojamento,1763.0
+3,Empresa de Pequeno Porte (EPP),J60,Atividades De Rádio E De Televisão,1753.0
+2,Média Empresa,N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,1750.0
+3,Empresa de Pequeno Porte (EPP),C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",1719.0
+9,Outros,N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",1688.0
+2,Média Empresa,H52,Armazenamento E Atividades Auxiliares Dos Transportes,1662.0
+5,Micro Empresário Individual (MEI),K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",1610.0
+9,Outros,B07,Extração De Minerais Metálicos,1600.0
+5,Micro Empresário Individual (MEI),A03,Pesca E Aqüicultura,1578.0
+9,Outros,N80,"Atividades De Vigilância, Segurança E Investigação",1577.0
+4,Microempresa (ME),C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",1514.0
+9,Outros,C13,Fabricação De Produtos Têxteis,1505.0
+1,Grande Empresa,H49,Transporte Terrestre,1434.0
+9,Outros,J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",1416.0
+9,Outros,J58,Edição E Edição Integrada À Impressão,1374.0
+2,Média Empresa,C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",1347.0
+2,Média Empresa,C28,Fabricação De Máquinas E Equipamentos,1332.0
+2,Média Empresa,J63,Atividades De Prestação De Serviços De Informação,1287.0
+3,Empresa de Pequeno Porte (EPP),C24,Metalurgia,1280.0
+9,Outros,R90,"Atividades Artísticas, Criativas E De Espetáculos",1278.0
+1,Grande Empresa,C10,Fabricação De Produtos Alimentícios,1276.0
+9,Outros,X99,Atividade não Informada,1260.0
+9,Outros,C16,Fabricação De Produtos De Madeira,1235.0
+9,Outros,C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",1227.0
+4,Microempresa (ME),K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",1180.0
+9,Outros,H51,Transporte Aéreo,1158.0
+9,Outros,C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",1130.0
+4,Microempresa (ME),B07,Extração De Minerais Metálicos,1126.0
+4,Microempresa (ME),B09,Atividades De Apoio À Extração De Minerais,1099.0
+2,Média Empresa,F42,Obras De Infraestrutura,1065.0
+2,Média Empresa,C22,Fabricação De Produtos De Borracha E De Material Plástico,1063.0
+3,Empresa de Pequeno Porte (EPP),M72,Pesquisa E Desenvolvimento Científico,1042.0
+3,Empresa de Pequeno Porte (EPP),H50,Transporte Aquaviário,1038.0
+2,Média Empresa,R93,Atividades Esportivas E De Recreação E Lazer,1018.0
+9,Outros,C24,Metalurgia,979.0
+2,Média Empresa,C14,Confecção De Artigos Do Vestuário E Acessórios,950.0
+1,Grande Empresa,N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",928.0
+2,Média Empresa,C20,Fabricação De Produtos Químicos,883.0
+2,Média Empresa,H55,Alojamento,876.0
+2,Média Empresa,C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",870.0
+9,Outros,S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,870.0
+2,Média Empresa,C23,Fabricação De Produtos De Minerais Não Metálicos,857.0
+9,Outros,C32,Fabricação De Produtos Diversos,854.0
+9,Outros,C17,"Fabricação De Celulose, Papel E Produtos De Papel",851.0
+9,Outros,H50,Transporte Aquaviário,846.0
+9,Outros,M72,Pesquisa E Desenvolvimento Científico,810.0
+9,Outros,C31,Fabricação De Móveis,782.0
+2,Média Empresa,M75,Atividades Veterinárias,780.0
+9,Outros,C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",778.0
+5,Micro Empresário Individual (MEI),C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",776.0
+3,Empresa de Pequeno Porte (EPP),C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",775.0
+4,Microempresa (ME),R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,767.0
+9,Outros,J60,Atividades De Rádio E De Televisão,750.0
+1,Grande Empresa,M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",742.0
+2,Média Empresa,D35,"Eletricidade, Gás E Outras Utilidades",730.0
+9,Outros,B06,Extração De Petróleo E Gás Natural,730.0
+0,Não Aplicável,G47,Comércio Varejista,704.0
+2,Média Empresa,N81,Serviços Para Edifícios E Atividades Paisagísticas,699.0
+9,Outros,C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",697.0
+1,Grande Empresa,I56,Alimentação,696.0
+2,Média Empresa,J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",694.0
+3,Empresa de Pequeno Porte (EPP),E36,"Captação, Tratamento E Distribuição De Água",678.0
+5,Micro Empresário Individual (MEI),F42,Obras De Infraestrutura,669.0
+9,Outros,C11,Fabricação De Bebidas,649.0
+3,Empresa de Pequeno Porte (EPP),A03,Pesca E Aqüicultura,637.0
+3,Empresa de Pequeno Porte (EPP),B07,Extração De Minerais Metálicos,637.0
+9,Outros,B09,Atividades De Apoio À Extração De Minerais,636.0
+1,Grande Empresa,Q86,Atividades De Atenção À Saúde Humana,621.0
+1,Grande Empresa,F41,Construção De Edifícios,615.0
+2,Média Empresa,A02,Produção Florestal,613.0
+9,Outros,C18,Impressão E Reprodução De Gravações,612.0
+3,Empresa de Pequeno Porte (EPP),K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",611.0
+2,Média Empresa,J61,Telecomunicações,586.0
+2,Média Empresa,C31,Fabricação De Móveis,558.0
+2,Média Empresa,C32,Fabricação De Produtos Diversos,550.0
+1,Grande Empresa,A01,"Agricultura, Pecuária E Serviços Relacionados",549.0
+2,Média Empresa,N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",549.0
+9,Outros,Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",542.0
+9,Outros,C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",535.0
+5,Micro Empresário Individual (MEI),M75,Atividades Veterinárias,534.0
+2,Média Empresa,B08,Extração De Minerais Não Metálicos,526.0
+2,Média Empresa,S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,526.0
+2,Média Empresa,C13,Fabricação De Produtos Têxteis,520.0
+0,Não Aplicável,F42,Obras De Infraestrutura,512.0
+2,Média Empresa,J58,Edição E Edição Integrada À Impressão,505.0
+4,Microempresa (ME),H51,Transporte Aéreo,496.0
+5,Micro Empresário Individual (MEI),A02,Produção Florestal,486.0
+1,Grande Empresa,C20,Fabricação De Produtos Químicos,479.0
+2,Média Empresa,C16,Fabricação De Produtos De Madeira,471.0
+2,Média Empresa,E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",470.0
+1,Grande Empresa,H52,Armazenamento E Atividades Auxiliares Dos Transportes,459.0
+2,Média Empresa,C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",458.0
+3,Empresa de Pequeno Porte (EPP),E37,Esgoto E Atividades Relacionadas,453.0
+1,Grande Empresa,D35,"Eletricidade, Gás E Outras Utilidades",448.0
+2,Média Empresa,C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",448.0
+2,Média Empresa,N80,"Atividades De Vigilância, Segurança E Investigação",433.0
+4,Microempresa (ME),R92,Atividades De Exploração De Jogos De Azar E Apostas,433.0
+2,Média Empresa,N78,"Seleção, Agenciamento E Locação De Mão De Obra",429.0
+1,Grande Empresa,L68,Atividades Imobiliárias,424.0
+1,Grande Empresa,C22,Fabricação De Produtos De Borracha E De Material Plástico,412.0
+2,Média Empresa,R90,"Atividades Artísticas, Criativas E De Espetáculos",410.0
+9,Outros,E37,Esgoto E Atividades Relacionadas,410.0
+9,Outros,M75,Atividades Veterinárias,405.0
+3,Empresa de Pequeno Porte (EPP),B09,Atividades De Apoio À Extração De Minerais,404.0
+4,Microempresa (ME),C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,391.0
+0,Não Aplicável,G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",389.0
+0,Não Aplicável,K64,Atividades De Serviços Financeiros,386.0
+1,Grande Empresa,F42,Obras De Infraestrutura,381.0
+2,Média Empresa,C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",381.0
+9,Outros,H53,Correio E Outras Atividades De Entrega,380.0
+9,Outros,C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",371.0
+0,Não Aplicável,M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",368.0
+2,Média Empresa,C18,Impressão E Reprodução De Gravações,367.0
+2,Média Empresa,K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",365.0
+1,Grande Empresa,C28,Fabricação De Máquinas E Equipamentos,360.0
+5,Micro Empresário Individual (MEI),C11,Fabricação De Bebidas,359.0
+2,Média Empresa,C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",353.0
+1,Grande Empresa,C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",340.0
+5,Micro Empresário Individual (MEI),C12,Fabricação De Produtos Do Fumo,340.0
+2,Média Empresa,C17,"Fabricação De Celulose, Papel E Produtos De Papel",339.0
+1,Grande Empresa,J62,Atividades Dos Serviços De Tecnologia Da Informação,334.0
+1,Grande Empresa,P85,Educação,334.0
 4,Microempresa (ME),C12,Fabricação De Produtos Do Fumo,329.0
-5,Micro Empresário Individual (MEI),C12,Fabricação De Produtos Do Fumo,329.0
-3,Empresa de Pequeno Porte (EPP),K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",322.0
-9,Outros,R92,Atividades De Exploração De Jogos De Azar E Apostas,311.0
-4,Microempresa (ME),C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,310.0
-3,Empresa de Pequeno Porte (EPP),B09,Atividades De Apoio À Extração De Minerais,300.0
-5,Micro Empresário Individual (MEI),C11,Fabricação De Bebidas,246.0
-3,Empresa de Pequeno Porte (EPP),H51,Transporte Aéreo,217.0
-5,Micro Empresário Individual (MEI),G46,"Comércio Por Atacado, Exceto Veículos Automotores E Motocicletas",187.0
-5,Micro Empresário Individual (MEI),Q86,Atividades De Atenção À Saúde Humana,183.0
-4,Microempresa (ME),C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",182.0
-9,Outros,R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,156.0
-5,Micro Empresário Individual (MEI),J62,Atividades Dos Serviços De Tecnologia Da Informação,151.0
-3,Empresa de Pequeno Porte (EPP),C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",149.0
-5,Micro Empresário Individual (MEI),M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",144.0
-3,Empresa de Pequeno Porte (EPP),R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,142.0
-9,Outros,C12,Fabricação De Produtos Do Fumo,140.0
-3,Empresa de Pequeno Porte (EPP),C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,137.0
-4,Microempresa (ME),E39,Descontaminação E Outros Serviços De Gestão De Resíduos,108.0
-3,Empresa de Pequeno Porte (EPP),R92,Atividades De Exploração De Jogos De Azar E Apostas,99.0
-5,Micro Empresário Individual (MEI),M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,99.0
-3,Empresa de Pequeno Porte (EPP),C12,Fabricação De Produtos Do Fumo,93.0
-3,Empresa de Pequeno Porte (EPP),Q88,Serviços De Assistência Social Sem Alojamento,91.0
-5,Micro Empresário Individual (MEI),L68,Atividades Imobiliárias,84.0
-9,Outros,B05,Extração De Carvão Mineral,82.0
-9,Outros,E39,Descontaminação E Outros Serviços De Gestão De Resíduos,70.0
-5,Micro Empresário Individual (MEI),F41,Construção De Edifícios,64.0
-3,Empresa de Pequeno Porte (EPP),X99,Atividade não Informada,63.0
-3,Empresa de Pequeno Porte (EPP),E39,Descontaminação E Outros Serviços De Gestão De Resíduos,55.0
-9,Outros,Q88,Serviços De Assistência Social Sem Alojamento,46.0
-5,Micro Empresário Individual (MEI),B08,Extração De Minerais Não Metálicos,42.0
-5,Micro Empresário Individual (MEI),K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",42.0
+9,Outros,C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,320.0
+1,Grande Empresa,N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,316.0
+1,Grande Empresa,F43,Serviços Especializados Para Construção,309.0
+3,Empresa de Pequeno Porte (EPP),H51,Transporte Aéreo,309.0
+5,Micro Empresário Individual (MEI),C28,Fabricação De Máquinas E Equipamentos,302.0
+1,Grande Empresa,C23,Fabricação De Produtos De Minerais Não Metálicos,297.0
+1,Grande Empresa,M71,"Serviços De Arquitetura E Engenharia, Testes E Análises Técnicas",290.0
+2,Média Empresa,J60,Atividades De Rádio E De Televisão,280.0
+1,Grande Empresa,C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",274.0
+2,Média Empresa,C11,Fabricação De Bebidas,267.0
+0,Não Aplicável,F41,Construção De Edifícios,263.0
+1,Grande Empresa,K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",260.0
+5,Micro Empresário Individual (MEI),C20,Fabricação De Produtos Químicos,260.0
+4,Microempresa (ME),C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",259.0
+3,Empresa de Pequeno Porte (EPP),C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",252.0
+2,Média Empresa,Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",245.0
+9,Outros,R92,Atividades De Exploração De Jogos De Azar E Apostas,240.0
+1,Grande Empresa,J61,Telecomunicações,237.0
+5,Micro Empresário Individual (MEI),N78,"Seleção, Agenciamento E Locação De Mão De Obra",229.0
+2,Média Empresa,C24,Metalurgia,225.0
+5,Micro Empresário Individual (MEI),D35,"Eletricidade, Gás E Outras Utilidades",225.0
+0,Não Aplicável,F43,Serviços Especializados Para Construção,213.0
+1,Grande Empresa,H55,Alojamento,212.0
+0,Não Aplicável,H49,Transporte Terrestre,206.0
+1,Grande Empresa,C13,Fabricação De Produtos Têxteis,206.0
+2,Média Empresa,H53,Correio E Outras Atividades De Entrega,197.0
+1,Grande Empresa,C24,Metalurgia,193.0
+3,Empresa de Pequeno Porte (EPP),C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,188.0
+1,Grande Empresa,K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",178.0
+1,Grande Empresa,M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,178.0
+1,Grande Empresa,C17,"Fabricação De Celulose, Papel E Produtos De Papel",175.0
+1,Grande Empresa,C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",175.0
+1,Grande Empresa,N80,"Atividades De Vigilância, Segurança E Investigação",175.0
+2,Média Empresa,M72,Pesquisa E Desenvolvimento Científico,171.0
+0,Não Aplicável,N82,"Serviços De Escritório, De Apoio Administrativo E Outros Serviços Prestados Principalmente Às Empresas",170.0
+0,Não Aplicável,I56,Alimentação,169.0
+0,Não Aplicável,A01,"Agricultura, Pecuária E Serviços Relacionados",163.0
+1,Grande Empresa,M74,"Outras Atividades Profissionais, Científicas E Técnicas",153.0
+3,Empresa de Pequeno Porte (EPP),R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,150.0
+1,Grande Empresa,C14,Confecção De Artigos Do Vestuário E Acessórios,146.0
+0,Não Aplicável,D35,"Eletricidade, Gás E Outras Utilidades",143.0
+0,Não Aplicável,P85,Educação,140.0
+0,Não Aplicável,G45,Comércio E Reparação De Veículos Automotores E Motocicletas,139.0
+0,Não Aplicável,M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",133.0
+1,Grande Empresa,C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",129.0
+1,Grande Empresa,C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",129.0
+2,Média Empresa,C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,128.0
+1,Grande Empresa,C11,Fabricação De Bebidas,123.0
+3,Empresa de Pequeno Porte (EPP),R92,Atividades De Exploração De Jogos De Azar E Apostas,122.0
+1,Grande Empresa,C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",118.0
+1,Grande Empresa,E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",118.0
+0,Não Aplicável,J62,Atividades Dos Serviços De Tecnologia Da Informação,117.0
+5,Micro Empresário Individual (MEI),B08,Extração De Minerais Não Metálicos,116.0
+1,Grande Empresa,C31,Fabricação De Móveis,113.0
+1,Grande Empresa,N81,Serviços Para Edifícios E Atividades Paisagísticas,112.0
+4,Microempresa (ME),E39,Descontaminação E Outros Serviços De Gestão De Resíduos,112.0
+1,Grande Empresa,C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",109.0
+1,Grande Empresa,J63,Atividades De Prestação De Serviços De Informação,109.0
+3,Empresa de Pequeno Porte (EPP),C12,Fabricação De Produtos Do Fumo,108.0
+9,Outros,R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,108.0
+0,Não Aplicável,S96,Outras Atividades De Serviços Pessoais,106.0
+0,Não Aplicável,L68,Atividades Imobiliárias,104.0
+3,Empresa de Pequeno Porte (EPP),Q88,Serviços De Assistência Social Sem Alojamento,104.0
+2,Média Empresa,H50,Transporte Aquaviário,103.0
+0,Não Aplicável,N77,Aluguéis Não Imobiliários E Gestão De Ativos Intangíveis Não Financeiros,102.0
+1,Grande Empresa,B08,Extração De Minerais Não Metálicos,102.0
+0,Não Aplicável,C10,Fabricação De Produtos Alimentícios,101.0
+5,Micro Empresário Individual (MEI),M72,Pesquisa E Desenvolvimento Científico,100.0
+3,Empresa de Pequeno Porte (EPP),X99,Atividade não Informada,99.0
+0,Não Aplicável,Q86,Atividades De Atenção À Saúde Humana,97.0
+1,Grande Empresa,M73,Publicidade E Pesquisa De Mercado,95.0
+1,Grande Empresa,A02,Produção Florestal,93.0
+1,Grande Empresa,N78,"Seleção, Agenciamento E Locação De Mão De Obra",93.0
+1,Grande Empresa,C32,Fabricação De Produtos Diversos,91.0
+1,Grande Empresa,H50,Transporte Aquaviário,90.0
+2,Média Empresa,C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",84.0
+2,Média Empresa,C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",84.0
+1,Grande Empresa,C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",83.0
+2,Média Empresa,H51,Transporte Aéreo,80.0
+1,Grande Empresa,J60,Atividades De Rádio E De Televisão,77.0
+0,Não Aplicável,C25,"Fabricação De Produtos De Metal, Exceto Máquinas E Equipamentos",76.0
+0,Não Aplicável,M73,Publicidade E Pesquisa De Mercado,76.0
+1,Grande Empresa,J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",75.0
+1,Grande Empresa,R93,Atividades Esportivas E De Recreação E Lazer,74.0
+1,Grande Empresa,C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,73.0
+1,Grande Empresa,B07,Extração De Minerais Metálicos,72.0
+0,Não Aplicável,H52,Armazenamento E Atividades Auxiliares Dos Transportes,70.0
+0,Não Aplicável,M70,Atividades De Sedes De Empresas E De Consultoria Em Gestão Empresarial,70.0
+9,Outros,C12,Fabricação De Produtos Do Fumo,68.0
+1,Grande Empresa,J58,Edição E Edição Integrada À Impressão,67.0
+1,Grande Empresa,N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",67.0
+3,Empresa de Pequeno Porte (EPP),E39,Descontaminação E Outros Serviços De Gestão De Resíduos,67.0
+0,Não Aplicável,C28,Fabricação De Máquinas E Equipamentos,66.0
+3,Empresa de Pequeno Porte (EPP),T97,Serviços Domésticos,64.0
+1,Grande Empresa,C16,Fabricação De Produtos De Madeira,63.0
+5,Micro Empresário Individual (MEI),C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",63.0
+0,Não Aplicável,E38,"Coleta, Tratamento E Disposição De Resíduos, Recuperação De Materiais",62.0
+1,Grande Empresa,S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,62.0
+1,Grande Empresa,S96,Outras Atividades De Serviços Pessoais,61.0
+0,Não Aplicável,M74,"Outras Atividades Profissionais, Científicas E Técnicas",60.0
+5,Micro Empresário Individual (MEI),K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",60.0
+1,Grande Empresa,B09,Atividades De Apoio À Extração De Minerais,58.0
+5,Micro Empresário Individual (MEI),J60,Atividades De Rádio E De Televisão,58.0
+2,Média Empresa,B09,Atividades De Apoio À Extração De Minerais,56.0
+3,Empresa de Pequeno Porte (EPP),B06,Extração De Petróleo E Gás Natural,55.0
+2,Média Empresa,A03,Pesca E Aqüicultura,54.0
+2,Média Empresa,B07,Extração De Minerais Metálicos,53.0
+1,Grande Empresa,H51,Transporte Aéreo,51.0
+2,Média Empresa,E36,"Captação, Tratamento E Distribuição De Água",51.0
+1,Grande Empresa,C18,Impressão E Reprodução De Gravações,49.0
+4,Microempresa (ME),B06,Extração De Petróleo E Gás Natural,49.0
+9,Outros,B05,Extração De Carvão Mineral,47.0
+0,Não Aplicável,C31,Fabricação De Móveis,46.0
+2,Média Empresa,E37,Esgoto E Atividades Relacionadas,43.0
+0,Não Aplicável,C33,"Manutenção, Reparação E Instalação De Máquinas E Equipamentos",41.0
+0,Não Aplicável,C14,Confecção De Artigos Do Vestuário E Acessórios,40.0
+5,Micro Empresário Individual (MEI),R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,40.0
+5,Micro Empresário Individual (MEI),C24,Metalurgia,39.0
+5,Micro Empresário Individual (MEI),C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",39.0
+1,Grande Empresa,E36,"Captação, Tratamento E Distribuição De Água",38.0
+2,Média Empresa,T97,Serviços Domésticos,38.0
 4,Microempresa (ME),B05,Extração De Carvão Mineral,38.0
-5,Micro Empresário Individual (MEI),M69,"Atividades Jurídicas, De Contabilidade E De Auditoria",37.0
-3,Empresa de Pequeno Porte (EPP),T97,Serviços Domésticos,29.0
-4,Microempresa (ME),B06,Extração De Petróleo E Gás Natural,29.0
-5,Micro Empresário Individual (MEI),M75,Atividades Veterinárias,23.0
-3,Empresa de Pequeno Porte (EPP),B05,Extração De Carvão Mineral,15.0
-5,Micro Empresário Individual (MEI),N78,"Seleção, Agenciamento E Locação De Mão De Obra",11.0
-9,Outros,T97,Serviços Domésticos,11.0
-5,Micro Empresário Individual (MEI),F42,Obras De Infraestrutura,10.0
-3,Empresa de Pequeno Porte (EPP),B06,Extração De Petróleo E Gás Natural,5.0
-5,Micro Empresário Individual (MEI),K64,Atividades De Serviços Financeiros,5.0
-5,Micro Empresário Individual (MEI),A02,Produção Florestal,4.0
-5,Micro Empresário Individual (MEI),C20,Fabricação De Produtos Químicos,3.0
-5,Micro Empresário Individual (MEI),M72,Pesquisa E Desenvolvimento Científico,3.0
-5,Micro Empresário Individual (MEI),C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",2.0
-5,Micro Empresário Individual (MEI),C28,Fabricação De Máquinas E Equipamentos,2.0
-5,Micro Empresário Individual (MEI),Q88,Serviços De Assistência Social Sem Alojamento,2.0
-5,Micro Empresário Individual (MEI),J60,Atividades De Rádio E De Televisão,1.0
-5,Micro Empresário Individual (MEI),X99,Atividade não Informada,1.0
+0,Não Aplicável,C27,"Fabricação De Máquinas, Aparelhos E Materiais Elétricos",37.0
+0,Não Aplicável,K66,"Atividades Auxiliares Dos Serviços Financeiros, Seguros, Previdência Complementar E Planos De Saúde",37.0
+9,Outros,E39,Descontaminação E Outros Serviços De Gestão De Resíduos,36.0
+9,Outros,Q88,Serviços De Assistência Social Sem Alojamento,36.0
+0,Não Aplicável,J61,Telecomunicações,32.0
+5,Micro Empresário Individual (MEI),Q88,Serviços De Assistência Social Sem Alojamento,32.0
+2,Média Empresa,X99,Atividade não Informada,30.0
+3,Empresa de Pequeno Porte (EPP),B05,Extração De Carvão Mineral,30.0
+0,Não Aplicável,N81,Serviços Para Edifícios E Atividades Paisagísticas,29.0
+2,Média Empresa,B06,Extração De Petróleo E Gás Natural,28.0
+0,Não Aplicável,C20,Fabricação De Produtos Químicos,27.0
+0,Não Aplicável,C32,Fabricação De Produtos Diversos,27.0
+0,Não Aplicável,H53,Correio E Outras Atividades De Entrega,27.0
+0,Não Aplicável,C29,"Fabricação De Veículos Automotores, Reboques E Carrocerias",26.0
+0,Não Aplicável,H55,Alojamento,25.0
+0,Não Aplicável,C22,Fabricação De Produtos De Borracha E De Material Plástico,24.0
+0,Não Aplicável,N80,"Atividades De Vigilância, Segurança E Investigação",24.0
+1,Grande Empresa,M72,Pesquisa E Desenvolvimento Científico,23.0
+0,Não Aplicável,A02,Produção Florestal,22.0
+0,Não Aplicável,T97,Serviços Domésticos,22.0
+0,Não Aplicável,C13,Fabricação De Produtos Têxteis,21.0
+0,Não Aplicável,J63,Atividades De Prestação De Serviços De Informação,20.0
+5,Micro Empresário Individual (MEI),H51,Transporte Aéreo,20.0
+0,Não Aplicável,E36,"Captação, Tratamento E Distribuição De Água",19.0
+1,Grande Empresa,C12,Fabricação De Produtos Do Fumo,19.0
+2,Média Empresa,C12,Fabricação De Produtos Do Fumo,18.0
+5,Micro Empresário Individual (MEI),C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",18.0
+0,Não Aplicável,S95,Reparação E Manutenção De Equipamentos De Informática E Comunicação E De Objetos Pessoais E Domésticos,17.0
+1,Grande Empresa,B06,Extração De Petróleo E Gás Natural,17.0
+0,Não Aplicável,C26,"Fabricação De Equipamentos De Informática, Produtos Eletrônicos E Ópticos",16.0
+0,Não Aplicável,R93,Atividades Esportivas E De Recreação E Lazer,16.0
+1,Grande Empresa,R90,"Atividades Artísticas, Criativas E De Espetáculos",16.0
+2,Média Empresa,Q88,Serviços De Assistência Social Sem Alojamento,15.0
+0,Não Aplicável,C18,Impressão E Reprodução De Gravações,14.0
+0,Não Aplicável,C23,Fabricação De Produtos De Minerais Não Metálicos,14.0
+1,Grande Empresa,B05,Extração De Carvão Mineral,14.0
+1,Grande Empresa,Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",14.0
+2,Média Empresa,R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,14.0
+0,Não Aplicável,C11,Fabricação De Bebidas,13.0
+0,Não Aplicável,C15,"Preparação De Couros E Fabricação De Artefatos De Couro, Artigos Para Viagem E Calçados",13.0
+0,Não Aplicável,J58,Edição E Edição Integrada À Impressão,13.0
+0,Não Aplicável,J59,"Atividades Cinematográficas, Produção De Vídeos E De Programas De Televisão, Gravação De Som E Edição De Música",13.0
+0,Não Aplicável,K65,"Seguros, Resseguros, Previdência Complementar E Planos De Saúde",13.0
+0,Não Aplicável,Q87,"Atividades De Atenção À Saúde Humana Integradas Com Assistência Social, Prestadas Em Residências Coletivas E Particulares",13.0
+0,Não Aplicável,R90,"Atividades Artísticas, Criativas E De Espetáculos",13.0
+5,Micro Empresário Individual (MEI),R92,Atividades De Exploração De Jogos De Azar E Apostas,13.0
+0,Não Aplicável,B06,Extração De Petróleo E Gás Natural,12.0
+0,Não Aplicável,N78,"Seleção, Agenciamento E Locação De Mão De Obra",12.0
+1,Grande Empresa,A03,Pesca E Aqüicultura,11.0
+1,Grande Empresa,H53,Correio E Outras Atividades De Entrega,11.0
+5,Micro Empresário Individual (MEI),B07,Extração De Minerais Metálicos,11.0
+5,Micro Empresário Individual (MEI),B09,Atividades De Apoio À Extração De Minerais,11.0
+0,Não Aplicável,B07,Extração De Minerais Metálicos,10.0
+0,Não Aplicável,C16,Fabricação De Produtos De Madeira,10.0
+0,Não Aplicável,C17,"Fabricação De Celulose, Papel E Produtos De Papel",10.0
+0,Não Aplicável,C24,Metalurgia,10.0
+0,Não Aplicável,N79,"Agências De Viagens, Operadores Turísticos E Serviços De Reservas",9.0
+2,Média Empresa,E39,Descontaminação E Outros Serviços De Gestão De Resíduos,9.0
+5,Micro Empresário Individual (MEI),C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,9.0
+0,Não Aplicável,C19,"Fabricação De Coque, De Produtos Derivados Do Petróleo E De Biocombustíveis",8.0
+0,Não Aplicável,A03,Pesca E Aqüicultura,7.0
+0,Não Aplicável,E37,Esgoto E Atividades Relacionadas,7.0
+0,Não Aplicável,M72,Pesquisa E Desenvolvimento Científico,7.0
+1,Grande Empresa,E37,Esgoto E Atividades Relacionadas,7.0
+1,Grande Empresa,M75,Atividades Veterinárias,7.0
+2,Média Empresa,R92,Atividades De Exploração De Jogos De Azar E Apostas,7.0
+9,Outros,T97,Serviços Domésticos,7.0
+0,Não Aplicável,C30,"Fabricação De Outros Equipamentos De Transporte, Exceto Veículos Automotores",6.0
+0,Não Aplicável,B08,Extração De Minerais Não Metálicos,5.0
+0,Não Aplicável,H50,Transporte Aquaviário,5.0
+0,Não Aplicável,M75,Atividades Veterinárias,4.0
+5,Micro Empresário Individual (MEI),X99,Atividade não Informada,4.0
+0,Não Aplicável,C21,Fabricação De Produtos Farmoquímicos E Farmacêuticos,3.0
+0,Não Aplicável,J60,Atividades De Rádio E De Televisão,3.0
+1,Grande Empresa,R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,3.0
+2,Média Empresa,B05,Extração De Carvão Mineral,3.0
+5,Micro Empresário Individual (MEI),E39,Descontaminação E Outros Serviços De Gestão De Resíduos,3.0
+0,Não Aplicável,B09,Atividades De Apoio À Extração De Minerais,2.0
+0,Não Aplicável,H51,Transporte Aéreo,2.0
+1,Grande Empresa,E39,Descontaminação E Outros Serviços De Gestão De Resíduos,2.0
+0,Não Aplicável,B05,Extração De Carvão Mineral,1.0
+0,Não Aplicável,C12,Fabricação De Produtos Do Fumo,1.0
+0,Não Aplicável,E39,Descontaminação E Outros Serviços De Gestão De Resíduos,1.0
+0,Não Aplicável,Q88,Serviços De Assistência Social Sem Alojamento,1.0
+0,Não Aplicável,R91,Atividades Ligadas Ao Patrimônio Cultural E Ambiental,1.0
+0,Não Aplicável,R92,Atividades De Exploração De Jogos De Azar E Apostas,1.0
+1,Grande Empresa,Q88,Serviços De Assistência Social Sem Alojamento,1.0
+1,Grande Empresa,R92,Atividades De Exploração De Jogos De Azar E Apostas,1.0

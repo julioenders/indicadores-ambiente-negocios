@@ -3,21 +3,21 @@
     "situacaoEstabelecimentos": [
       {
         "situacao": "Ativa",
-        "quantidadeMatriz": 27172107,
-        "quantidadeFilial": 1335852
+        "quantidadeMatriz": 27473628,
+        "quantidadeFilial": 1340933
       },
       {
         "situacao": "Baixada",
-        "quantidadeMatriz": 33330349,
-        "quantidadeFilial": 1687753
+        "quantidadeMatriz": 33546981,
+        "quantidadeFilial": 1694076
       },
       {
         "situacao": "Outras",
-        "quantidadeMatriz": 10356784,
-        "quantidadeFilial": 276222
+        "quantidadeMatriz": 10266102,
+        "quantidadeFilial": 275399
       }
     ],
-    "totalMatriz": 70859240,
-    "totalFilial": 3299827
+    "totalMatriz": 71286711,
+    "totalFilial": 3310408
   }
 ]

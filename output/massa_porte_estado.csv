@@ -1,116 +1,200 @@
 Company Size Sebrae ID,Company Size Sebrae,State ID,State,Establishments
-5,Micro Empresário Individual (MEI),35,São Paulo,3922792.0
-4,Microempresa (ME),35,São Paulo,2827952.0
-5,Micro Empresário Individual (MEI),31,Minas Gerais,1503005.0
-5,Micro Empresário Individual (MEI),33,Rio de Janeiro,1306806.0
-9,Outros,35,São Paulo,1249664.0
-4,Microempresa (ME),31,Minas Gerais,964234.0
-5,Micro Empresário Individual (MEI),41,Paraná,936282.0
-5,Micro Empresário Individual (MEI),43,Rio Grande do Sul,853487.0
-4,Microempresa (ME),41,Paraná,768765.0
-5,Micro Empresário Individual (MEI),42,Santa Catarina,745334.0
-4,Microempresa (ME),33,Rio de Janeiro,654448.0
-5,Micro Empresário Individual (MEI),29,Bahia,627728.0
-4,Microempresa (ME),43,Rio Grande do Sul,606429.0
-3,Empresa de Pequeno Porte (EPP),35,São Paulo,531856.0
-4,Microempresa (ME),42,Santa Catarina,531741.0
-5,Micro Empresário Individual (MEI),52,Goiás,529824.0
-4,Microempresa (ME),29,Bahia,448810.0
-5,Micro Empresário Individual (MEI),26,Pernambuco,383500.0
-4,Microempresa (ME),52,Goiás,371687.0
-5,Micro Empresário Individual (MEI),23,Ceará,358915.0
-5,Micro Empresário Individual (MEI),32,Espírito Santo,336437.0
-4,Microempresa (ME),23,Ceará,280371.0
-5,Micro Empresário Individual (MEI),51,Mato Grosso,266099.0
-5,Micro Empresário Individual (MEI),15,Pará,231801.0
-4,Microempresa (ME),26,Pernambuco,226970.0
-5,Micro Empresário Individual (MEI),53,Distrito Federal,208901.0
-4,Microempresa (ME),51,Mato Grosso,191549.0
-4,Microempresa (ME),32,Espírito Santo,183663.0
-5,Micro Empresário Individual (MEI),50,Mato Grosso do Sul,181374.0
-4,Microempresa (ME),53,Distrito Federal,180848.0
-4,Microempresa (ME),15,Pará,176782.0
-5,Micro Empresário Individual (MEI),25,Paraíba,175986.0
-5,Micro Empresário Individual (MEI),24,Rio Grande do Norte,157095.0
-9,Outros,31,Minas Gerais,154082.0
-4,Microempresa (ME),21,Maranhão,152395.0
-5,Micro Empresário Individual (MEI),21,Maranhão,144906.0
-9,Outros,33,Rio de Janeiro,136143.0
-5,Micro Empresário Individual (MEI),13,Amazonas,131394.0
-3,Empresa de Pequeno Porte (EPP),31,Minas Gerais,131385.0
-4,Microempresa (ME),50,Mato Grosso do Sul,129605.0
-5,Micro Empresário Individual (MEI),27,Alagoas,119845.0
-9,Outros,41,Paraná,117312.0
-3,Empresa de Pequeno Porte (EPP),33,Rio de Janeiro,116161.0
-4,Microempresa (ME),25,Paraíba,112476.0
-3,Empresa de Pequeno Porte (EPP),43,Rio Grande do Sul,106227.0
-4,Microempresa (ME),24,Rio Grande do Norte,105714.0
-9,Outros,42,Santa Catarina,105033.0
-5,Micro Empresário Individual (MEI),22,Piauí,98476.0
-9,Outros,43,Rio Grande do Sul,97757.0
-3,Empresa de Pequeno Porte (EPP),41,Paraná,96270.0
-4,Microempresa (ME),13,Amazonas,95336.0
-3,Empresa de Pequeno Porte (EPP),42,Santa Catarina,93540.0
-4,Microempresa (ME),22,Piauí,91780.0
-5,Micro Empresário Individual (MEI),28,Sergipe,89225.0
-5,Micro Empresário Individual (MEI),17,Tocantins,86001.0
-5,Micro Empresário Individual (MEI),11,Rondônia,82411.0
-4,Microempresa (ME),27,Alagoas,73561.0
-4,Microempresa (ME),11,Rondônia,60712.0
-4,Microempresa (ME),28,Sergipe,60416.0
-4,Microempresa (ME),17,Tocantins,59848.0
-9,Outros,52,Goiás,54396.0
-9,Outros,29,Bahia,53073.0
-3,Empresa de Pequeno Porte (EPP),29,Bahia,52440.0
-3,Empresa de Pequeno Porte (EPP),51,Mato Grosso,52405.0
-3,Empresa de Pequeno Porte (EPP),15,Pará,49893.0
-3,Empresa de Pequeno Porte (EPP),52,Goiás,49731.0
-3,Empresa de Pequeno Porte (EPP),26,Pernambuco,42608.0
-9,Outros,26,Pernambuco,40710.0
-9,Outros,23,Ceará,37885.0
-9,Outros,51,Mato Grosso,36651.0
-9,Outros,32,Espírito Santo,34302.0
-3,Empresa de Pequeno Porte (EPP),53,Distrito Federal,33874.0
-3,Empresa de Pequeno Porte (EPP),32,Espírito Santo,31565.0
-3,Empresa de Pequeno Porte (EPP),23,Ceará,31328.0
-9,Outros,53,Distrito Federal,30485.0
-3,Empresa de Pequeno Porte (EPP),13,Amazonas,30351.0
-3,Empresa de Pequeno Porte (EPP),50,Mato Grosso do Sul,26857.0
-3,Empresa de Pequeno Porte (EPP),21,Maranhão,25651.0
-5,Micro Empresário Individual (MEI),14,Roraima,25148.0
-9,Outros,50,Mato Grosso do Sul,23287.0
-5,Micro Empresário Individual (MEI),12,Acre,21987.0
-9,Outros,15,Pará,21439.0
-4,Microempresa (ME),12,Acre,21311.0
-4,Microempresa (ME),16,Amapá,20030.0
-5,Micro Empresário Individual (MEI),16,Amapá,19332.0
-4,Microempresa (ME),14,Roraima,17507.0
-9,Outros,21,Maranhão,16163.0
-9,Outros,24,Rio Grande do Norte,16163.0
-3,Empresa de Pequeno Porte (EPP),25,Paraíba,16057.0
-3,Empresa de Pequeno Porte (EPP),24,Rio Grande do Norte,15250.0
-3,Empresa de Pequeno Porte (EPP),22,Piauí,14477.0
-9,Outros,25,Paraíba,14111.0
-9,Outros,13,Amazonas,13921.0
-3,Empresa de Pequeno Porte (EPP),27,Alagoas,13920.0
-3,Empresa de Pequeno Porte (EPP),17,Tocantins,11834.0
-3,Empresa de Pequeno Porte (EPP),11,Rondônia,11689.0
-9,Outros,27,Alagoas,10935.0
-9,Outros,22,Piauí,10217.0
-9,Outros,17,Tocantins,9509.0
-9,Outros,11,Rondônia,9160.0
-3,Empresa de Pequeno Porte (EPP),28,Sergipe,8782.0
-9,Outros,28,Sergipe,7091.0
-3,Empresa de Pequeno Porte (EPP),16,Amapá,5405.0
-3,Empresa de Pequeno Porte (EPP),14,Roraima,3831.0
-3,Empresa de Pequeno Porte (EPP),12,Acre,3482.0
-9,Outros,12,Acre,2422.0
-9,Outros,16,Amapá,2269.0
-9,Outros,14,Roraima,2204.0
-9,Outros,93,Exterior,423.0
-5,Micro Empresário Individual (MEI),99,Não informado,210.0
-4,Microempresa (ME),99,Não informado,193.0
-3,Empresa de Pequeno Porte (EPP),99,Não informado,82.0
-9,Outros,99,Não informado,76.0
-4,Microempresa (ME),93,Exterior,59.0
+5,Micro Empresário Individual (MEI),35,São Paulo,3954232.0
+4,Microempresa (ME),35,São Paulo,2760064.0
+5,Micro Empresário Individual (MEI),31,Minas Gerais,1480001.0
+5,Micro Empresário Individual (MEI),33,Rio de Janeiro,1312811.0
+9,Outros,35,São Paulo,1035732.0
+4,Microempresa (ME),31,Minas Gerais,1004796.0
+5,Micro Empresário Individual (MEI),41,Paraná,972610.0
+5,Micro Empresário Individual (MEI),43,Rio Grande do Sul,830935.0
+5,Micro Empresário Individual (MEI),42,Santa Catarina,766050.0
+4,Microempresa (ME),41,Paraná,745648.0
+5,Micro Empresário Individual (MEI),29,Bahia,634830.0
+3,Empresa de Pequeno Porte (EPP),35,São Paulo,633920.0
+4,Microempresa (ME),33,Rio de Janeiro,625425.0
+4,Microempresa (ME),43,Rio Grande do Sul,602675.0
+5,Micro Empresário Individual (MEI),52,Goiás,549046.0
+4,Microempresa (ME),42,Santa Catarina,518935.0
+4,Microempresa (ME),29,Bahia,449733.0
+5,Micro Empresário Individual (MEI),26,Pernambuco,395256.0
+5,Micro Empresário Individual (MEI),23,Ceará,372431.0
+4,Microempresa (ME),52,Goiás,359545.0
+5,Micro Empresário Individual (MEI),32,Espírito Santo,346801.0
+5,Micro Empresário Individual (MEI),51,Mato Grosso,283846.0
+4,Microempresa (ME),23,Ceará,270761.0
+5,Micro Empresário Individual (MEI),15,Pará,244398.0
+4,Microempresa (ME),26,Pernambuco,222294.0
+5,Micro Empresário Individual (MEI),53,Distrito Federal,213558.0
+5,Micro Empresário Individual (MEI),50,Mato Grosso do Sul,191195.0
+4,Microempresa (ME),51,Mato Grosso,184275.0
+4,Microempresa (ME),53,Distrito Federal,181152.0
+5,Micro Empresário Individual (MEI),25,Paraíba,180916.0
+4,Microempresa (ME),32,Espírito Santo,177519.0
+4,Microempresa (ME),15,Pará,175536.0
+5,Micro Empresário Individual (MEI),24,Rio Grande do Norte,162807.0
+3,Empresa de Pequeno Porte (EPP),31,Minas Gerais,155968.0
+5,Micro Empresário Individual (MEI),21,Maranhão,154462.0
+4,Microempresa (ME),21,Maranhão,148999.0
+5,Micro Empresário Individual (MEI),13,Amazonas,136074.0
+3,Empresa de Pequeno Porte (EPP),33,Rio de Janeiro,135130.0
+3,Empresa de Pequeno Porte (EPP),43,Rio Grande do Sul,128711.0
+4,Microempresa (ME),50,Mato Grosso do Sul,124411.0
+5,Micro Empresário Individual (MEI),27,Alagoas,124278.0
+3,Empresa de Pequeno Porte (EPP),41,Paraná,110882.0
+3,Empresa de Pequeno Porte (EPP),42,Santa Catarina,109303.0
+4,Microempresa (ME),25,Paraíba,109065.0
+9,Outros,31,Minas Gerais,107773.0
+9,Outros,33,Rio de Janeiro,107173.0
+5,Micro Empresário Individual (MEI),22,Piauí,103646.0
+4,Microempresa (ME),24,Rio Grande do Norte,95671.0
+4,Microempresa (ME),13,Amazonas,94833.0
+5,Micro Empresário Individual (MEI),17,Tocantins,93342.0
+5,Micro Empresário Individual (MEI),28,Sergipe,90849.0
+4,Microempresa (ME),22,Piauí,88574.0
+5,Micro Empresário Individual (MEI),11,Rondônia,87199.0
+4,Microempresa (ME),27,Alagoas,70918.0
+9,Outros,42,Santa Catarina,70429.0
+2,Média Empresa,35,São Paulo,65559.0
+3,Empresa de Pequeno Porte (EPP),29,Bahia,60422.0
+3,Empresa de Pequeno Porte (EPP),52,Goiás,60057.0
+9,Outros,41,Paraná,58779.0
+4,Microempresa (ME),11,Rondônia,56587.0
+4,Microempresa (ME),28,Sergipe,56035.0
+4,Microempresa (ME),17,Tocantins,54268.0
+3,Empresa de Pequeno Porte (EPP),51,Mato Grosso,53479.0
+9,Outros,43,Rio Grande do Sul,50435.0
+3,Empresa de Pequeno Porte (EPP),15,Pará,48831.0
+3,Empresa de Pequeno Porte (EPP),26,Pernambuco,48435.0
+3,Empresa de Pequeno Porte (EPP),23,Ceará,39886.0
+9,Outros,52,Goiás,39383.0
+3,Empresa de Pequeno Porte (EPP),53,Distrito Federal,39150.0
+2,Média Empresa,41,Paraná,38501.0
+3,Empresa de Pequeno Porte (EPP),32,Espírito Santo,36592.0
+9,Outros,29,Bahia,33867.0
+3,Empresa de Pequeno Porte (EPP),13,Amazonas,29757.0
+3,Empresa de Pequeno Porte (EPP),50,Mato Grosso do Sul,28707.0
+9,Outros,26,Pernambuco,28157.0
+3,Empresa de Pequeno Porte (EPP),21,Maranhão,26287.0
+9,Outros,23,Ceará,25811.0
+5,Micro Empresário Individual (MEI),14,Roraima,25480.0
+9,Outros,51,Mato Grosso,24844.0
+5,Micro Empresário Individual (MEI),12,Acre,24587.0
+9,Outros,32,Espírito Santo,24016.0
+5,Micro Empresário Individual (MEI),16,Amapá,21580.0
+9,Outros,53,Distrito Federal,21477.0
+2,Média Empresa,43,Rio Grande do Sul,19579.0
+4,Microempresa (ME),12,Acre,19461.0
+3,Empresa de Pequeno Porte (EPP),25,Paraíba,19267.0
+4,Microempresa (ME),16,Amapá,18934.0
+3,Empresa de Pequeno Porte (EPP),24,Rio Grande do Norte,18010.0
+4,Microempresa (ME),14,Roraima,16250.0
+9,Outros,50,Mato Grosso do Sul,16165.0
+3,Empresa de Pequeno Porte (EPP),22,Piauí,16119.0
+3,Empresa de Pequeno Porte (EPP),27,Alagoas,15229.0
+9,Outros,15,Pará,14004.0
+3,Empresa de Pequeno Porte (EPP),17,Tocantins,12785.0
+3,Empresa de Pequeno Porte (EPP),11,Rondônia,12010.0
+2,Média Empresa,33,Rio de Janeiro,11684.0
+9,Outros,24,Rio Grande do Norte,11256.0
+9,Outros,21,Maranhão,10418.0
+3,Empresa de Pequeno Porte (EPP),28,Sergipe,10294.0
+9,Outros,25,Paraíba,9618.0
+9,Outros,13,Amazonas,9539.0
+1,Grande Empresa,35,São Paulo,9287.0
+2,Média Empresa,31,Minas Gerais,9092.0
+9,Outros,27,Alagoas,7768.0
+1,Grande Empresa,43,Rio Grande do Sul,7225.0
+2,Média Empresa,42,Santa Catarina,6829.0
+9,Outros,17,Tocantins,6689.0
+9,Outros,22,Piauí,6463.0
+9,Outros,11,Rondônia,6032.0
+3,Empresa de Pequeno Porte (EPP),16,Amapá,5023.0
+9,Outros,28,Sergipe,4785.0
+3,Empresa de Pequeno Porte (EPP),14,Roraima,3825.0
+3,Empresa de Pequeno Porte (EPP),12,Acre,3570.0
+1,Grande Empresa,31,Minas Gerais,3441.0
+2,Média Empresa,29,Bahia,3274.0
+1,Grande Empresa,13,Amazonas,3007.0
+2,Média Empresa,23,Ceará,2503.0
+1,Grande Empresa,42,Santa Catarina,2311.0
+2,Média Empresa,26,Pernambuco,2293.0
+2,Média Empresa,52,Goiás,2050.0
+2,Média Empresa,32,Espírito Santo,1996.0
+1,Grande Empresa,33,Rio de Janeiro,1985.0
+2,Média Empresa,51,Mato Grosso,1943.0
+2,Média Empresa,50,Mato Grosso do Sul,1592.0
+2,Média Empresa,53,Distrito Federal,1544.0
+9,Outros,16,Amapá,1498.0
+0,Não Aplicável,43,Rio Grande do Sul,1470.0
+1,Grande Empresa,29,Bahia,1402.0
+9,Outros,12,Acre,1379.0
+9,Outros,14,Roraima,1377.0
+2,Média Empresa,13,Amazonas,1200.0
+2,Média Empresa,15,Pará,1150.0
+2,Média Empresa,25,Paraíba,1106.0
+1,Grande Empresa,51,Mato Grosso,1081.0
+2,Média Empresa,24,Rio Grande do Norte,1042.0
+1,Grande Empresa,26,Pernambuco,933.0
+1,Grande Empresa,52,Goiás,924.0
+1,Grande Empresa,41,Paraná,863.0
+2,Média Empresa,21,Maranhão,768.0
+1,Grande Empresa,32,Espírito Santo,754.0
+2,Média Empresa,22,Piauí,737.0
+1,Grande Empresa,50,Mato Grosso do Sul,713.0
+1,Grande Empresa,23,Ceará,703.0
+2,Média Empresa,27,Alagoas,616.0
+0,Não Aplicável,35,São Paulo,606.0
+0,Não Aplicável,31,Minas Gerais,588.0
+2,Média Empresa,11,Rondônia,567.0
+2,Média Empresa,17,Tocantins,532.0
+1,Grande Empresa,53,Distrito Federal,510.0
+1,Grande Empresa,15,Pará,494.0
+0,Não Aplicável,52,Goiás,448.0
+0,Não Aplicável,41,Paraná,437.0
+0,Não Aplicável,42,Santa Catarina,406.0
+9,Outros,93,Exterior,406.0
+1,Grande Empresa,24,Rio Grande do Norte,380.0
+2,Média Empresa,28,Sergipe,368.0
+1,Grande Empresa,11,Rondônia,321.0
+1,Grande Empresa,25,Paraíba,309.0
+0,Não Aplicável,33,Rio de Janeiro,305.0
+1,Grande Empresa,21,Maranhão,286.0
+1,Grande Empresa,22,Piauí,266.0
+5,Micro Empresário Individual (MEI),99,Não informado,230.0
+1,Grande Empresa,27,Alagoas,206.0
+2,Média Empresa,16,Amapá,206.0
+4,Microempresa (ME),99,Não informado,196.0
+0,Não Aplicável,29,Bahia,190.0
+0,Não Aplicável,23,Ceará,184.0
+2,Média Empresa,12,Acre,183.0
+1,Grande Empresa,17,Tocantins,181.0
+0,Não Aplicável,26,Pernambuco,175.0
+1,Grande Empresa,28,Sergipe,174.0
+2,Média Empresa,14,Roraima,168.0
+0,Não Aplicável,32,Espírito Santo,151.0
+0,Não Aplicável,24,Rio Grande do Norte,143.0
+0,Não Aplicável,51,Mato Grosso,129.0
+0,Não Aplicável,15,Pará,127.0
+0,Não Aplicável,50,Mato Grosso do Sul,117.0
+0,Não Aplicável,53,Distrito Federal,81.0
+3,Empresa de Pequeno Porte (EPP),99,Não informado,78.0
+0,Não Aplicável,11,Rondônia,73.0
+1,Grande Empresa,16,Amapá,72.0
+1,Grande Empresa,12,Acre,68.0
+1,Grande Empresa,14,Roraima,65.0
+4,Microempresa (ME),93,Exterior,60.0
+0,Não Aplicável,22,Piauí,59.0
+9,Outros,99,Não informado,55.0
+0,Não Aplicável,21,Maranhão,54.0
+0,Não Aplicável,17,Tocantins,47.0
+0,Não Aplicável,25,Paraíba,47.0
+0,Não Aplicável,12,Acre,45.0
+0,Não Aplicável,13,Amazonas,45.0
+0,Não Aplicável,27,Alagoas,44.0
+0,Não Aplicável,28,Sergipe,39.0
+0,Não Aplicável,16,Amapá,33.0
 3,Empresa de Pequeno Porte (EPP),93,Exterior,17.0
+0,Não Aplicável,14,Roraima,14.0
+1,Grande Empresa,99,Não informado,5.0
+2,Média Empresa,99,Não informado,2.0
+2,Média Empresa,93,Exterior,1.0
